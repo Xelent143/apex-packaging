@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HolidayHero from '../components/campaigns/HolidayHero.astro';
+import { HOLIDAY_PROMOTION } from '../../shared/holidayPromotion.mjs';
+---
+<BaseLayout title="Christmas & New Year Offer — 20% Off Your First Order | Apex Packaging" description="Celebrate Christmas and New Year with 20% off your first Apex Packaging order, valid December 1, 2026 through January 10, 2027.">
+  <HolidayHero />
+  <template data-holiday-boundary="start"></template>
+  <article class="holiday-offer-content" data-holiday-promo>
+    <p class="eyebrow">Christmas &amp; New Year · First-order offer</p>
+    <h1>Start with beautiful packaging.<br />Save 20% on your first order.</h1>
+    <p>Celebrate the season with custom boxes, mailers, bags, inserts and packaging made for your brand.</p>
+    <h2>How to claim your offer</h2>
+    <ol>
+      <li>Request a custom packaging quotation.</li>
+      <li>Select the first-order holiday offer in the quote form, or mention <strong>HOLIDAY20</strong> to the Apex team.</li>
+      <li>Have your 20% first-order discount included in your quotation and place your first order during the offer period.</li>
+    </ol>
+    <h2>Offer period</h2>
+    <p>Valid for first orders placed from <strong>December 1, 2026 through January 10, 2027</strong>, ending at 11:59 p.m. Eastern time on January 10.</p>
+    <h2>Your first order with Apex</h2>
+    <p>This promotion is for your first order with Apex Packaging. Ask for the offer when requesting your quotation so the discount is clearly shown before you approve your order.</p>
+    <p>Your product specification, quantity, production schedule and delivery arrangements are confirmed in your quotation.</p>
+    <a class="holiday-button" href={HOLIDAY_PROMOTION.quoteHref}>Request my 20% first-order offer <span aria-hidden="true">→</span></a>
+  </article>
+  <template data-holiday-boundary="end"></template>
+  <section class="holiday-offer-content" data-holiday-expired="true" hidden>
+    <h1>This holiday offer is no longer available.</h1>
+    <p>The Christmas and New Year promotion ran through January 10, 2027.</p>
+    <a class="holiday-button" href="/contact">Request a packaging quote</a>
+  </section>
+</BaseLayout>

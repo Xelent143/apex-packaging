@@ -8,6 +8,7 @@ interface Props {
   imageIsFullBanner?: boolean;
   featureItems?: { label: string }[];
 }
+import HolidayBannerRibbon from '../campaigns/HolidayBannerRibbon.astro';
 import HeroFeatureStrip from './HeroFeatureStrip.astro';
 
 const { eyebrow, heading, lead, imageSrc, imageAlt = '', imageIsFullBanner = false, featureItems = [] } = Astro.props;
@@ -28,6 +29,7 @@ const hasImage = Boolean(imageSrc);
       decoding="async"
       fetchpriority="high"
     />
+    <HolidayBannerRibbon />
     <HeroFeatureStrip items={featureItems} />
   </section>
 ) : (

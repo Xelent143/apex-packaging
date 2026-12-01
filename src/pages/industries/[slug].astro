@@ -1,4 +1,5 @@
 ---
+import HolidayBannerRibbon from '../../components/campaigns/HolidayBannerRibbon.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { industryBuyerFaqs } from '../../data/industryBuyerFaqs';
 import FAQAccordion from '../../components/sections/FAQAccordion.astro';
@@ -659,6 +660,7 @@ const service = buildServiceSchema({
         {conceptImageDescription}; not a customer-project photograph.
       </p>
     )}
+    <HolidayBannerRibbon />
     <HeroFeatureStrip items={heroFeatureItems} />
   </section>
 

@@ -1,3 +1,4 @@
+import { normalizeHolidayOfferFields } from '../shared/holidayPromotion.mjs';
 import { randomUUID } from 'node:crypto';
 
 const RESEND_EMAILS_URL = 'https://api.resend.com/emails';
@@ -51,7 +52,8 @@ const FIELD_LABELS = {
   type: 'Project Type',
   details: 'Project Details',
   message: 'Message',
-  attachmentNote: 'Attachment Delivery Note'
+  attachmentNote: 'Attachment Delivery Note',
+  holidayOffer: 'First-order holiday promotion requested'
 };
 
 const INTERNAL_FIELDS = new Set(['redirectTo', 'website', 'humanConfirmation']);
@@ -74,6 +76,8 @@ export async function formDataToQuoteSubmission(formData) {
     if (fields[key]) fields[key] = `${fields[key]}, ${text}`;
     else fields[key] = text;
   }
+
+  normalizeHolidayOfferFields(fields);
 
   return {
     source: fields.source || 'Website Quote Form',
@@ -98,6 +102,7 @@ export async function requestToQuoteSubmission(request) {
         const text = String(value).trim();
         if (text) fields[key] = text;
       }
+      normalizeHolidayOfferFields(fields);
       return {
         source: fields.source || 'Website Quote Form',
         fields,

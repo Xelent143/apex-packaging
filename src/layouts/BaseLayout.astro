@@ -1,5 +1,10 @@
 ---
 import '../styles/globals.css';
+import '../styles/holiday-2026.css';
+import HolidayOfferBar from '../components/campaigns/HolidayOfferBar.astro';
+import HolidayPageBanner from '../components/campaigns/HolidayPageBanner.astro';
+import HolidayFooter from '../components/campaigns/HolidayFooter.astro';
+import { isHolidayPromotionActive, HOLIDAY_PROMOTION } from '../../shared/holidayPromotion.mjs';
 import { siteConfig } from '../site.config';
 import { buildMeta } from '../lib/seo';
 import { buildOrganizationSchema, buildWebSiteSchema } from '../lib/schema';
@@ -54,12 +59,31 @@ const robotsContent = noindex ? 'noindex, follow' : 'index, follow, max-image-pr
     </noscript>
     <script type="application/ld+json" set:html={JSON.stringify(schema)} />
   </head>
-  <body>
+  <body data-holiday-season={isHolidayPromotionActive() ? '2026' : undefined}>
     <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 bg-neutral-900 text-neutral-50 px-4 py-2 rounded-md">Skip to content</a>
+    <HolidayOfferBar />
     <Header />
-    <main id="main"><slot /></main>
+    <main id="main">
+      {!(['/', '/industries', '/holiday-offer'].includes(Astro.url.pathname.replace(/\/$/, '') || '/')) && <HolidayPageBanner />}
+      <slot />
+    </main>
+    <HolidayFooter />
     <Footer />
     <TawkToChat />
+    <script>
+      import { isHolidayPromotionActive, HOLIDAY_PROMOTION } from '../../shared/holidayPromotion.mjs';
+      const checkHolidayWindow = () => {
+        if (!isHolidayPromotionActive()) {
+          document.querySelectorAll('[data-holiday-promo]').forEach((element) => element.remove());
+          document.body.removeAttribute('data-holiday-season');
+          document.querySelectorAll<HTMLElement>('[data-holiday-expired]').forEach((element) => { element.hidden = false; });
+          return;
+        }
+        const remaining = Date.parse(HOLIDAY_PROMOTION.endsAtExclusive) - Date.now();
+        window.setTimeout(checkHolidayWindow, Math.min(remaining, 86_400_000));
+      };
+      checkHolidayWindow();
+    </script>
     <script is:inline>
       (() => {
         const normalize = (value) => value.replace(/\s+/g, ' ').trim().toLowerCase();

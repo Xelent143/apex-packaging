@@ -1,4 +1,6 @@
 ---
+import HolidayHero from '../campaigns/HolidayHero.astro';
+import HolidayBannerRibbon from '../campaigns/HolidayBannerRibbon.astro';
 const heroSlides = [
   {
     src: '/images/home/hero-ultra/signature-collection-branded.webp',
@@ -22,6 +24,8 @@ const heroSlideDurationSeconds = 5;
 
 const responsiveImageSrcset = (src: string, widths: number[]) => widths.map((width) => `${src.replace(/\.(webp|png|jpe?g)$/i, `-${width}.webp`)} ${width}w`).join(', ');
 ---
+  <HolidayHero />
+  <HolidayBannerRibbon />
   <section class="apex-banner-slider overflow-hidden border-b border-[#e2d6bd] bg-[#fffdf8]">
     <div class="relative aspect-[2172/724] w-full">
       {heroSlides.map((slide, index) => (

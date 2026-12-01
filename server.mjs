@@ -1,4 +1,4 @@
-import { createReadStream, statSync } from 'node:fs';
+import { createReadStream, readFileSync, statSync } from 'node:fs';
 import { appendFile, mkdir } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import { dirname, extname, join, normalize, resolve } from 'node:path';
@@ -8,6 +8,8 @@ import { handleQuoteRequest, sendQuoteEmail } from './server/quoteEmail.mjs';
 import { handleStripeWebhook } from './server/privatePaymentLinks.mjs';
 import { sendSmtpEmail } from './server/smtpEmail.mjs';
 import { handleCreateCheckoutSession } from './server/stripeCheckout.mjs';
+import { Readable } from 'node:stream';
+import { applyHolidayPromotionWindow, isHolidayPromotionActive } from './shared/holidayPromotion.mjs';
 import { permanentRedirects } from './redirects.mjs';
 
 const __dirname = fileURLToPath(new URL('.', import.meta.url));
@@ -208,7 +210,9 @@ function serveStatic(pathname, req, res) {
     return;
   }
 
-  const stream = createReadStream(filePath);
+  const stream = ext === '.html' && !isHolidayPromotionActive()
+    ? Readable.from([applyHolidayPromotionWindow(readFileSync(filePath, 'utf8'))])
+    : createReadStream(filePath);
   if (encoding === 'br') {
     stream.pipe(createBrotliCompress()).pipe(res);
   } else if (encoding === 'gzip') {

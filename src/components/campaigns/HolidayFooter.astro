@@ -1,0 +1,14 @@
+---
+import { HOLIDAY_PROMOTION, isHolidayPromotionActive } from '../../../shared/holidayPromotion.mjs';
+---
+{isHolidayPromotionActive() && <>
+<template data-holiday-boundary="start"></template>
+<section class="holiday-footer" data-holiday-promo aria-labelledby="holiday-footer-title">
+  <img src="/images/campaigns/holiday-2026/snowy-garland.webp" class="holiday-footer__garland" alt="" aria-hidden="true" width="1440" height="480" loading="lazy" />
+  <p class="holiday-eyebrow">Wrap up the year. Start something beautiful.</p>
+  <h2 id="holiday-footer-title">Beautiful packaging. <strong>20% off your first order.</strong></h2>
+  <p>Save 20% on your first custom packaging order through January 10, 2027.</p>
+  <a class="holiday-button" href={HOLIDAY_PROMOTION.quoteHref}>Let’s create your packaging <span aria-hidden="true">→</span></a>
+</section>
+<template data-holiday-boundary="end"></template>
+</>}

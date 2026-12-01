@@ -1,0 +1,13 @@
+---
+import { HOLIDAY_PROMOTION, isHolidayPromotionActive } from '../../../shared/holidayPromotion.mjs';
+---
+{isHolidayPromotionActive() && <>
+<template data-holiday-boundary="start"></template>
+<div class="holiday-banner-ribbon" data-holiday-promo>
+  <span>Christmas &amp; New Year</span>
+  <strong>20% OFF YOUR FIRST ORDER</strong>
+  <span>Until January 10, 2027</span>
+  <a href={HOLIDAY_PROMOTION.quoteHref}>Claim offer <span aria-hidden="true">→</span></a>
+</div>
+<template data-holiday-boundary="end"></template>
+</>}
