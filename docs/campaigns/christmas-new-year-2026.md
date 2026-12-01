@@ -25,3 +25,7 @@ Use case: ads-marketing. Create a polished premium Christmas and New Year winter
 ### Garland prompt
 
 Use case: ads-marketing. Generate an elegant photorealistic Christmas decoration garland border on a genuinely transparent background, very wide landscape strip approximately 4:1. Snow-dusted real evergreen branches drape along the upper edge and upper left/right corners, warm little gold fairy lights, two beautiful brushed-brass bells, ruby-red baubles, one small red knitted Christmas stocking on each side, subtle white snow. Tasteful premium luxury packaging brand festive styling, realistic photography, restrained gold, burgundy and evergreen colours. Keep the middle and bottom mostly empty transparent so website content below remains unobscured. A tiny elegant gold hanging tag can read 'Apex Packaging'. No sale text, no headline, no dates, no background rectangle, no watermark. This is a decorative raster overlay for the top edge of website banners; clean alpha edges.
+
+## Greeting clarity refinement
+
+Seasonal greetings are enlarged throughout the campaign, with explicit Christmas and New Year wishes from Apex Canada. The footer slogan is a large ivory headline on solid evergreen; garland artwork ends above the copy, and the compact page banner likewise keeps all text below its decorative strip.
