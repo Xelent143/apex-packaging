@@ -5,8 +5,13 @@ const title = 'How Many Spare Cartons Should You Order?';
 const description = 'Calculate carton quantities for packing losses, test samples and reserves, and agree delivery quantity tolerances before ordering packaging in Canada or the US.';
 const image = '/images/blog/spare-cartons-planning.webp';
 const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/spare-cartons-order-quantity', datePublished: '2026-11-20', author: 'Apex Packaging Solutions' }), image: `https://apexpackagingsolutions.com${image}` };
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { additionalBuyerFaqs } from '../../data/additionalBuyerFaqs';
+import { buildFAQSchema as buildAdditionalFAQSchema } from '../../lib/schema';
+const reviewedBuyerFaqs = additionalBuyerFaqs['/blog/spare-cartons-order-quantity'];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema, buildAdditionalFAQSchema(reviewedBuyerFaqs)]}>
 <header class="border-b border-neutral-200 bg-[#f7f2e8] py-10 md:py-16">
   <div class="container max-w-wide grid items-center gap-8 lg:grid-cols-2">
     <div>
@@ -114,4 +119,7 @@ const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/
   tbody tr:nth-child(even) { background: #faf8f3; }
   #quantity-worksheet { scroll-margin-top: 8rem; }
 </style>
+
+  <FAQAccordion faqs={reviewedBuyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+
 </BaseLayout>

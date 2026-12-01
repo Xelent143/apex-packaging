@@ -21,8 +21,13 @@ const article = {
   ...buildArticleSchema({ title, description, url, datePublished, author: 'Apex Packaging Solutions' }),
   dateModified
 };
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { additionalBuyerFaqs } from '../../data/additionalBuyerFaqs';
+import { buildFAQSchema as buildAdditionalFAQSchema } from '../../lib/schema';
+const reviewedBuyerFaqs = additionalBuyerFaqs['/blog/custom-mailer-boxes-for-subscription-brands-2026-09-12'];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[breadcrumb, article]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[breadcrumb, article, buildAdditionalFAQSchema(reviewedBuyerFaqs)]}>
   <PageHeader
     eyebrow="Knowledge base · Subscription packaging"
     heading="Subscription mailer boxes: packout and reorder planning."
@@ -96,6 +101,9 @@ const article = {
       </ul>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={reviewedBuyerFaqs} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Custom Mailer Boxes', href: '/services/mailer-boxes', description: 'Review the commercial mailer-box page and request project pricing.' },

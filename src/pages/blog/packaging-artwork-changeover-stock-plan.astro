@@ -5,8 +5,13 @@ const title = 'Changing Packaging Artwork Without Mixing Old and New Stock';
 const description = 'Plan a packaging artwork changeover with stock run-out calculations, revision labels, receiving checks and approval gates for Canadian and US buyers.';
 const image = '/images/blog/2026-11-26/artwork-changeover-hero.webp';
 const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/packaging-artwork-changeover-stock-plan', datePublished: '2026-11-26', author: 'Apex Packaging Solutions' }), image: `https://apexpackagingsolutions.com${image}` };
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { additionalBuyerFaqs } from '../../data/additionalBuyerFaqs';
+import { buildFAQSchema as buildAdditionalFAQSchema } from '../../lib/schema';
+const reviewedBuyerFaqs = additionalBuyerFaqs['/blog/packaging-artwork-changeover-stock-plan'];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema, buildAdditionalFAQSchema(reviewedBuyerFaqs)]}>
 <header class="border-b border-neutral-200 bg-[#f7f2e8] py-10 md:py-16"><div class="container max-w-wide grid items-center gap-8 lg:grid-cols-2"><div><p class="eyebrow">Packaging operations · <time datetime="2026-11-26">November 26, 2026</time></p><h1 class="mt-4 font-display text-4xl font-extrabold leading-tight md:text-5xl">{title}</h1><p class="mt-5 text-lg leading-relaxed text-neutral-600">Set the switching rule, reconcile committed stock and release the right revision to the packing line.</p></div><figure><img src={image} alt="Illustrative cream and olive carton revisions separated on a bench beside a new artwork proof" width="1536" height="1024" loading="eager" fetchpriority="high" class="w-full rounded-xl" /></figure></div></header>
 <article class="container max-w-default prose-apex py-12 md:py-20">
 <p>A new print file does not retire the cartons already in your warehouse. Before approving replacement artwork, decide exactly which orders may use the old version, what happens to unused stock, and who can release the new version to packing. Those decisions connect design approval to purchasing and fulfilment.</p>
@@ -41,4 +46,7 @@ const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/
 <p>Send the current and proposed artwork identifiers, usable stock counts, open orders, forecast by week, account restrictions and intended switch date. Ask for separate confirmation of production status, available quantity options, artwork or tooling charges, shipment identification and the proposed delivery sequence. A lower unit price is not a saving if the order creates stock that cannot be used after cutover.</p>
 <p>Apex Packaging Solutions is based in London, Ontario and supplies Canadian and US businesses, coordinating approved projects through qualified overseas production facilities. Artwork, sampling, production and delivery arrangements require project-specific confirmation. <a href="/contact">Contact Apex with your revision ledger and cutover plan</a> to discuss the packaging requirement and the approvals needed before the next production release.</p></article><style>
 .table-scroll {overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem} table{width:100%;min-width:560px;border-collapse:collapse} caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600} th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top} thead{background:#061a2e} thead th{color:#f6ce62} figure img{max-width:100%;height:auto;border-radius:.75rem} figcaption{font-size:.875rem;color:#525252;margin-top:.5rem}
-</style></BaseLayout>
+</style>
+  <FAQAccordion faqs={reviewedBuyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+
+</BaseLayout>

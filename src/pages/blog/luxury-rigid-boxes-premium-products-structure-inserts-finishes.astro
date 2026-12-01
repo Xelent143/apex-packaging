@@ -21,8 +21,13 @@ const article = {
   ...buildArticleSchema({ title, description, url, datePublished, author: 'Apex Packaging Solutions' }),
   dateModified
 };
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { additionalBuyerFaqs } from '../../data/additionalBuyerFaqs';
+import { buildFAQSchema as buildAdditionalFAQSchema } from '../../lib/schema';
+const reviewedBuyerFaqs = additionalBuyerFaqs['/blog/luxury-rigid-boxes-premium-products-structure-inserts-finishes'];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[breadcrumb, article]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[breadcrumb, article, buildAdditionalFAQSchema(reviewedBuyerFaqs)]}>
   <PageHeader
     eyebrow="Knowledge base · Presentation packaging"
     heading="Rigid box design: structure, inserts and sample checks."
@@ -104,6 +109,9 @@ const article = {
       </ul>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={reviewedBuyerFaqs} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Rigid Boxes', href: '/industries/rigid-boxes', description: 'Review the commercial rigid-box page and request project pricing.' },

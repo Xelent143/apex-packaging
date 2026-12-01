@@ -5,8 +5,13 @@ const title = "Enough Boxes, Too Few Kits: Match Packaging Component Quantities"
 const description = "Calculate complete packable kits from boxes, inserts and sleeves. Set component quantities, receiving checks and shortage decisions for Canadian and US buyers.";
 const image = '/images/blog/2026-12-01/matched-kit-components.webp';
 const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/matched-packaging-components-complete-kits', datePublished: '2026-12-01', author: 'Apex Packaging Solutions' }), image: `https://apexpackagingsolutions.com${image}` };
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { additionalBuyerFaqs } from '../../data/additionalBuyerFaqs';
+import { buildFAQSchema as buildAdditionalFAQSchema } from '../../lib/schema';
+const reviewedBuyerFaqs = additionalBuyerFaqs['/blog/matched-packaging-components-complete-kits'];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema, buildAdditionalFAQSchema(reviewedBuyerFaqs)]}>
 <header class="border-b border-neutral-200 bg-[#f7f2e8] py-10 md:py-16"><div class="container max-w-wide grid items-center gap-8 lg:grid-cols-2"><div><p class="eyebrow">Kit procurement · <time datetime="2026-12-01">December 1, 2026</time></p><h1 class="mt-4 font-display text-4xl font-extrabold leading-tight md:text-5xl">{title}</h1><p class="mt-5 text-lg leading-relaxed text-neutral-600">Buy against the number of complete packs you can assemble, then check each component that makes that number possible.</p></div><img src={image} alt="Fictional Ovelo House gift kit with an empty compartment beside spare cartons and sleeves" width="1536" height="1024" loading="eager" fetchpriority="high" class="w-full rounded-xl"/></div></header>
 <article class="container max-w-default prose-apex py-12 md:py-20">
 <p>A launch team orders 2,400 presentation boxes, 2,400 inserts and 4,800 printed sleeves. The total number of pieces delivered matches the total ordered. Yet the packing line cannot finish 2,400 kits. The reason is simple: an extra insert cannot replace a missing sleeve.</p>
@@ -43,4 +48,7 @@ const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/
 <p>Apex Packaging Solutions is a Canada-based packaging supplier and project coordinator in London, Ontario, serving Canadian and US business buyers with qualified overseas production. Component sourcing, assembly scope and delivery requirements are agreed for each project. <a href="/contact">Share your kit component list and launch quantity with Apex</a> to discuss a coordinated specification and quotation.</p>
 </article><style>
 .table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:650px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}figcaption{font-size:.9rem;color:#525252;margin-top:.5rem}
-</style></BaseLayout>
+</style>
+  <FAQAccordion faqs={reviewedBuyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+
+</BaseLayout>

@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -18,9 +19,9 @@ const breadcrumb = buildBreadcrumbSchema([
 ]);
 const article = buildArticleSchema({ title, description, url, datePublished, author: 'Apex Packaging Solutions' });
 const faq = buildFAQSchema([
-  { q: 'How can buyers speed up custom packaging production?', a: 'Send complete dimensions, product weight, artwork files, quantity, delivery location, approval contact, and target date in the first request. Missing information is the most common delay.' },
-  { q: 'What slows packaging orders down most often?', a: 'Artwork revisions, missing dieline details, unclear quantities, late approvals, unavailable materials, complex finishes, and freight assumptions usually create the biggest delays.' },
-  { q: 'Can fast turnaround packaging still be custom printed?', a: 'Yes, but the print method, artwork readiness, colour requirements, proofing process, and quantity decide how fast the order can move.' }
+  { q: 'How can buyers speed up custom packaging production?', a: "Send complete dimensions, product weight, artwork files, quantity, delivery location, approval contact, and target date in the first request. Missing information is the most common delay. For this decision, review colour under agreed lighting, fold performance, finish adhesion and readable codes with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
+  { q: 'What slows packaging orders down most often?', a: "Artwork revisions, missing dieline details, unclear quantities, late approvals, unavailable materials, complex finishes, and freight assumptions usually create the biggest delays. For this decision, review colour under agreed lighting, fold performance, finish adhesion and readable codes with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
+  { q: 'Can fast turnaround packaging still be custom printed?', a: "Yes, but the print method, artwork readiness, colour requirements, proofing process, and quantity decide how fast the order can move. Separate artwork and sample approval, manufacture, freight and customs clearance in the schedule. Give the required in-hand date and receiving postal or ZIP code, and confirm milestones before booking a launch; a production estimate is not a guaranteed delivery date." }
 ]);
 ---
 <BaseLayout title="Fast Turnaround Packaging Canada" description={description} image={image} schemaBlocks={[breadcrumb, article, faq]}>
@@ -83,6 +84,9 @@ const faq = buildFAQSchema([
       <p>Fast turnaround packaging is built from prepared details: product size, quantity, artwork, approval ownership, material expectations, delivery location, and a realistic in-hand date. Send Apex the full RFQ early, and the team can recommend the quickest route that still protects the product and supports the brand.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Design Support', href: '/design-support', description: 'Dieline and artwork support before production.' },

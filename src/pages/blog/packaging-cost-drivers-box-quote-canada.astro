@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -18,9 +19,9 @@ const breadcrumb = buildBreadcrumbSchema([
 ]);
 const article = buildArticleSchema({ title, description, url, datePublished, author: 'Apex Packaging Solutions' });
 const faq = buildFAQSchema([
-  { q: 'What affects custom packaging cost the most?', a: 'Size, material, order quantity, print coverage, tooling, finishing, freight, sampling, and the complexity of inserts or special structures usually have the biggest impact.' },
-  { q: 'Does a higher MOQ always lower the price?', a: 'A higher quantity usually lowers the unit price, but it can increase cash tied up in inventory. The best quantity balances unit cost, storage, forecast accuracy, and reorder timing.' },
-  { q: 'How can buyers get a faster packaging quote?', a: 'Send dimensions, product weight, quantity, material preference, artwork status, print requirements, delivery location, and target date in the first request.' }
+  { q: 'What affects custom packaging cost the most?', a: "Size, material, order quantity, print coverage, tooling, finishing, freight, sampling, and the complexity of inserts or special structures usually have the biggest impact. Compare identical material grades, usable dimensions, printing, inserts and order quantities. Confirm CAD or USD, tooling and sample charges, freight and responsibility for clearance, duties and taxes; a unit price alone does not establish the cost at your Canadian or US receiving location." },
+  { q: 'Does a higher MOQ always lower the price?', a: "A higher quantity usually lowers the unit price, but it can increase cash tied up in inventory. The best quantity balances unit cost, storage, forecast accuracy, and reorder timing. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing." },
+  { q: 'How can buyers get a faster packaging quote?', a: "Send dimensions, product weight, quantity, material preference, artwork status, print requirements, delivery location, and target date in the first request. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." }
 ]);
 ---
 <BaseLayout title="Packaging Cost Drivers Canada" description={description} image={image} schemaBlocks={[breadcrumb, article, faq]}>
@@ -73,6 +74,9 @@ const faq = buildFAQSchema([
       <p>The fastest way to get a reliable packaging quote is to send a complete RFQ: size, product weight, quantity, material preference, artwork status, print requirements, delivery location, timeline, and any inserts or sustainability needs. Apex can then price the real package and flag where cost can be reduced without weakening protection or brand presentation.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Request a Quote', href: '/contact', description: 'Send dimensions, artwork, and order details for production pricing.' },

@@ -5,8 +5,13 @@ const title = 'How Much Is Faster Box Assembly Worth?';
 const description = 'Measure packing time and calculate the carton-price premium your labour savings can support, with a break-even example for Canadian and US packaging buyers.';
 const image = '/images/blog/2026-11-27/box-assembly-bench.webp';
 const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/box-assembly-labour-cost-break-even', datePublished: '2026-11-27', author: 'Apex Packaging Solutions' }), image: `https://apexpackagingsolutions.com${image}` };
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { additionalBuyerFaqs } from '../../data/additionalBuyerFaqs';
+import { buildFAQSchema as buildAdditionalFAQSchema } from '../../lib/schema';
+const reviewedBuyerFaqs = additionalBuyerFaqs['/blog/box-assembly-labour-cost-break-even'];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema, buildAdditionalFAQSchema(reviewedBuyerFaqs)]}>
 <header class="border-b border-neutral-200 bg-[#f7f2e8] py-10 md:py-16"><div class="container max-w-wide grid items-center gap-8 lg:grid-cols-2"><div><p class="eyebrow">Packing economics · <time datetime="2026-11-27">November 27, 2026</time></p><h1 class="mt-4 font-display text-4xl font-extrabold leading-tight md:text-5xl">{title}</h1><p class="mt-5 text-lg leading-relaxed text-neutral-600">Put a measured value on seconds saved before accepting a more expensive carton.</p></div><img src={image} alt="Fictional Alder Quay carton beside a flat corrugated blank, stopwatch and tape dispenser on a packing bench" width="1536" height="1024" loading="eager" fetchpriority="high" class="w-full rounded-xl" /></div></header>
 <article class="container max-w-default prose-apex py-12 md:py-20">
 <p>A carton that costs more to buy may cost less to pack. The purchasing question is how much more you can justify paying, using evidence from your own station. A supplier demonstration of one quickly opened box is a useful starting point, but it leaves out replenishment, product loading, closure and the packs that need a second attempt.</p>
@@ -49,4 +54,7 @@ const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/
 <p>Apex Packaging Solutions is based in London, Ontario, serving Canadian and US businesses as a supplier and project coordinator working with qualified overseas production facilities. Project specifications, quantities, sampling and delivery arrangements require confirmation. <a href="/contact">Contact Apex with your current pack and assembly measurements</a> to discuss alternatives that can be evaluated against your actual packing operation.</p>
 </article><style>
 .table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:560px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}
-</style></BaseLayout>
+</style>
+  <FAQAccordion faqs={reviewedBuyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+
+</BaseLayout>

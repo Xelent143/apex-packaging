@@ -21,8 +21,13 @@ const article = {
   ...buildArticleSchema({ title, description, url, datePublished, author: 'Apex Packaging Solutions' }),
   dateModified
 };
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { additionalBuyerFaqs } from '../../data/additionalBuyerFaqs';
+import { buildFAQSchema as buildAdditionalFAQSchema } from '../../lib/schema';
+const reviewedBuyerFaqs = additionalBuyerFaqs['/blog/how-to-choose-material-for-a-stand-up-pouch'];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[breadcrumb, article]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[breadcrumb, article, buildAdditionalFAQSchema(reviewedBuyerFaqs)]}>
   <PageHeader
     eyebrow="Knowledge base · Flexible packaging"
     heading="How to choose stand-up pouch materials."
@@ -105,6 +110,9 @@ const article = {
       </ul>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={reviewedBuyerFaqs} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Custom Bags and Pouches', href: '/industries/custom-mylar-bags', description: 'Review the commercial pouch page and request project pricing.' },

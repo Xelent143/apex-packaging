@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -20,15 +21,15 @@ const article = buildArticleSchema({ title, description, url, datePublished, aut
 const faq = buildFAQSchema([
   {
     q: 'What is retail display packaging?',
-    a: 'Retail display packaging is packaging designed to ship, hold, and present products in store. Common formats include counter trays, shelf displays, PDQs, and pallet displays.'
+    a: "Retail display packaging is packaging designed to ship, hold, and present products in store. Common formats include counter trays, shelf displays, PDQs, and pallet displays. For this decision, review display stability, product facings, replenishment access and scanning on the assembled pack with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
   },
   {
     q: 'What details affect a display packaging quote?',
-    a: 'Product count, loaded weight, display footprint, board grade, print coverage, assembly method, retailer rules, and whether the display ships pre-loaded all affect the quote.'
+    a: "Product count, loaded weight, display footprint, board grade, print coverage, assembly method, retailer rules, and whether the display ships pre-loaded all affect the quote. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
   },
   {
     q: 'Do display boxes need stronger board than normal cartons?',
-    a: 'Often yes. Display packaging may need to hold product weight while remaining open, upright, and presentable through transport, stocking, and customer handling.'
+    a: "Often yes. Display packaging may need to hold product weight while remaining open, upright, and presentable through transport, stocking, and customer handling. For this decision, review display stability, product facings, replenishment access and scanning on the assembled pack with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
   }
 ]);
 ---
@@ -92,6 +93,9 @@ const faq = buildFAQSchema([
       <p>Retail display packaging works when structure, weight, artwork, and stocking method are designed together. A clear RFQ helps Apex quote a display that protects the product in transit and still looks sharp when the customer sees it in store.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Display Boxes', href: '/blog/display-boxes-retail-counter-pallet-merchandising', description: 'Compare counter, shelf, and pallet merchandising formats.' },

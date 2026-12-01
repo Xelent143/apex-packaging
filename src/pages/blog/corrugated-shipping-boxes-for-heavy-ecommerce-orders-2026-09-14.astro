@@ -21,8 +21,13 @@ const article = {
   ...buildArticleSchema({ title, description, url, datePublished, author: 'Apex Packaging Solutions' }),
   dateModified
 };
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { additionalBuyerFaqs } from '../../data/additionalBuyerFaqs';
+import { buildFAQSchema as buildAdditionalFAQSchema } from '../../lib/schema';
+const reviewedBuyerFaqs = additionalBuyerFaqs['/blog/corrugated-shipping-boxes-for-heavy-ecommerce-orders-2026-09-14'];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[breadcrumb, article]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[breadcrumb, article, buildAdditionalFAQSchema(reviewedBuyerFaqs)]}>
   <PageHeader
     eyebrow="Knowledge base · Ecommerce shipping"
     heading="Heavy ecommerce shipping boxes: a buyer’s guide."
@@ -102,6 +107,9 @@ const article = {
       </ul>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={reviewedBuyerFaqs} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Corrugated Shipping Boxes', href: '/services/corrugated-boxes', description: 'Review the commercial corrugated-box page and request project pricing.' },

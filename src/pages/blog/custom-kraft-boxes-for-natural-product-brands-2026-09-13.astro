@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -19,16 +20,16 @@ const breadcrumb = buildBreadcrumbSchema([
 const article = buildArticleSchema({ title, description, url, datePublished, author: 'Apex Packaging Solutions' });
 const faq = buildFAQSchema([
   {
-    q: 'What should buyers include in a custom kraft boxes quote request?',
-    a: 'Send dimensions, product weight, material preference, print requirements, quantity, delivery location, sample needs, and any compliance or sustainability requirements.'
+    q: "What should Canadian and US buyers include when requesting a quotation for custom kraft boxes?",
+    a: "Provide unit dimensions, loaded count, shelf or counter footprint, retailer instructions and barcode locations, quantities for each size and artwork version, and the required arrival date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes. Specify any retailer, material-documentation or testing requirements before the quotation is finalized so competing offers cover the same scope."
   },
   {
-    q: 'How does Apex Packaging Solutions help with custom kraft boxes?',
-    a: 'Apex reviews the product, route, artwork, material choices, and reorder plan so buyers can compare cost, protection, presentation, and lead time before production.'
+    q: "How do I choose custom kraft boxes for Canadian and US orders?",
+    a: "Define unit dimensions, loaded count, shelf or counter footprint, retailer instructions and barcode locations before selecting the structure or finish. Assess display stability, product facings, replenishment access and scanning on the assembled pack, then compare display tooling, reinforcement, assembly format and print coverage on an equivalent basis. Apex can review the brief and quote the available specification; confirm sample scope, minimums, production schedule and destination delivery responsibilities in writing."
   },
   {
-    q: 'When should samples be requested?',
-    a: 'Samples should be requested when the product is fragile, the fit is tight, artwork is new, the order is a launch, or the packaging will be used for retail display.'
+    q: "What should samples for custom kraft boxes for natural product brands demonstrate before production?",
+    a: "Use the actual contents to assess display stability, product facings, replenishment access and scanning on the assembled pack. An unprinted structural sample checks fit and assembly; a printed or finished sample is needed to assess appearance and may have its own limitations. Agree sample cost, timing, materials represented and the required validation before ordering. Retain the approved revision and sample reference for production and reorders."
   }
 ]);
 ---
@@ -86,6 +87,9 @@ const faq = buildFAQSchema([
       <p>Strong custom kraft boxes programs come from clear specifications. When buyers define the product, route, material, print, samples, and reorder plan before asking for pricing, Apex can recommend packaging that protects the product, presents the brand clearly, and supports repeatable purchasing.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Relevant packaging service', href: '/services/custom-kraft-boxes', description: 'Review Apex packaging options connected to this buyer guide.' },

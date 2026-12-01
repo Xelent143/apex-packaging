@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -25,15 +26,15 @@ const article = buildArticleSchema({
 const faq = buildFAQSchema([
   {
     q: 'Are corrugated food boxes usually direct-food-contact packaging?',
-    a: 'Usually no. Corrugated is often the outer shipper or master case, while the direct-contact layer is a liner, bag, pouch, tray, or wrapped primary pack chosen for the specific food application.'
+    a: "Usually no. Corrugated is often the outer shipper or master case, while the direct-contact layer is a liner, bag, pouch, tray, or wrapped primary pack chosen for the specific food application. Identify the actual contact surface, food type, temperature and contact duration. Request documentation for the proposed board, film, inks, coatings and adhesives where relevant, with the responsible food-safety reviewer confirming suitability for the intended Canadian or US use."
   },
   {
     q: 'What changes between dry-food, chilled-food, and bulk-food corrugated specs?',
-    a: 'The main changes are moisture exposure, pallet stacking load, ventilation, and the pack pattern inside the case. Dry foods often prioritize print and cube efficiency, chilled products need more moisture resistance, and bulk loads need stronger board and pallet stability.'
+    a: "The main changes are moisture exposure, pallet stacking load, ventilation, and the pack pattern inside the case. Dry foods often prioritize print and cube efficiency, chilled products need more moisture resistance, and bulk loads need stronger board and pallet stability. Specify the storage duration, humidity or temperature exposure, stacking and protection from contamination. Request the supplier’s handling limits for the quoted construction and check the packaging after conditioning before relying on an earlier dry-room trial."
   },
   {
     q: 'What should buyers include in a food-packaging RFQ?',
-    a: 'Send pack count, product weight, case dimensions, route temperature, moisture exposure, pallet pattern, labeling needs, and whether the quote includes liners, polybags, or only the corrugated outer case.'
+    a: "Send pack count, product weight, case dimensions, route temperature, moisture exposure, pallet pattern, labeling needs, and whether the quote includes liners, polybags, or only the corrugated outer case. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
   }
 ]);
 ---
@@ -143,6 +144,9 @@ const faq = buildFAQSchema([
       <p>If your food program needs corrugated outers, liners, or bag-and-box coordination, send Apex the pack count, route conditions, and pallet pattern first. That is enough to review whether the right answer is a standard RSC, a vented die-cut case, a heavier board grade, or a broader food-packaging kit quoted as one system.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Corrugated Boxes', href: '/services/corrugated-boxes', description: 'RSC, die-cut, printed, and higher-strength corrugated cases for Canadian shipping programs.' },

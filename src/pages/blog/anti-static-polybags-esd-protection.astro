@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -25,15 +26,15 @@ const article = buildArticleSchema({
 const faq = buildFAQSchema([
   {
     q: 'Are pink anti-static bags the same as static-shielding bags?',
-    a: 'No. Pink anti-static bags reduce static charge buildup on the bag surface, but they do not provide the same shielding as metallized static-shielding bags used for more sensitive electronics.'
+    a: "No. Pink anti-static bags reduce static charge buildup on the bag surface, but they do not provide the same shielding as metallized static-shielding bags used for more sensitive electronics. Define the board, ink or foil reference, finishing sequence and agreed viewing conditions. Approve a representative finished sample where appearance is critical and retain the approved reference; a monitor or unprinted structural sample cannot establish final colour or surface performance."
   },
   {
     q: 'When should a buyer use static-shielding film instead of standard anti-static film?',
-    a: 'Use static-shielding film when bare boards, sensitive assemblies, or ESD-controlled shipping specifications require a stronger barrier against electrostatic discharge during handling and transit.'
+    a: "Use static-shielding film when bare boards, sensitive assemblies, or ESD-controlled shipping specifications require a stronger barrier against electrostatic discharge during handling and transit. Trial the proposed material against the actual product surface and expected contact duration. Document marking, transfer or compatibility limits and retain the approved material grade; a visually similar replacement may behave differently."
   },
   {
     q: 'What should be included in an RFQ for anti-static polybags?',
-    a: 'Send bag type, dimensions, product type, packed quantity, thickness target if known, whether the item is a bare PCB or finished device, any ESD labeling requirements, and the outer carton or foam system used around the bag.'
+    a: "Send bag type, dimensions, product type, packed quantity, thickness target if known, whether the item is a bare PCB or finished device, any ESD labeling requirements, and the outer carton or foam system used around the bag. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
   }
 ]);
 ---
@@ -137,6 +138,9 @@ const faq = buildFAQSchema([
       <p>Send Apex the product type, bag size, sensitivity level, and outer pack details. The quote can then match the film, gauge, and secondary packaging to the real shipping job instead of guessing from a part name alone.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Custom Polybags', href: '/services/polybags', description: 'Flat, gusseted, anti-static, food-safe, and custom-printed film options coordinated through qualified production facilities.' },

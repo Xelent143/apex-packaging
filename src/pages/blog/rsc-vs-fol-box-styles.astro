@@ -17,12 +17,17 @@ const article = buildArticleSchema({
   datePublished: '2026-06-02',
   author: 'Apex Packaging Solutions'
 });
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { additionalBuyerFaqs } from '../../data/additionalBuyerFaqs';
+import { buildFAQSchema as buildAdditionalFAQSchema } from '../../lib/schema';
+const reviewedBuyerFaqs = additionalBuyerFaqs['/blog/rsc-vs-fol-box-styles'];
+
 ---
 <BaseLayout
   title="RSC vs FOL vs Telescoping Boxes — Choosing the Right Style"
   description="A practical guide to Regular Slotted Cartons (RSC), Full Overlap Slotted Cartons (FOL), and telescoping boxes. When each style fits and what it costs."
   image="/images/blog/rsc-vs-die-cut-boxes-generated.png"
-  schemaBlocks={[breadcrumb, article]}
+  schemaBlocks={[breadcrumb, article, buildAdditionalFAQSchema(reviewedBuyerFaqs)]}
 >
   <PageHeader
     eyebrow="Knowledge base · Box styles"
@@ -69,6 +74,9 @@ const article = buildArticleSchema({
       <p>Box style is the structural shell. The cushioning is what saves the product on a drop. For high-value fragile items, the right answer is often an RSC plus a custom-cut foam insert — cheaper than a telescoping box and more protective.</p>
     </div>
   </section>
+
+  <FAQAccordion faqs={reviewedBuyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+
   <RelatedContent items={[
     { title:'ECT-32 vs ECT-44 explained', href:'/blog/ect-explained', description:'Corrugated strength rating guide.' },
     { title:'Polybag thickness guide', href:'/blog/poly-bag-thickness-guide', description:'Choosing the right poly gauge.' },

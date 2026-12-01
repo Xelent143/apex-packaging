@@ -17,9 +17,14 @@ const approvalSteps = [
   ['05', 'Inspect', 'Check print, barcode, labels, scores, seams and opening.'],
   ['06', 'Release', 'Sign the exact sample and production specification.'],
 ];
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { additionalBuyerFaqs } from '../../data/additionalBuyerFaqs';
+import { buildFAQSchema as buildAdditionalFAQSchema } from '../../lib/schema';
+const reviewedBuyerFaqs = additionalBuyerFaqs['/blog/corrugated-box-sample-approval-checklist'];
+
 ---
 
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[breadcrumb, article]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[breadcrumb, article, buildAdditionalFAQSchema(reviewedBuyerFaqs)]}>
   <PageHeader eyebrow="Corrugated box quality" heading={title} lead="Approve the packed system, production specification and acceptance record, not just an empty sample that looks correct." imageSrc={image} imageAlt="Fictional Nova Supply corrugated samples, board swatches and measuring tools arranged for packaging approval" />
   <main>
     <section class="intro-band"><div class="article-shell intro-grid">
@@ -67,6 +72,9 @@ const approvalSteps = [
 
     <section class="cta-band"><div class="article-shell cta-layout"><div><p class="section-kicker light">READY TO SAMPLE</p><h2>Turn the approval into a controlled production brief</h2><p>Reference the exact sample, specification and artwork revision. Apex Packaging Solutions supports Canadian and US buyers with corrugated structure, sampling, print and production coordination.</p></div><a href="/contact">Discuss your box project <span>→</span></a></div></section>
   </main>
+
+  <FAQAccordion faqs={reviewedBuyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+
 </BaseLayout>
 
 <style>

@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -25,7 +26,7 @@ const article = buildArticleSchema({
 const faq = buildFAQSchema([
   {
     q: 'When should a buyer move from ECT-32 to ECT-44 for heavy shipping boxes?',
-    a: 'Move from ECT-32 to ECT-44 when packed weight, pallet stacking, or warehouse dwell time raises the compression risk beyond a standard parcel carton. The trigger is usually a heavier packed load or a taller pallet pattern, not the product category alone.'
+    a: "Move from ECT-32 to ECT-44 when packed weight, pallet stacking, or warehouse dwell time raises the compression risk beyond a standard parcel carton. The trigger is usually a heavier packed load or a taller pallet pattern, not the product category alone. Evaluate the actual product, insert, outer carton and closure as one loaded system for the intended parcel or pallet route. Agree the validation scope and acceptance criteria; a material rating or empty-box sample alone does not demonstrate shipment performance."
   },
   {
     q: 'Is double-wall corrugated always required for heavy products?',
@@ -33,7 +34,7 @@ const faq = buildFAQSchema([
   },
   {
     q: 'What should be included in an RFQ for heavy-duty custom shipping boxes?',
-    a: 'Send inside dimensions, packed weight, product orientation, pallet count, stacking pattern, warehouse dwell time, transit lane, and whether the product needs inserts, foam, or edge protection.'
+    a: "Send inside dimensions, packed weight, product orientation, pallet count, stacking pattern, warehouse dwell time, transit lane, and whether the product needs inserts, foam, or edge protection. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
   }
 ]);
 ---
@@ -131,6 +132,9 @@ const faq = buildFAQSchema([
       <p>Send Apex the packed weight, pallet pattern, and the failure point you are trying to eliminate. The quote can then match board grade, flute, and secondary packaging to the route instead of defaulting to guesswork.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'ECT-32 vs ECT-44', href: '/blog/ect-explained', description: 'Use edge crush ratings correctly before you upgrade the board.' },

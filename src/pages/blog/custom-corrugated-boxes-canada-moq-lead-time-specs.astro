@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -25,15 +26,15 @@ const article = buildArticleSchema({
 const faq = buildFAQSchema([
   {
     q: 'What is the minimum order quantity for custom corrugated boxes?',
-    a: 'Minimum order quantity depends on the box style, dimensions, print method, board grade, quantity, and delivery destination. Apex provides a product-specific minimum with the quotation.'
+    a: "Minimum order quantity depends on the box style, dimensions, print method, board grade, quantity, and delivery destination. Apex provides a product-specific minimum with the quotation. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing."
   },
   {
     q: 'How long do custom corrugated boxes take in Canada?',
-    a: 'Production and shipping timing depends on box style, dimensions, board grade, print method, quantity, approvals, and delivery destination. Apex confirms the schedule in a product-specific quotation.'
+    a: "Production and shipping timing depends on box style, dimensions, board grade, print method, quantity, approvals, and delivery destination. Apex confirms the schedule in a product-specific quotation. Separate artwork and sample approval, manufacture, freight and customs clearance in the schedule. Give the required in-hand date and receiving postal or ZIP code, and confirm milestones before booking a launch; a production estimate is not a guaranteed delivery date."
   },
   {
     q: 'What specs should I send before requesting a corrugated box quote?',
-    a: 'Send inside dimensions, product weight, target quantity, board grade if known, box style, print requirements, delivery address, and any sustainability or certification requirements.'
+    a: "Send inside dimensions, product weight, target quantity, board grade if known, box style, print requirements, delivery address, and any sustainability or certification requirements. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
   }
 ]);
 ---
@@ -145,6 +146,9 @@ const faq = buildFAQSchema([
       <p>Send Apex the dimensions, weight, quantity, and timing. If the box style is unclear, the <a href="/design-support">design support team</a> can turn a product spec into a dieline, sample, and production-ready print file.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Corrugated Boxes', href: '/services/corrugated-boxes', description: 'RSC, FOL, die-cut, telescoping, and printed corrugated boxes for Canadian buyers.' },

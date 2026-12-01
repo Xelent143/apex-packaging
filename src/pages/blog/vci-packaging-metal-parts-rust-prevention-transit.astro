@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -25,15 +26,15 @@ const article = buildArticleSchema({
 const faq = buildFAQSchema([
   {
     q: 'When should a buyer use VCI packaging instead of standard poly bags or kraft wrap?',
-    a: 'Use VCI packaging when bare or lightly coated metal parts can corrode during storage or transit. Standard poly or kraft may separate parts, but they do not add the corrosion-inhibiting environment that VCI paper or VCI film is meant to create.'
+    a: "Use VCI packaging when bare or lightly coated metal parts can corrode during storage or transit. Standard poly or kraft may separate parts, but they do not add the corrosion-inhibiting environment that VCI paper or VCI film is meant to create. Trial the proposed material against the actual product surface and expected contact duration. Document marking, transfer or compatibility limits and retain the approved material grade; a visually similar replacement may behave differently."
   },
   {
     q: 'Do metal parts usually need both VCI and desiccant?',
-    a: 'Often yes, especially when the freight lane includes humidity swings, marine exposure, or long dwell time. VCI controls corrosion risk inside the pack, while desiccant helps manage moisture that can still build up in the sealed package.'
+    a: "Often yes, especially when the freight lane includes humidity swings, marine exposure, or long dwell time. VCI controls corrosion risk inside the pack, while desiccant helps manage moisture that can still build up in the sealed package. Trial the proposed material against the actual product surface and expected contact duration. Document marking, transfer or compatibility limits and retain the approved material grade; a visually similar replacement may behave differently."
   },
   {
     q: 'What should be included in a VCI packaging RFQ?',
-    a: 'Send part material, surface finish, unit weight, packing quantity, route, storage duration, current rust problem, and whether the job needs VCI paper, VCI bags, desiccant, partitions, or a corrugated shipping carton quoted together.'
+    a: "Send part material, surface finish, unit weight, packing quantity, route, storage duration, current rust problem, and whether the job needs VCI paper, VCI bags, desiccant, partitions, or a corrugated shipping carton quoted together. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
   }
 ]);
 ---
@@ -124,6 +125,9 @@ const faq = buildFAQSchema([
       <p>If metal parts are arriving clean one week and rusting the next, send Apex the part material, route, and current pack method. That is enough to review whether the fix is VCI paper, VCI bags, desiccant, better blocking, or a full protective-packaging stack built around the actual transit risk.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Protective Packaging', href: '/services/protective-packaging', description: 'VCI paper, VCI film, foam, and moisture-control packaging specified as one system.' },

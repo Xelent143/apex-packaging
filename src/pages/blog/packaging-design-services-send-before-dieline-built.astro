@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -25,15 +26,15 @@ const article = buildArticleSchema({
 const faq = buildFAQSchema([
   {
     q: 'Do buyers need final artwork before a dieline is built?',
-    a: 'No. A structural dieline can usually start from the packed product dimensions, weight, box style target, and any labeling constraints. Final artwork is needed before print approval, not before the structural layout starts.'
+    a: "No. A structural dieline can usually start from the packed product dimensions, weight, box style target, and any labeling constraints. Final artwork is needed before print approval, not before the structural layout starts. Trial the proposed board and closure with the actual contents using the intended manual or machine packing method. Record opening, loading, locking and removal issues before approval, and include assembly labour and storage volume in the cost comparison."
   },
   {
     q: 'What is the biggest mistake in a packaging design RFQ?',
-    a: 'Sending the raw product size instead of the packed product size is the most common problem. Inserts, sleeves, polybags, manuals, and tolerance clearance all affect the final dieline.'
+    a: "Sending the raw product size instead of the packed product size is the most common problem. Inserts, sleeves, polybags, manuals, and tolerance clearance all affect the final dieline. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
   },
   {
     q: 'When should a buyer ask for a physical packaging sample?',
-    a: 'Ask for a sample when the product is fragile, heavy, highly branded, or difficult to fit, or when the team needs to validate pack-out labor before the production order is released.'
+    a: "Ask for a sample when the product is fragile, heavy, highly branded, or difficult to fit, or when the team needs to validate pack-out labor before the production order is released. Check product fit, cut and crease positions, reading order and production-file revisions using the actual contents. Agree whether the sample represents structure, print or final production, and confirm any limitations, charges and approval timing before ordering."
   }
 ]);
 ---
@@ -107,6 +108,9 @@ const faq = buildFAQSchema([
       <p>The objective is not to make the brief look formal. It is to prevent hidden assumptions. Once the design team has the right inputs, it can turn the brief into a dieline, mockup, and sample path that supports both pricing and production. If your team is trying to shorten the time between concept and quote, the highest-leverage move is usually not better artwork. It is sending a better first brief.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Design Support', href: '/design-support', description: 'Dielines, artwork review, and 3D mockups for production-ready packaging.' },

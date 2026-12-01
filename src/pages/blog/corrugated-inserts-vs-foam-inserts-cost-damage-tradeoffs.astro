@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -18,9 +19,9 @@ const breadcrumb = buildBreadcrumbSchema([
 ]);
 const article = buildArticleSchema({ title, description, url, datePublished, author: 'Apex Packaging Solutions' });
 const faq = buildFAQSchema([
-  { q: 'Are corrugated inserts cheaper than foam inserts?', a: 'Usually, but not always. Corrugated inserts often cost less and recycle more easily, while foam inserts can reduce damage on fragile, polished, heavy, or high-value products.' },
-  { q: 'When should buyers choose foam inserts?', a: 'Choose foam inserts when the product is fragile, has a premium finish, needs shock absorption, or cannot touch other components inside the package.' },
-  { q: 'What should be sent before quoting inserts?', a: 'Send product dimensions, weight, photos, fragility notes, drop-test needs, box style, quantity, delivery location, and whether the product requires retail presentation.' }
+  { q: 'Are corrugated inserts cheaper than foam inserts?', a: "Usually, but not always. Corrugated inserts often cost less and recycle more easily, while foam inserts can reduce damage on fragile, polished, heavy, or high-value products. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
+  { q: 'When should buyers choose foam inserts?', a: "Choose foam inserts when the product is fragile, has a premium finish, needs shock absorption, or cannot touch other components inside the package. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
+  { q: 'What should be sent before quoting inserts?', a: "Send product dimensions, weight, photos, fragility notes, drop-test needs, box style, quantity, delivery location, and whether the product requires retail presentation. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." }
 ]);
 ---
 <BaseLayout title="Corrugated Inserts vs Foam Inserts Canada" description={description} image={image} schemaBlocks={[breadcrumb, article, faq]}>
@@ -79,6 +80,9 @@ const faq = buildFAQSchema([
       <p>Corrugated inserts usually win when the product needs structure, separation, and recyclable efficiency. Foam inserts usually win when the product needs shock absorption, surface protection, and a controlled premium presentation. The right RFQ should ask for a protection recommendation, not just the lowest insert price.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Protective Packaging', href: '/services/protective-packaging', description: 'Foam, void fill, inserts, and protective packaging options.' },

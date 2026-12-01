@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -25,15 +26,15 @@ const article = buildArticleSchema({
 const faq = buildFAQSchema([
   {
     q: 'What matters most in a pharmaceutical packaging RFQ?',
-    a: 'The RFQ should define the product format, label and lot-control requirements, cleanliness expectations, transit route, tamper-evidence needs, and whether the quote covers only the carton or the full protective pack.'
+    a: "The RFQ should define the product format, label and lot-control requirements, cleanliness expectations, transit route, tamper-evidence needs, and whether the quote covers only the carton or the full protective pack. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
   },
   {
     q: 'Does pharmaceutical packaging always require a highly customized carton?',
-    a: 'No. Many programs can use standard corrugated or folding-carton formats as long as the specification clearly defines orientation, label panels, protection needs, and any regulated handling details.'
+    a: "No. Many programs can use standard corrugated or folding-carton formats as long as the specification clearly defines orientation, label panels, protection needs, and any regulated handling details. For this decision, review primary-pack fit, leaflet access, code legibility and approved revision control with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
   },
   {
     q: 'When should pharma buyers quote protective packaging with the carton?',
-    a: 'Quote them together when the shipment includes fragile devices, temperature-sensitive kits, inserts, sterile pouches, or any pack that can be rejected because internal movement damages the product or labeling.'
+    a: "Quote them together when the shipment includes fragile devices, temperature-sensitive kits, inserts, sterile pouches, or any pack that can be rejected because internal movement damages the product or labeling. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
   }
 ]);
 ---
@@ -138,6 +139,9 @@ const faq = buildFAQSchema([
       <p>If your current pharma or medical-device shipment is creating label errors, damaged kits, or too much manual receiving work, send Apex the packed unit, the control requirements, and the transit route. That is usually enough to review whether the fix is a better carton layout, a cleaner documented spec, or a protective shipper system built around the actual failure point.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Pharma Boxes', href: '/industries/pharma-boxes', description: 'Audit-ready cartons, cold-chain kits, tamper-evident formats, and medical-device packaging structures.' },

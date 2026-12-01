@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -20,15 +21,15 @@ const article = buildArticleSchema({ title, description, url, datePublished, aut
 const faq = buildFAQSchema([
   {
     q: 'What packaging is best for apparel ecommerce orders?',
-    a: 'Soft apparel often ships well in poly mailers or paper mailers, while premium garments, gift sets, and items that need presentation usually fit better in custom mailer boxes.'
+    a: "Soft apparel often ships well in poly mailers or paper mailers, while premium garments, gift sets, and items that need presentation usually fit better in custom mailer boxes. For this decision, review folded-stack clearance, snagging, colour transfer and return closure with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
   },
   {
     q: 'Should apparel packaging support returns?',
-    a: 'Yes. Ecommerce apparel buyers should consider second-seal strips, tear strips, return instructions, and durable material choices that survive both outbound and return transit.'
+    a: "Yes. Ecommerce apparel buyers should consider second-seal strips, tear strips, return instructions, and durable material choices that survive both outbound and return transit. Test engagement, opening and reclosing on the filled pack through the expected handling cycle. Agree whether labels, tape or another seal are included; a closure that looks secure in a mockup may still need separate transport or performance validation."
   },
   {
     q: 'What should buyers send for an apparel mailer quote?',
-    a: 'Send folded garment dimensions, order mix, target mailer or box style, print requirements, return-seal needs, monthly volume, and delivery locations.'
+    a: "Send folded garment dimensions, order mix, target mailer or box style, print requirements, return-seal needs, monthly volume, and delivery locations. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
   }
 ]);
 ---
@@ -92,6 +93,9 @@ const faq = buildFAQSchema([
       <p>The best apparel mailer is the one that fits the garment, the carrier route, and the return process. When buyers define folded size, order mix, brand finish, and return handling up front, Apex can quote a cleaner packaging program with fewer revisions and a better delivery experience.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Apparel Packaging', href: '/blog/apparel-packaging-boxes-garment-bags-mailers', description: 'Compare garment bags, boxes, and branded mailers for apparel programs.' },

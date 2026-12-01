@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -25,15 +26,15 @@ const article = buildArticleSchema({
 const faq = buildFAQSchema([
   {
     q: 'What is the difference between an RSC box and a die-cut box?',
-    a: 'An RSC (Regular Slotted Carton) uses a standard scored-and-slotted blank with top and bottom flaps meeting at the centre. A die-cut box is made from a custom cutting form, which allows locking tabs, display features, tighter product fit, and non-standard shapes.'
+    a: "An RSC (Regular Slotted Carton) uses a standard scored-and-slotted blank with top and bottom flaps meeting at the centre. A die-cut box is made from a custom cutting form, which allows locking tabs, display features, tighter product fit, and non-standard shapes. For this decision, review complete loaded packout, closure, cushioning and external shipping dimensions with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
   },
   {
     q: 'Which box style usually has the lower minimum order quantity?',
-    a: 'RSC boxes usually support lower practical order quantities because the structure is standard and setup is simpler. Die-cut boxes often need custom tooling or more complex setup, so the practical MOQ is usually higher.'
+    a: "RSC boxes usually support lower practical order quantities because the structure is standard and setup is simpler. Die-cut boxes often need custom tooling or more complex setup, so the practical MOQ is usually higher. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing."
   },
   {
     q: 'When should a buyer move from RSC to die-cut packaging?',
-    a: 'Move to die-cut packaging when product fit, presentation, packing speed, or internal retention matters more than the lowest unit price. Retail kits, subscription packs, irregular shapes, and multi-part assemblies are common triggers.'
+    a: "Move to die-cut packaging when product fit, presentation, packing speed, or internal retention matters more than the lowest unit price. Retail kits, subscription packs, irregular shapes, and multi-part assemblies are common triggers. For this decision, review complete loaded packout, closure, cushioning and external shipping dimensions with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
   }
 ]);
 ---
@@ -127,6 +128,9 @@ const faq = buildFAQSchema([
       <p>Send Apex the dimensions, quantity, and current packing issue. If the standard carton is enough, the quote will stay standard. If the product needs a custom fold pattern, the design team can build a dieline and sample before the production run is released.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Corrugated Boxes', href: '/services/corrugated-boxes', description: 'RSC, FOL, die-cut, telescoping, and printed corrugated box options.' },

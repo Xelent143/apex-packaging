@@ -21,8 +21,13 @@ const article = {
   ...buildArticleSchema({ title, description, url, datePublished, author: 'Apex Packaging Solutions' }),
   dateModified
 };
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { additionalBuyerFaqs } from '../../data/additionalBuyerFaqs';
+import { buildFAQSchema as buildAdditionalFAQSchema } from '../../lib/schema';
+const reviewedBuyerFaqs = additionalBuyerFaqs['/blog/custom-packaging-rfq-template-12-specs-buyers-include'];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[breadcrumb, article]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[breadcrumb, article, buildAdditionalFAQSchema(reviewedBuyerFaqs)]}>
   <PageHeader
     eyebrow="Knowledge base · Procurement"
     heading="Custom packaging RFQ template: 12 required fields."
@@ -98,6 +103,9 @@ const article = {
       </ul>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={reviewedBuyerFaqs} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Request a Quote', href: '/contact', description: 'Send the completed RFQ with product files and delivery details.' },

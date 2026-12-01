@@ -24,15 +24,15 @@ const article = {
 const faq = buildFAQSchema([
   {
     q: 'How should apparel be measured for a poly mailer?',
-    a: 'Measure the product after it is folded, bagged and compressed as it will be packed. Check representative size and fabric variation, then have the supplier confirm usable internal dimensions after seams, flap and closure are considered.'
+    a: "Measure the product after it is folded, bagged and compressed as it will be packed. Check representative size and fabric variation, then have the supplier confirm usable internal dimensions after seams, flap and closure are considered. Measure the final packed product, including labels, caps, wraps and inserts, and state internal versus external dimensions in consistent units. Confirm clearance using representative products at their dimensional limits before approving the production dieline."
   },
   {
     q: 'Does a thicker film automatically make a better mailer?',
-    a: 'No. Thickness is only one variable. Resin and film construction, sealing, seams, puncture and tear behaviour, temperature, contents and handling route all influence performance.'
+    a: "No. Thickness is only one variable. Resin and film construction, sealing, seams, puncture and tear behaviour, temperature, contents and handling route all influence performance. For this decision, review folded-stack clearance, snagging, colour transfer and return closure with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
   },
   {
     q: 'When is a return strip useful?',
-    a: 'A second closure can support a return program when the original mailer remains suitable for reuse. Define the opening method, return closure, instructions and label process together.'
+    a: "A second closure can support a return program when the original mailer remains suitable for reuse. Define the opening method, return closure, instructions and label process together. Test engagement, opening and reclosing on the filled pack through the expected handling cycle. Agree whether labels, tape or another seal are included; a closure that looks secure in a mockup may still need separate transport or performance validation."
   }
 ]);
 ---
@@ -95,12 +95,12 @@ const faq = buildFAQSchema([
       </ul>
 
       <h2>Frequently asked questions</h2>
-      <h3>How should apparel be measured for a poly mailer?</h3>
-      <p>Measure it after folding, bagging and compressing it as it will be packed. Check representative size and fabric variation, then confirm usable dimensions with the supplier.</p>
-      <h3>Does a thicker film automatically make a better mailer?</h3>
-      <p>No. Film construction, sealing, seams, puncture and tear behaviour, contents and route also influence performance.</p>
-      <h3>When is a return strip useful?</h3>
-      <p>A second closure can support a return program when the opened mailer remains suitable for reuse. Define the opening method, return closure, instructions and label process together.</p>
+      <h3>{faq.mainEntity[0].name}</h3>
+      <p>{faq.mainEntity[0].acceptedAnswer.text}</p>
+      <h3>{faq.mainEntity[1].name}</h3>
+      <p>{faq.mainEntity[1].acceptedAnswer.text}</p>
+      <h3>{faq.mainEntity[2].name}</h3>
+      <p>{faq.mainEntity[2].acceptedAnswer.text}</p>
 
       <h2>Primary references</h2>
       <ul>

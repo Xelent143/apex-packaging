@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -25,15 +26,15 @@ const article = buildArticleSchema({
 const faq = buildFAQSchema([
   {
     q: 'What should be quoted together for automotive parts packaging?',
-    a: 'Buyers should usually quote the corrugated carton, any VCI bag or paper, internal dividers or foam, and the pallet-unitization method together. Those items affect one another, and splitting them across separate RFQs often creates gaps in fit or protection.'
+    a: "Buyers should usually quote the corrugated carton, any VCI bag or paper, internal dividers or foam, and the pallet-unitization method together. Those items affect one another, and splitting them across separate RFQs often creates gaps in fit or protection. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
   },
   {
     q: 'When do automotive parts need both VCI and foam?',
-    a: 'Use both when the part can rust and also move, mark, or strike another surface during transit. VCI controls corrosion risk, while foam or dividers control orientation, shock, and contact damage.'
+    a: "Use both when the part can rust and also move, mark, or strike another surface during transit. VCI controls corrosion risk, while foam or dividers control orientation, shock, and contact damage. Trial the proposed material against the actual product surface and expected contact duration. Document marking, transfer or compatibility limits and retain the approved material grade; a visually similar replacement may behave differently."
   },
   {
     q: 'What should be included in an automotive packaging RFQ?',
-    a: 'Send part dimensions, packed weight, part material and finish, pack quantity, route, pallet pattern, current failure mode, and whether the quote should include VCI, inserts, dividers, or only the outer carton.'
+    a: "Send part dimensions, packed weight, part material and finish, pack quantity, route, pallet pattern, current failure mode, and whether the quote should include VCI, inserts, dividers, or only the outer carton. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
   }
 ]);
 ---
@@ -126,6 +127,9 @@ const faq = buildFAQSchema([
       <p>If your current shipment is arriving with rust, contact damage, or unstable pallet loads, send Apex the part details, the route, and the current failure point. That is enough to review whether the fix is a stronger carton, a VCI layer, a fitted insert, better pallet unitization, or a packaging stack that combines all four without unnecessary cost.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Auto Parts Packaging', href: '/industries/auto-parts', description: 'Corrugated, VCI, inserts, and repeat-ship packaging formats for OEM and aftermarket parts.' },

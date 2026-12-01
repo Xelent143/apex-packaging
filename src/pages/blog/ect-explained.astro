@@ -17,12 +17,17 @@ const article = buildArticleSchema({
   datePublished: '2026-06-02',
   author: 'Apex Packaging Solutions'
 });
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { additionalBuyerFaqs } from '../../data/additionalBuyerFaqs';
+import { buildFAQSchema as buildAdditionalFAQSchema } from '../../lib/schema';
+const reviewedBuyerFaqs = additionalBuyerFaqs['/blog/ect-explained'];
+
 ---
 <BaseLayout
   title="ECT-32 vs ECT-44 — What Corrugated Strength Ratings Mean"
   description="ECT (Edge Crush Test) measures the stacking strength of corrugated board. Learn when ECT-32 is enough, when you need ECT-44, and how it affects shipping cost."
   image="/images/blog/custom-corrugated-boxes-generated.png"
-  schemaBlocks={[breadcrumb, article]}
+  schemaBlocks={[breadcrumb, article, buildAdditionalFAQSchema(reviewedBuyerFaqs)]}
 >
   <PageHeader
     eyebrow="Knowledge base · Materials"
@@ -78,6 +83,9 @@ const article = buildArticleSchema({
       <p>ECT measures stacking strength, not puncture resistance. For sharp-edged or pointed contents, specify higher liner weight in addition to a higher ECT. For drop-test concerns, the right answer is usually internal protection (foam inserts, void fill) plus appropriate corrugated, not ECT alone.</p>
     </div>
   </section>
+
+  <FAQAccordion faqs={reviewedBuyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+
   <RelatedContent items={[
     { title:'RSC vs FOL box styles', href:'/blog/rsc-vs-fol-box-styles', description:'Picking the right box style for shipping fragile items.' },
     { title:'Corrugated Boxes service', href:'/services/corrugated-boxes', description:'Specs, MOQs, and lead times for custom corrugated.' },

@@ -179,11 +179,16 @@ const posts = [
   { slug: 'poly-bag-thickness-guide', title: 'Poly bag thickness — when 1.5 mil is enough and when you need 4', description: 'Practical guide to polybag gauges from 1.0 mil to 6.0 mil. Match thickness to product weight, edge sharpness, and stacking pattern.', date: '2026-06-02', read: '7 min' }
 ].sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
 const breadcrumb = buildBreadcrumbSchema([{name:'Home',url:'/'},{name:'Blog',url:'/blog'}]);
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { additionalBuyerFaqs } from '../../data/additionalBuyerFaqs';
+import { buildFAQSchema as buildAdditionalFAQSchema } from '../../lib/schema';
+const reviewedBuyerFaqs = additionalBuyerFaqs['/blog'];
+
 ---
 <BaseLayout
   title="Packaging Knowledge Base — Specs, Materials, Best Practices"
   description="Articles on corrugated strength ratings, box styles, polybag thickness, and other practical packaging specifications from Apex's design and engineering team."
-  schemaBlocks={[breadcrumb]}
+  schemaBlocks={[breadcrumb, buildAdditionalFAQSchema(reviewedBuyerFaqs)]}
 >
   <PageHeader
     eyebrow="Knowledge base"
@@ -210,4 +215,7 @@ const breadcrumb = buildBreadcrumbSchema([{name:'Home',url:'/'},{name:'Blog',url
       </div>
     </div>
   </section>
+
+  <FAQAccordion faqs={reviewedBuyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+
 </BaseLayout>

@@ -24,15 +24,15 @@ const article = {
 const faq = buildFAQSchema([
   {
     q: 'Is a dry-food multipack the same as food-contact packaging?',
-    a: 'Not necessarily. A carton or case may hold already sealed primary packs, or a component may contact food directly. Map every packaging layer and obtain documentation appropriate to its intended use.'
+    a: "Not necessarily. A carton or case may hold already sealed primary packs, or a component may contact food directly. Map every packaging layer and obtain documentation appropriate to its intended use. Identify the actual contact surface, food type, temperature and contact duration. Request documentation for the proposed board, film, inks, coatings and adhesives where relevant, with the responsible food-safety reviewer confirming suitability for the intended Canadian or US use."
   },
   {
     q: 'Can board strength be selected from case weight alone?',
-    a: 'No. Case dimensions, board construction, stacking pattern, storage time, humidity, pallet support, handling and product support all affect performance.'
+    a: "No. Case dimensions, board construction, stacking pattern, storage time, humidity, pallet support, handling and product support all affect performance. For this decision, review filled pack fit, seals, dispensing, aroma or moisture barrier and coding access with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
   },
   {
     q: 'Does a new multipack need a new barcode?',
-    a: 'It may. GS1 Canada explains that different products, packaging formats or packaging levels can require unique identifiers. Confirm the GTIN allocation and retailer requirements with the responsible data owner.'
+    a: "It may. GS1 Canada explains that different products, packaging formats or packaging levels can require unique identifiers. Confirm the GTIN allocation and retailer requirements with the responsible data owner. Reserve the required clear area and keep codes away from folds, windows and reflective effects. Verify a representative finished, assembled pack using the agreed barcode requirements; a successful phone scan or an artwork PDF alone is not a print-quality verification report."
   }
 ]);
 ---
@@ -96,12 +96,12 @@ const faq = buildFAQSchema([
       </ul>
 
       <h2>Frequently asked questions</h2>
-      <h3>Is a dry-food multipack the same as food-contact packaging?</h3>
-      <p>Not necessarily. A box may hold sealed primary packs, or a component may contact food directly. Map every layer and obtain documentation for its intended use.</p>
-      <h3>Can board strength be selected from case weight alone?</h3>
-      <p>No. Case dimensions, construction, stacking, storage, humidity, pallet support, handling and product support also affect performance.</p>
-      <h3>Does a new multipack need a new barcode?</h3>
-      <p>It may. Different products, packaging formats or packaging levels can require unique identifiers. Confirm allocation and retailer requirements with the responsible data owner.</p>
+      <h3>{faq.mainEntity[0].name}</h3>
+      <p>{faq.mainEntity[0].acceptedAnswer.text}</p>
+      <h3>{faq.mainEntity[1].name}</h3>
+      <p>{faq.mainEntity[1].acceptedAnswer.text}</p>
+      <h3>{faq.mainEntity[2].name}</h3>
+      <p>{faq.mainEntity[2].acceptedAnswer.text}</p>
 
       <h2>Primary references</h2>
       <ul>

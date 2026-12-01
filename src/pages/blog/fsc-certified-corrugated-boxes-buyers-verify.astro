@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -25,15 +26,15 @@ const article = buildArticleSchema({
 const faq = buildFAQSchema([
   {
     q: 'What should a buyer confirm before ordering FSC-certified corrugated boxes?',
-    a: 'Confirm the supplier\'s FSC chain-of-custody status, the board grade and liner requested, whether the FSC mark will appear on the box artwork, and what certification paperwork will be issued with the order.'
+    a: "Confirm the supplier's FSC chain-of-custody status, the board grade and liner requested, whether the FSC mark will appear on the box artwork, and what certification paperwork will be issued with the order. Check the entire finished pack, including coatings, windows, adhesives and inserts, against available local collection routes. Recycled content, recyclability and compostability are separate claims; request evidence for the particular claim rather than relying on a kraft appearance or a general material name."
   },
   {
     q: 'Does FSC-certified corrugated mean the box is made from recycled fibre?',
-    a: 'Not necessarily. FSC certification relates to traceable fibre sourcing and chain-of-custody controls. Recycled content is a separate specification and should be requested as its own percentage or material disclosure.'
+    a: "Not necessarily. FSC certification relates to traceable fibre sourcing and chain-of-custody controls. Recycled content is a separate specification and should be requested as its own percentage or material disclosure. Check the entire finished pack, including coatings, windows, adhesives and inserts, against available local collection routes. Recycled content, recyclability and compostability are separate claims; request evidence for the particular claim rather than relying on a kraft appearance or a general material name."
   },
   {
     q: 'Can every corrugated box carry an FSC logo?',
-    a: 'No. The order, material path, and artwork approval all need to support the claim. Buyers should confirm whether the certification is needed on the printed carton, on the invoice, or only in the procurement file.'
+    a: "No. The order, material path, and artwork approval all need to support the claim. Buyers should confirm whether the certification is needed on the printed carton, on the invoice, or only in the procurement file. Check the entire finished pack, including coatings, windows, adhesives and inserts, against available local collection routes. Recycled content, recyclability and compostability are separate claims; request evidence for the particular claim rather than relying on a kraft appearance or a general material name."
   }
 ]);
 ---
@@ -138,6 +139,9 @@ const faq = buildFAQSchema([
       <p>If your team needs FSC-certified corrugated with clear board specs and order documents, send the job through <a href="/services/corrugated-boxes">corrugated boxes</a> or upload the files on the quote form. Apex can review the structure, material path, and artwork claim before production time is committed.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Corrugated Boxes', href: '/services/corrugated-boxes', description: 'RSC, FOL, die-cut, and printed corrugated with FSC-ready specification support.' },

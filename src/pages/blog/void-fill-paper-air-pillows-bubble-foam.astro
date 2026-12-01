@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -20,15 +21,15 @@ const article = buildArticleSchema({ title, description, url, datePublished, aut
 const faq = buildFAQSchema([
   {
     q: 'What void fill works best for ecommerce shipments?',
-    a: 'For many ecommerce orders, paper void fill or air pillows are the practical first options. Paper helps with blocking and branding, while air pillows reduce material weight for light products. The right choice depends on product weight, empty space, and damage pattern.'
+    a: "For many ecommerce orders, paper void fill or air pillows are the practical first options. Paper helps with blocking and branding, while air pillows reduce material weight for light products. The right choice depends on product weight, empty space, and damage pattern. Evaluate the actual product, insert, outer carton and closure as one loaded system for the intended parcel or pallet route. Agree the validation scope and acceptance criteria; a material rating or empty-box sample alone does not demonstrate shipment performance."
   },
   {
     q: 'Is bubble wrap enough for heavy or sharp-edged products?',
-    a: 'Not usually by itself. Bubble wrap cushions surfaces, but heavy or sharp-edged products often still need a stronger corrugated carton, fitted insert, foam support, or better blocking so the item does not migrate inside the box.'
+    a: "Not usually by itself. Bubble wrap cushions surfaces, but heavy or sharp-edged products often still need a stronger corrugated carton, fitted insert, foam support, or better blocking so the item does not migrate inside the box. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
   },
   {
     q: 'What should buyers include in a void-fill RFQ?',
-    a: 'Send the product dimensions, packed weight, fragility points, box size, amount of open void space, shipping method, order quantity, pack-line speed needs, and any sustainability requirement. Those details decide whether paper, air, bubble, or foam makes the most sense.'
+    a: "Send the product dimensions, packed weight, fragility points, box size, amount of open void space, shipping method, order quantity, pack-line speed needs, and any sustainability requirement. Those details decide whether paper, air, bubble, or foam makes the most sense. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
   }
 ]);
 ---
@@ -117,6 +118,9 @@ const faq = buildFAQSchema([
       <p>If the team is seeing damage, oversized cartons, or inconsistent manual packouts, send Apex the product details and the current shipment setup. That is enough to compare lighter dunnage against more engineered protective packaging and decide which void-fill path actually belongs in production.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Protective Packaging', href: '/services/protective-packaging', description: 'Foam, void fill, inserts, and protective-packaging options built around the shipping risk.' },

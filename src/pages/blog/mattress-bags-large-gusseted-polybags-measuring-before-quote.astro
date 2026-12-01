@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -26,15 +27,15 @@ const article = buildArticleSchema({
 const faq = buildFAQSchema([
   {
     q: 'What dimensions are needed for a mattress bag quote?',
-    a: 'Send the compressed or finished mattress length, width, height, packed weight, and whether the bag needs extra clearance for corners, folding, handles, vents, or a closure allowance.'
+    a: "Send the compressed or finished mattress length, width, height, packed weight, and whether the bag needs extra clearance for corners, folding, handles, vents, or a closure allowance. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
   },
   {
     q: 'When should buyers choose a gusseted polybag?',
-    a: 'A gusseted polybag is useful when the product has depth, soft corners, bulky folds, or a shape that needs side expansion instead of a flat two-dimensional bag.'
+    a: "A gusseted polybag is useful when the product has depth, soft corners, bulky folds, or a shape that needs side expansion instead of a flat two-dimensional bag. For this decision, review filled fit, puncture resistance, seals, opening and the intended equipment settings with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
   },
   {
     q: 'Does film gauge matter for large bags?',
-    a: 'Yes. Large bags often fail from handling stress, edge rub, seal strain, or drag across warehouse surfaces. Gauge should be selected from product weight, surface texture, bag size, and the handling route.'
+    a: "Yes. Large bags often fail from handling stress, edge rub, seal strain, or drag across warehouse surfaces. Gauge should be selected from product weight, surface texture, bag size, and the handling route. For this decision, review filled fit, puncture resistance, seals, opening and the intended equipment settings with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
   }
 ]);
 ---
@@ -117,6 +118,9 @@ const faq = buildFAQSchema([
       <p>Large poly packaging is easier to price when the bag is treated as part of the handling system. The right size reduces operator frustration. The right gauge reduces damage claims. The right gusset keeps the package from looking strained. That is why a few measurements before quoting can save time, material, and rework after the first sample.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Polybags', href: '/services/polybags', description: 'Custom LDPE, HDPE, gusseted, wicketed, anti-static, and specialty polybag programs.' },

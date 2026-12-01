@@ -15,11 +15,16 @@ const steps = [
   { title: 'Production', meta: '05', description: 'Qualified overseas production facilities manufacture the approved packaging under coordinated quality checks.' },
   { title: 'Deliver', meta: '06', description: 'Apex coordinates shipping and doorstep delivery to Canada, the United States, and international destinations.' }
 ];
+import FAQAccordion from '../components/sections/FAQAccordion.astro';
+import { additionalBuyerFaqs } from '../data/additionalBuyerFaqs';
+import { buildFAQSchema as buildAdditionalFAQSchema } from '../lib/schema';
+const reviewedBuyerFaqs = additionalBuyerFaqs['/about'];
+
 ---
 <BaseLayout
   title="About Apex Packaging Solutions | Canada-Based Packaging Company"
   description="Meet London, Ontario-based Apex, coordinating custom packaging projects through overseas production facilities for Canada, the US and selected international markets."
-  schemaBlocks={[breadcrumb]}
+  schemaBlocks={[breadcrumb, buildAdditionalFAQSchema(reviewedBuyerFaqs)]}
 >
   <PageHeader
     eyebrow="About"
@@ -69,6 +74,9 @@ const steps = [
     heading="From brief to doorstep delivery — six coordinated steps."
     steps={steps}
   />
+
+
+  <FAQAccordion faqs={reviewedBuyerFaqs} heading="Buyer FAQs for Canada and the USA" />
 
   <CTABand
     heading="For procurement teams comparing quotes, the right next step is sending the spec."

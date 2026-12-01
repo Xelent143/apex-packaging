@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -25,15 +26,15 @@ const article = buildArticleSchema({
 const faq = buildFAQSchema([
   {
     q: 'When should a buyer choose stretch film instead of shrink film?',
-    a: 'Choose stretch film when the job is standard pallet unitization, especially if the load ships on mixed-SKU pallets, manual wrappers, or stretch-wrap machines. It gives containment without a heat process and is usually the first review path for warehouse pallet wrapping.'
+    a: "Choose stretch film when the job is standard pallet unitization, especially if the load ships on mixed-SKU pallets, manual wrappers, or stretch-wrap machines. It gives containment without a heat process and is usually the first review path for warehouse pallet wrapping. Define the board, ink or foil reference, finishing sequence and agreed viewing conditions. Approve a representative finished sample where appearance is critical and retain the approved reference; a monitor or unprinted structural sample cannot establish final colour or surface performance."
   },
   {
     q: 'Is shrink film stronger than stretch film for pallet protection?',
-    a: 'Not automatically. Shrink film can create a tight, tamper-evident wrap when the load and equipment are suited to it, but many pallet programs are better served by correctly specified machine or hand stretch film plus edge protection and proper pallet patterns.'
+    a: "Not automatically. Shrink film can create a tight, tamper-evident wrap when the load and equipment are suited to it, but many pallet programs are better served by correctly specified machine or hand stretch film plus edge protection and proper pallet patterns. Define the board, ink or foil reference, finishing sequence and agreed viewing conditions. Approve a representative finished sample where appearance is critical and retain the approved reference; a monitor or unprinted structural sample cannot establish final colour or surface performance."
   },
   {
     q: 'What should be included in a pallet-film RFQ?',
-    a: 'Send pallet dimensions, total loaded weight, stack height, whether wrapping is manual or machine-assisted, containment failures today, shipping lane, and whether the load needs tamper evidence, weather protection, or bundling.'
+    a: "Send pallet dimensions, total loaded weight, stack height, whether wrapping is manual or machine-assisted, containment failures today, shipping lane, and whether the load needs tamper evidence, weather protection, or bundling. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
   }
 ]);
 ---
@@ -124,6 +125,9 @@ const faq = buildFAQSchema([
       <p>Send Apex the pallet footprint, wrapping method, and the containment problem you need to solve. That is enough to quote the film, edge protection, and related packaging changes that actually reduce damage on the dock and in transit.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Industrial & Bulk Packaging', href: '/services/industrial-bulk-packaging', description: 'Stretch film, shrink film, Gaylords, edge protectors, and pallet-quantity programs.' },

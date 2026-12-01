@@ -5,8 +5,13 @@ const title = 'Cracked Carton Folds: What to Resolve Before Production';
 const description = 'Evaluate cracked folding-carton creases with a controlled sample comparison, visible defect limits and production approval checks for Canadian and US buyers.';
 const image = '/images/blog/2026-11-28/carton-crease-cracking.webp';
 const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/folding-carton-crease-cracking-approval', datePublished: '2026-11-28', author: 'Apex Packaging Solutions' }), image: `https://apexpackagingsolutions.com${image}` };
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { additionalBuyerFaqs } from '../../data/additionalBuyerFaqs';
+import { buildFAQSchema as buildAdditionalFAQSchema } from '../../lib/schema';
+const reviewedBuyerFaqs = additionalBuyerFaqs['/blog/folding-carton-crease-cracking-approval'];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema, buildAdditionalFAQSchema(reviewedBuyerFaqs)]}>
 <header class="border-b border-neutral-200 bg-[#f7f2e8] py-10 md:py-16"><div class="container max-w-wide grid items-center gap-8 lg:grid-cols-2"><div><p class="eyebrow">Carton quality · <time datetime="2026-11-28">November 28, 2026</time></p><h1 class="mt-4 font-display text-4xl font-extrabold leading-tight md:text-5xl">{title}</h1><p class="mt-5 text-lg leading-relaxed text-neutral-600">A flat artwork proof cannot tell you whether a printed corner will survive assembly.</p></div><img src={image} alt="Fictional Mereva cartons showing exposed white fibres along a dark printed folded corner beside a cleaner comparison corner" width="1536" height="1024" loading="eager" fetchpriority="high" class="w-full rounded-xl" /></div></header>
 <article class="container max-w-default prose-apex py-12 md:py-20">
 <p>A printed carton can look right while it is flat and reveal a white fracture as soon as someone closes it. Approving the artwork alone leaves that failure undiscovered. For a Canadian or US buyer ordering folding cartons, the useful decision is whether the proposed board, finish and converting process can produce an acceptable assembled pack—not whether a supplier can send one attractive flat sheet.</p>
@@ -49,4 +54,7 @@ const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/
 <p>A useful quote request includes photographs of the failure, an unfolded blank, the packed product dimensions and weight, the desired finish and the delivery destination. Ask for a proposed trial and the evidence required to release production, rather than simply requesting thicker stock.</p>
 <p>From its base in London, Ontario, Apex Packaging Solutions coordinates packaging supply for Canadian and US businesses with qualified overseas production facilities. Materials, sampling, order quantities and delivery arrangements are confirmed for each project. <a href="/contact">Send Apex your carton brief and crease photographs</a> to discuss a sample review before placing the production order.</p></article><style>
 .table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:620px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}figcaption{font-size:.9rem;color:#525252;margin-top:.5rem}
-</style></BaseLayout>
+</style>
+  <FAQAccordion faqs={reviewedBuyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+
+</BaseLayout>

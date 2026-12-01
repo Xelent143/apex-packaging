@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -20,15 +21,15 @@ const article = buildArticleSchema({ title, description, url, datePublished, aut
 const faq = buildFAQSchema([
   {
     q: 'What should buyers compare when choosing a packaging supplier in Canada?',
-    a: 'Compare the real lead time, minimum order quantity, certifications, sample process, quote completeness, and how clearly the supplier explains materials, print method, and delivery assumptions.'
+    a: "Compare the real lead time, minimum order quantity, certifications, sample process, quote completeness, and how clearly the supplier explains materials, print method, and delivery assumptions. For this decision, review fit, packing, artwork revisions and the agreed acceptance criteria with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
   },
   {
     q: 'Which certifications matter for packaging suppliers?',
-    a: 'It depends on the product and material. Buyers commonly ask about ISO 9001 quality systems, FSC chain-of-custody for certified corrugated, and food-contact or clean-line documentation when the packaging serves regulated or food-related use cases.'
+    a: "It depends on the product and material. Buyers commonly ask about ISO 9001 quality systems, FSC chain-of-custody for certified corrugated, and food-contact or clean-line documentation when the packaging serves regulated or food-related use cases. For this decision, review colour under agreed lighting, fold performance, finish adhesion and readable codes with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
   },
   {
     q: 'Should buyers request samples before placing a packaging order?',
-    a: 'Yes when fit, print, damage risk, or retail presentation still need validation. The right sample level depends on the risk: a white structural sample, printed proof, or pre-production sample can each solve a different question before the full order starts.'
+    a: "Yes when fit, print, damage risk, or retail presentation still need validation. The right sample level depends on the risk: a white structural sample, printed proof, or pre-production sample can each solve a different question before the full order starts. Check fit, packing, artwork revisions and the agreed acceptance criteria using the actual contents. Agree whether the sample represents structure, print or final production, and confirm any limitations, charges and approval timing before ordering."
   }
 ]);
 ---
@@ -125,6 +126,9 @@ const faq = buildFAQSchema([
       <p>The best packaging supplier in Canada is not just the one with the lowest visible unit cost. It is the one whose lead time, MOQ, documentation, sample process, and quote assumptions fit the job without surprises. Compare those operating details early, and the final PO becomes easier to defend internally and easier to repeat on the next run.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Services Overview', href: '/services', description: 'See Apex service lines for corrugated, mailers, polybags, industrial packaging, and design support.' },

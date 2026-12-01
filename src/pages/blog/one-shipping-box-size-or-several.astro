@@ -5,8 +5,13 @@ const title = 'One Shipping Box Size or Several? Price the Order Mix';
 const description = 'Compare a shared carton with a multi-size box range using order mix, fill, freight and inventory costs before consolidating packaging for Canadian and US orders.';
 const image = '/images/blog/2026-11-29/shared-versus-fitted-cartons.webp';
 const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/one-shipping-box-size-or-several', datePublished: '2026-11-29', author: 'Apex Packaging Solutions' }), image: `https://apexpackagingsolutions.com${image}` };
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { additionalBuyerFaqs } from '../../data/additionalBuyerFaqs';
+import { buildFAQSchema as buildAdditionalFAQSchema } from '../../lib/schema';
+const reviewedBuyerFaqs = additionalBuyerFaqs['/blog/one-shipping-box-size-or-several'];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema, buildAdditionalFAQSchema(reviewedBuyerFaqs)]}>
 <header class="border-b border-neutral-200 bg-[#f7f2e8] py-10 md:py-16"><div class="container max-w-wide grid items-center gap-8 lg:grid-cols-2"><div><p class="eyebrow">Packaging economics · <time datetime="2026-11-29">November 29, 2026</time></p><h1 class="mt-4 font-display text-4xl font-extrabold leading-tight md:text-5xl">{title}</h1><p class="mt-5 text-lg leading-relaxed text-neutral-600">Fewer carton sizes simplify stock. Whether they lower total cost depends on what you ship.</p></div><img src={image} alt="Fictional Orven Studio cartons comparing a fitted textile pack with a larger box containing more paper fill" width="1536" height="1024" loading="eager" fetchpriority="high" class="w-full rounded-xl"/></div></header>
 <article class="container max-w-default prose-apex py-12 md:py-20">
 <p>Retiring two carton sizes can make a packing station look simpler while making every small order more expensive to ship. Keeping every size has its own cost: separate replenishment decisions, storage locations and stock that may outlast the products it was bought for. The buying decision is how many sizes earn their place in your operation.</p>
@@ -41,4 +46,7 @@ const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/
 <p>Retire a size only after the replacement has proved workable and the cost case survives the relevant order mix. Record the assumptions with the decision so that a new product bundle or a seasonal shift prompts a review instead of months of unnoticed overspending.</p>
 <p>Apex Packaging Solutions is based in London, Ontario and coordinates packaging projects for Canadian and US businesses using qualified overseas production facilities. Supply specifications, quantities and delivery arrangements are confirmed for each project. <a href="/contact">Share your carton range and shipment mix with Apex</a> to request a comparison built around the orders you need to pack.</p></article><style>
 .table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:620px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}figcaption{font-size:.9rem;color:#525252;margin-top:.5rem}
-</style></BaseLayout>
+</style>
+  <FAQAccordion faqs={reviewedBuyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+
+</BaseLayout>

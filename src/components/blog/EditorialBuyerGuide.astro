@@ -1,7 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../sections/PageHeader.astro';
-import { buildArticleSchema, buildBreadcrumbSchema } from '../../lib/schema';
+import FAQAccordion from '../sections/FAQAccordion.astro';
+import { additionalBuyerFaqs } from '../../data/additionalBuyerFaqs';
+import { buildArticleSchema, buildBreadcrumbSchema, buildFAQSchema } from '../../lib/schema';
 
 type Metric = { value: string; label: string };
 type Section = { kicker: string; title: string; paragraphs: string[] };
@@ -14,11 +16,12 @@ interface Props {
   checklistTitle: string; checklist: string[]; references: Reference[]; relatedHref: string; relatedLabel: string;
 }
 const p = Astro.props;
+const buyerFaqs = additionalBuyerFaqs[p.url];
 const article = buildArticleSchema({ title: p.title, description: p.description, url: p.url, datePublished: p.dateISO, author: 'Apex Packaging Solutions', image: p.hero });
 const breadcrumb = buildBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Packaging Guides', url: '/blog' }, { name: p.title, url: p.url }]);
 ---
 
-<BaseLayout title={p.title} description={p.description} image={p.hero} schemaBlocks={[breadcrumb, article]}>
+<BaseLayout title={p.title} description={p.description} image={p.hero} schemaBlocks={[breadcrumb, article, ...(buyerFaqs ? [buildFAQSchema(buyerFaqs)] : [])]}>
   <PageHeader eyebrow={p.eyebrow} heading={p.title} lead={p.lead} imageSrc={p.hero} imageAlt={p.heroAlt} />
   <main>
     <section class="guide-intro"><div class="guide-shell intro-grid">
@@ -54,6 +57,8 @@ const breadcrumb = buildBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'P
       <div><p class="kicker light">SOURCE NOTES</p><h2>Use current requirements for the actual project</h2><p>These references support the decision framework. Supplier capabilities, carrier rules, retailer requirements and acceptance limits must be confirmed for the individual order.</p></div>
       <div class="source-links">{p.references.map((r) => <a href={r.href}>{r.label}<span>↗</span></a>)}</div>
     </div></section>
+
+    {buyerFaqs && <FAQAccordion faqs={buyerFaqs} heading="Buyer FAQs for Canada and the USA" />}
 
     <section class="guide-cta"><div class="guide-shell cta-grid"><div><p class="kicker light">NEXT STEP</p><h2>Bring the numbers into the packaging brief</h2><p>Apex Packaging Solutions coordinates custom packaging design, sampling, overseas production and delivery for Canadian and US buyers.</p></div><div><a href="/contact">Discuss your project <span>→</span></a><a class="secondary" href={p.relatedHref}>{p.relatedLabel}</a></div></div></section>
   </main>

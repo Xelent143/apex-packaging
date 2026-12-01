@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -25,15 +26,15 @@ const article = buildArticleSchema({
 const faq = buildFAQSchema([
   {
     q: 'What counts as a low MOQ for custom packaging?',
-    a: 'There is no universal low-MOQ number. Minimums vary by packaging style, size, material, printing method, quantity, tooling, and delivery destination. Apex confirms the minimum in a product-specific quotation.'
+    a: "There is no universal low-MOQ number. Minimums vary by packaging style, size, material, printing method, quantity, tooling, and delivery destination. Apex confirms the minimum in a product-specific quotation. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing."
   },
   {
     q: 'Why do some low-volume packaging quotes still come back expensive?',
-    a: 'Low volume does not remove setup time. New dies, heavy print coverage, multiple inserts, unusual materials, and repeated sample changes all add labour and make a short run less efficient.'
+    a: "Low volume does not remove setup time. New dies, heavy print coverage, multiple inserts, unusual materials, and repeated sample changes all add labour and make a short run less efficient. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
   },
   {
     q: 'What should a buyer send to keep a lower-volume run viable?',
-    a: 'Send packed dimensions, unit weight, quantity target, artwork scope, material preference, delivery postal code, and the date the packaging must be in hand before requesting pricing.'
+    a: "Send packed dimensions, unit weight, quantity target, artwork scope, material preference, delivery postal code, and the date the packaging must be in hand before requesting pricing. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
   }
 ]);
 ---
@@ -137,6 +138,9 @@ const faq = buildFAQSchema([
       <p>If you need a lower-volume packaging run, send the packed dimensions, quantity, artwork scope, and delivery destination first. Apex can quote the right format, flag the setup items that affect MOQ, and help decide whether the job should stay in a short run or move to a larger release.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Corrugated Boxes', href: '/services/corrugated-boxes', description: 'RSC, FOL, die-cut, and printed corrugated formats with MOQ and board guidance.' },

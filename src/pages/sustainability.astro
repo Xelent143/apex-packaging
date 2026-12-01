@@ -4,11 +4,16 @@ import PageHeader from '../components/sections/PageHeader.astro';
 import CTABand from '../components/sections/CTABand.astro';
 import { buildBreadcrumbSchema } from '../lib/schema';
 const breadcrumb = buildBreadcrumbSchema([{name:'Home',url:'/'},{name:'Sustainability',url:'/sustainability'}]);
+import FAQAccordion from '../components/sections/FAQAccordion.astro';
+import { additionalBuyerFaqs } from '../data/additionalBuyerFaqs';
+import { buildFAQSchema as buildAdditionalFAQSchema } from '../lib/schema';
+const reviewedBuyerFaqs = additionalBuyerFaqs['/sustainability'];
+
 ---
 <BaseLayout
   title="Packaging Materials & Sustainability Requirements | Apex"
   description="Discuss material, recycled-content, certification, food-contact and end-of-life requirements for a product-specific packaging quotation."
-  schemaBlocks={[breadcrumb]}
+  schemaBlocks={[breadcrumb, buildAdditionalFAQSchema(reviewedBuyerFaqs)]}
 >
   <PageHeader
     eyebrow="Sustainability"
@@ -34,6 +39,9 @@ const breadcrumb = buildBreadcrumbSchema([{name:'Home',url:'/'},{name:'Sustainab
       <p>Apex will confirm available options, applicable documentation, production timing and delivery terms in the quotation.</p>
     </div>
   </section>
+
+  <FAQAccordion faqs={reviewedBuyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+
   <CTABand
     heading="Have a material or documentation requirement?"
     lead="Send the specification and Apex will confirm available options and documentation for the proposed product."

@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -14,9 +15,9 @@ const focusKeyword = 'display boxes';
 const breadcrumb = buildBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Blog', url: '/blog' }, { name: title, url }]);
 const article = buildArticleSchema({ title, description, url, datePublished, author: 'Apex Packaging Solutions' });
 const faq = buildFAQSchema([
-  { q: 'What should buyers include when requesting display boxes?', a: 'Send dimensions, quantity, product weight, print needs, material preference, delivery location, and any compliance or sustainability requirement before asking for production pricing.' },
-  { q: 'Can Apex quote display boxes for both Canada and the USA?', a: 'Yes. Apex Packaging Solutions supports packaging buyers across Canada and the USA with custom box, mailer, polybag, protective, and product packaging programs.' },
-  { q: 'What usually affects price most?', a: 'Price is usually shaped by size, material, order quantity, print coverage, tooling, finishing, sampling, freight, and whether the project needs a custom insert or special documentation.' }
+  { q: "What should Canadian and US buyers include when requesting a quotation for display boxes?", a: "Provide unit dimensions, loaded count, shelf or counter footprint, retailer instructions and barcode locations, quantities for each size and artwork version, and the required arrival date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes. Specify any retailer, material-documentation or testing requirements before the quotation is finalized so competing offers cover the same scope." },
+  { q: 'Can Apex quote display boxes for both Canada and the USA?', a: "Yes. Apex Packaging Solutions supports packaging buyers across Canada and the USA with custom box, mailer, polybag, protective, and product packaging programs. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
+  { q: 'What usually affects price most?', a: "Price is usually shaped by size, material, order quantity, print coverage, tooling, finishing, sampling, freight, and whether the project needs a custom insert or special documentation. Compare identical material grades, usable dimensions, printing, inserts and order quantities. Confirm CAD or USD, tooling and sample charges, freight and responsibility for clearance, duties and taxes; a unit price alone does not establish the cost at your Canadian or US receiving location." }
 ]);
 ---
 <BaseLayout title={title} description={description} image="/images/home/category-banners/display-boxes-banner.webp" schemaBlocks={[breadcrumb, article, faq]}>
@@ -41,6 +42,9 @@ const faq = buildFAQSchema([
       <p>The fastest path to useful pricing is a complete specification, not a vague request for a custom box. Send Apex the product details, order quantity, channel, artwork status, and delivery requirements. The team can then recommend a package that balances presentation, protection, cost, and production timing.</p>
     </div>
   </section>
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
+
   <RelatedContent items={[{ title: 'display boxes', href: '/industries/display-boxes', description: 'Relevant Apex packaging services for this buyer guide.' },{ title: 'corrugated boxes', href: '/services/corrugated-boxes', description: 'Related guidance for specifications, materials, or quote preparation.' },{ title: 'Request a Quote', href: '/contact', description: 'Send dimensions, artwork, and order details for production pricing.' }]} />
   <CTABand heading="Need pricing for display boxes?" lead="Send product dimensions, quantity, artwork status, and delivery location. Apex will flag the missing details before production." primaryCta={{ label: 'Request a packaging quote', href: '/contact' }} />
 </BaseLayout>

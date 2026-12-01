@@ -17,12 +17,17 @@ const article = buildArticleSchema({
   datePublished: '2026-06-02',
   author: 'Apex Packaging Solutions'
 });
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { additionalBuyerFaqs } from '../../data/additionalBuyerFaqs';
+import { buildFAQSchema as buildAdditionalFAQSchema } from '../../lib/schema';
+const reviewedBuyerFaqs = additionalBuyerFaqs['/blog/poly-bag-thickness-guide'];
+
 ---
 <BaseLayout
   title="Poly Bag Thickness Guide — Choosing the Right Mil Gauge"
   description="Practical guide to polybag gauges from 1.0 mil to 6.0 mil. Match thickness to product weight, edge sharpness, and stacking pattern."
   image="/images/blog/compostable-vs-pcr-polybags-generated.png"
-  schemaBlocks={[breadcrumb, article]}
+  schemaBlocks={[breadcrumb, article, buildAdditionalFAQSchema(reviewedBuyerFaqs)]}
 >
   <PageHeader
     eyebrow="Knowledge base · Polybags"
@@ -85,6 +90,9 @@ const article = buildArticleSchema({
       <p>Example: a 12 lb metal fitting going LTL. Start at 2 mil (medium weight). +2 for sharp edges. +1 for LTL handling. Spec at 5 mil — or step to LLDPE at 3 mil to save cost.</p>
     </div>
   </section>
+
+  <FAQAccordion faqs={reviewedBuyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+
   <RelatedContent items={[
     { title:'Polybags service', href:'/services/polybags', description:'All bag types, gauges, and print options.' },
     { title:'ECT-32 vs ECT-44', href:'/blog/ect-explained', description:'Sister guide on corrugated strength.' },

@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -13,9 +14,9 @@ const image = '/images/home/category-banners/bakery-boxes-banner.webp';
 const breadcrumb = buildBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Blog', url: '/blog' }, { name: title, url }]);
 const article = buildArticleSchema({ title, description, url, datePublished, author: 'Apex Packaging Solutions' });
 const faq = buildFAQSchema([
-  { q: 'How much space should be left around a bakery product?', a: 'Allow enough clearance for the product, any board or insert, and practical packing tolerance. The appropriate clearance depends on the product shape, icing, toppings, handling method and box structure.' },
-  { q: 'What dimensions should be sent for a bakery-box quotation?', a: 'Send the finished product length, width and height, the product weight, any board or insert dimensions, quantity, artwork status and delivery destination.' },
-  { q: 'Can one bakery box size work for several products?', a: 'Sometimes, but only if the fit and protection remain suitable for each product. Mixed product ranges may need separate structures or inserts to avoid movement and presentation issues.' }
+  { q: 'How much space should be left around a bakery product?', a: "Allow enough clearance for the product, any board or insert, and practical packing tolerance. The appropriate clearance depends on the product shape, icing, toppings, handling method and box structure. For this decision, review loaded carrying, grease, condensation, stacking and food-contact suitability with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
+  { q: 'What dimensions should be sent for a bakery-box quotation?', a: "Send the finished product length, width and height, the product weight, any board or insert dimensions, quantity, artwork status and delivery destination. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
+  { q: 'Can one bakery box size work for several products?', a: "Sometimes, but only if the fit and protection remain suitable for each product. Mixed product ranges may need separate structures or inserts to avoid movement and presentation issues. Measure the final packed product, including labels, caps, wraps and inserts, and state internal versus external dimensions in consistent units. Confirm clearance using representative products at their dimensional limits before approving the production dieline." }
 ]);
 ---
 <BaseLayout title="Bakery Box Size Guide | Apex Packaging" description={description} image={image} schemaBlocks={[breadcrumb, article, faq]}>
@@ -36,6 +37,9 @@ const faq = buildFAQSchema([
     <ul><li>Finished length, width, height and packed weight.</li><li>Product photos and the board, tray or insert dimensions.</li><li>Preferred structure, window requirement and artwork status.</li><li>Quantity, delivery destination and required in-hand date.</li><li>Any food-contact or documentation requirement that must be reviewed.</li></ul>
     <p>MOQ, pricing and timing vary with the structure, dimensions, material, print method, quantity and delivery destination. A product-specific quotation confirms the workable options.</p>
   </div></section>
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
+
   <RelatedContent items={[{ title: 'Custom Bakery Boxes', href: '/industries/bakery-boxes', description: 'Review bakery box structures, materials and quotation requirements.' }, { title: 'Bakery packaging for fresh and frozen programs', href: '/blog/bakery-packaging-boxes-for-fresh-and-frozen-programs-2026-09-04', description: 'Plan packaging around handling, product type and the route to market.' }]} />
   <CTABand heading="Need a bakery box sized around the finished product?" lead="Send dimensions, photos, quantity, artwork status and delivery destination for a product-specific quotation." primaryCta={{ label: 'Request a bakery-box quote', href: '/contact' }} />
 </BaseLayout>

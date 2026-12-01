@@ -13,11 +13,16 @@ const breadcrumb = buildBreadcrumbSchema([
 const mapQuery = `${siteConfig.streetAddress}, ${siteConfig.addressLocality}, ${siteConfig.addressRegion} ${siteConfig.postalCode}, ${siteConfig.addressCountry}`;
 const mapsSearchUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery)}`;
 const mapsEmbedUrl = `https://www.google.com/maps?q=${encodeURIComponent(mapQuery)}&z=15&output=embed`;
+import FAQAccordion from '../components/sections/FAQAccordion.astro';
+import { additionalBuyerFaqs } from '../data/additionalBuyerFaqs';
+import { buildFAQSchema as buildAdditionalFAQSchema } from '../lib/schema';
+const reviewedBuyerFaqs = additionalBuyerFaqs['/contact'];
+
 ---
 <BaseLayout
   title="Custom Packaging Quote | Apex Packaging"
   description="Request a custom packaging quote with box type, dimensions, material, printing, finishes, quantity, artwork, and delivery details for Canada or the United States."
-  schemaBlocks={[breadcrumb]}
+  schemaBlocks={[breadcrumb, buildAdditionalFAQSchema(reviewedBuyerFaqs)]}
 >
   <section class="bg-neutral-50 py-10 md:py-16">
     <div class="container max-w-wide">
@@ -229,4 +234,7 @@ const mapsEmbedUrl = `https://www.google.com/maps?q=${encodeURIComponent(mapQuer
       </section>
     </div>
   </section>
+
+  <FAQAccordion faqs={reviewedBuyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+
 </BaseLayout>

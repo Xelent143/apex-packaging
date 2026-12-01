@@ -1,4 +1,5 @@
 ---
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/sections/PageHeader.astro';
 import RelatedContent from '../../components/sections/RelatedContent.astro';
@@ -17,9 +18,9 @@ const breadcrumb = buildBreadcrumbSchema([
 ]);
 const article = buildArticleSchema({ title, description, url, datePublished, author: 'Apex Packaging Solutions' });
 const faq = buildFAQSchema([
-  { q: 'Are compostable polybags better than PCR polybags?', a: 'Not automatically. Compostable bags need the right disposal path and certification. PCR polybags may be better when recycled content, durability, and standard storage performance matter more.' },
-  { q: 'What should buyers verify before ordering compostable polybags?', a: 'Ask for the compostability standard, storage requirements, expected shelf life, print limitations, and whether your customers or waste stream can actually process the material.' },
-  { q: 'What does PCR mean in polybags?', a: 'PCR means post-consumer recycled content. Buyers should ask what percentage is PCR, how it affects strength and appearance, and what documentation supports the recycled-content claim.' }
+  { q: 'Are compostable polybags better than PCR polybags?', a: "Not automatically. Compostable bags need the right disposal path and certification. PCR polybags may be better when recycled content, durability, and standard storage performance matter more. Check the entire finished pack, including coatings, windows, adhesives and inserts, against available local collection routes. Recycled content, recyclability and compostability are separate claims; request evidence for the particular claim rather than relying on a kraft appearance or a general material name." },
+  { q: 'What should buyers verify before ordering compostable polybags?', a: "Ask for the compostability standard, storage requirements, expected shelf life, print limitations, and whether your customers or waste stream can actually process the material. Check the entire finished pack, including coatings, windows, adhesives and inserts, against available local collection routes. Recycled content, recyclability and compostability are separate claims; request evidence for the particular claim rather than relying on a kraft appearance or a general material name." },
+  { q: 'What does PCR mean in polybags?', a: "PCR means post-consumer recycled content. Buyers should ask what percentage is PCR, how it affects strength and appearance, and what documentation supports the recycled-content claim. Check the entire finished pack, including coatings, windows, adhesives and inserts, against available local collection routes. Recycled content, recyclability and compostability are separate claims; request evidence for the particular claim rather than relying on a kraft appearance or a general material name." }
 ]);
 ---
 <BaseLayout title="Compostable vs PCR Polybags Canada" description={description} image="/images/blog/compostable-vs-pcr-polybags-generated.png" schemaBlocks={[breadcrumb, article, faq]}>
@@ -74,6 +75,9 @@ const faq = buildFAQSchema([
       <p>The best choice may be compostable, PCR, conventional LDPE with thinner gauge, or a paper-based alternative. The right answer is the one that protects the product, survives the supply chain, and can be documented honestly. Start with the shipment and the proof behind the claim, then choose the film.</p>
     </div>
   </section>
+
+
+  <FAQAccordion faqs={faq.mainEntity.map((item) => ({ q: item.name, a: item.acceptedAnswer.text }))} heading="Buyer FAQs for Canada and the USA" />
 
   <RelatedContent items={[
     { title: 'Polybags', href: '/services/polybags', description: 'LDPE, HDPE, anti-static, gusseted, garment, and custom-print polybag options.' },
