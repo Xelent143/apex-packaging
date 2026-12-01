@@ -48,7 +48,7 @@ const reasons = [
 
 const topBenefits = [
   { title: 'Custom Made', body: 'Tailored to your brand', icon: 'custom-spec' },
-  { title: 'Custom Quotations', body: 'Built around your specification', icon: 'low-moq' },
+  { title: 'Custom Quotations', body: 'Built around your specification', icon: 'quote-review' },
   { title: 'Material Options', body: 'Confirmed per project', icon: 'sustainable-materials' },
   { title: 'Expert Support', body: "We're here to help", icon: 'design-support' },
   { title: 'Global Shipping', body: 'Delivering worldwide', icon: 'domestic-shipping' }
@@ -81,21 +81,21 @@ const responsiveImageSrcset = (src: string, widths: number[]) => widths.map((wid
 >
   <PackagingBanner />
 
-  <section class="apex-benefit-strip border-y border-[#e1b84d]/30 bg-[#061a2e]">
-    <div class="container max-w-wide overflow-hidden">
-      <div class="-mx-4 flex snap-x overflow-x-auto [scrollbar-width:none] md:mx-0 md:grid md:grid-cols-5 md:overflow-visible [&::-webkit-scrollbar]:hidden">
+  <section class="apex-benefit-strip" aria-label="The Apex packaging advantage">
+    <div class="apex-benefit-strip__panel">
+      <ul class="apex-benefit-strip__list" role="list">
         {topBenefits.map((item) => (
-          <div class="flex min-h-24 min-w-[17rem] snap-start items-center gap-3 border-r border-[#e1b84d]/20 px-5 py-5 last:border-r-0 md:min-w-0 md:px-6">
-            <span class="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#e1b84d] text-[#061a2e] shadow-[0_0_0_3px_rgba(225,184,77,0.16)]">
-              <PackagingIcon name={item.icon} class="h-5 w-5" />
+          <li class="apex-benefit-strip__item">
+            <span class="apex-benefit-strip__icon">
+              <PackagingIcon name={item.icon} class="apex-benefit-strip__glyph" />
             </span>
-            <span>
-              <strong class="block font-display text-sm font-extrabold text-[#f6ce62] md:text-base">{item.title}</strong>
-              <span class="mt-1 block text-xs font-semibold text-[#eec252] md:text-sm">{item.body}</span>
-            </span>
-          </div>
+            <div class="apex-benefit-strip__copy">
+              <h2>{item.title}</h2>
+              <p>{item.body}</p>
+            </div>
+          </li>
         ))}
-      </div>
+      </ul>
     </div>
   </section>
 
@@ -502,6 +502,89 @@ const responsiveImageSrcset = (src: string, widths: number[]) => widths.map((wid
 </BaseLayout>
 
 <style>
+  .apex-benefit-strip {
+    padding: 28px clamp(16px, 3.5vw, 64px);
+    background: #fffdf8;
+  }
+  .apex-benefit-strip__panel {
+    max-width: 1560px;
+    margin: 0 auto;
+    padding: 36px 12px;
+    border: 1px solid #243c4e;
+    border-radius: 16px;
+    background: #071c2c;
+    box-shadow: 0 12px 28px rgba(7, 28, 44, .08);
+  }
+  .apex-benefit-strip__list {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .apex-benefit-strip__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    min-width: 0;
+    padding: 0 18px;
+    text-align: center;
+  }
+  .apex-benefit-strip__item + .apex-benefit-strip__item {
+    border-left: 1px solid #304352;
+  }
+  .apex-benefit-strip__icon {
+    display: grid;
+    width: 56px;
+    height: 56px;
+    flex-shrink: 0;
+    place-items: center;
+    color: #e4c27c;
+    border: 1px solid #665a3d;
+    border-radius: 14px;
+    background: #122937;
+  }
+  .apex-benefit-strip__icon :global(svg) { width: 34px; height: 34px; }
+  .apex-benefit-strip__copy h2 {
+    margin: 0;
+    color: #fffdf7;
+    font-family: Archivo, Inter, sans-serif;
+    font-size: clamp(16px, 1.3vw, 21px);
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -.015em;
+  }
+  .apex-benefit-strip__copy p {
+    max-width: 23ch;
+    margin: 8px auto 0;
+    color: #bcc9d1;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.55;
+  }
+  @media (max-width: 900px) {
+    .apex-benefit-strip__panel { padding: 12px 24px; }
+    .apex-benefit-strip__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .apex-benefit-strip__item { flex-direction: row; gap: 14px; padding: 22px 16px; text-align: left; }
+    .apex-benefit-strip__item + .apex-benefit-strip__item { border-left: 0; }
+    .apex-benefit-strip__item:nth-child(n+3) { border-top: 1px solid #304352; }
+    .apex-benefit-strip__item:last-child { grid-column: 1 / -1; justify-content: center; }
+    .apex-benefit-strip__copy p { margin: 6px 0 0; }
+  }
+  @media (max-width: 540px) {
+    .apex-benefit-strip { padding: 18px 16px; }
+    .apex-benefit-strip__panel { padding: 4px 20px; border-radius: 12px; }
+    .apex-benefit-strip__list { grid-template-columns: 1fr; }
+    .apex-benefit-strip__item { padding: 19px 0; gap: 18px; }
+    .apex-benefit-strip__item:nth-child(n+2) { border-top: 1px solid #304352; }
+    .apex-benefit-strip__item:last-child { justify-content: flex-start; }
+    .apex-benefit-strip__copy h2 { font-size: 17px; }
+    .apex-benefit-strip__copy p { max-width: none; font-size: 13px; }
+    .apex-benefit-strip__icon { width: 48px; height: 48px; border-radius: 12px; }
+    .apex-benefit-strip__icon :global(svg) { width: 30px; height: 30px; }
+  }
+
   .apex-category-card {
     overflow: hidden;
     border: 1px solid #dfd2b8;
