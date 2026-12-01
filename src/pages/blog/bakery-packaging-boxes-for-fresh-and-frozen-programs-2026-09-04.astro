@@ -24,15 +24,15 @@ const article = {
 const faqItems = [
   {
     q: 'Does paperboard automatically make a package suitable for direct food contact?',
-    a: "No. The responsible food business should verify that every food-contact material is suitable for its intended use and obtain appropriate supplier documentation for the actual construction, food and conditions. Identify the actual contact surface, food type, temperature and contact duration. Request documentation for the proposed board, film, inks, coatings and adhesives where relevant, with the responsible food-safety reviewer confirming suitability for the intended Canadian or US use."
+    a: "Confirm the complete material specification and supporting documentation for the intended food-contact use."
   },
   {
     q: 'When should grease or moisture resistance be specified?',
-    a: "Base the requirement on the actual product, cooling state, fat and moisture exposure, storage time, temperature route and whether the food contacts the package directly. A barrier should not be selected from the product name alone. For this decision, review loaded carrying, grease, condensation, stacking and food-contact suitability with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
+    a: "Specify it when food, condensation or storage conditions could compromise the packaging."
   },
   {
     q: 'Can fresh and frozen bakery products use the same packaging specification?',
-    a: "That should not be assumed. Freezing, condensation, thawing, storage duration, handling and sales route can change package requirements, so each intended condition needs a documented review. Specify the storage duration, humidity or temperature exposure, stacking and protection from contamination. Request the supplier’s handling limits for the quoted construction and check the packaging after conditioning before relying on an earlier dry-room trial."
+    a: "Not automatically; validate each pack for its temperature, moisture and handling conditions."
   }
 ];
 const faq = buildFAQSchema(faqItems);

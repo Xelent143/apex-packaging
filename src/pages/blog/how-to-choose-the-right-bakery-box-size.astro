@@ -14,9 +14,9 @@ const image = '/images/home/category-banners/bakery-boxes-banner.webp';
 const breadcrumb = buildBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Blog', url: '/blog' }, { name: title, url }]);
 const article = buildArticleSchema({ title, description, url, datePublished, author: 'Apex Packaging Solutions' });
 const faq = buildFAQSchema([
-  { q: 'How much space should be left around a bakery product?', a: "Allow enough clearance for the product, any board or insert, and practical packing tolerance. The appropriate clearance depends on the product shape, icing, toppings, handling method and box structure. For this decision, review loaded carrying, grease, condensation, stacking and food-contact suitability with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-  { q: 'What dimensions should be sent for a bakery-box quotation?', a: "Send the finished product length, width and height, the product weight, any board or insert dimensions, quantity, artwork status and delivery destination. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-  { q: 'Can one bakery box size work for several products?', a: "Sometimes, but only if the fit and protection remain suitable for each product. Mixed product ranges may need separate structures or inserts to avoid movement and presentation issues. Measure the final packed product, including labels, caps, wraps and inserts, and state internal versus external dimensions in consistent units. Confirm clearance using representative products at their dimensional limits before approving the production dieline." }
+  { q: 'How much space should be left around a bakery product?', a: "Allow enough clearance for the product, any board or insert, and practical packing tolerance." },
+  { q: 'What dimensions should be sent for a bakery-box quotation?', a: "Send finished product dimensions, weight, insert needs, quantity, artwork and delivery location." },
+  { q: 'Can one bakery box size work for several products?', a: "Sometimes, but only if the fit and protection remain suitable for each product." }
 ]);
 ---
 <BaseLayout title="Bakery Box Size Guide | Apex Packaging" description={description} image={image} schemaBlocks={[breadcrumb, article, faq]}>

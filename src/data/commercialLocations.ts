@@ -86,19 +86,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Tulsa buyers order different boxes for starter kits and refills?",
-      "a": "Yes. Request separate sizes and quantities in the same brief. Each structure may have its own tooling and production minimum, which should be confirmed in the quote. Identify which product or artwork versions can share the approved structure and which need separate inserts, tooling or print setups. Trial the largest, smallest and heaviest relevant configurations rather than assuming one successful sample covers the entire range."
+      "a": "Yes; request separate sizes and quantities in the same brief."
     },
     {
       "q": "Does Apex manufacture these boxes in Tulsa?",
-      "a": "Apex coordinates production through overseas facilities from its London, Ontario business base. Tulsa is a delivery service area, not a claimed local manufacturing location. For this decision, review complete loaded packout, closure, cushioning and external shipping dimensions with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
+      "a": "Apex is based in London, Ontario and coordinates overseas production; delivery coverage does not imply local factories."
     },
     {
       "q": "Can dealer instructions be included in the packaging design?",
-      "a": "The structure can allow space for instruction sheets or a dedicated compartment. Supply the document size and revision; confirm printing and pack-out responsibilities when quoting. For this decision, review complete loaded packout, closure, cushioning and external shipping dimensions with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
+      "a": "The structure can allow space for instruction sheets or a dedicated compartment."
     },
     {
       "q": "What determines pricing and delivery timing to Tulsa?",
-      "a": "Box dimensions, materials, print coverage, quantities, tooling, sample requirements and freight all affect the proposal. Share the receiving address and required date so feasibility can be reviewed before approval. Compare identical material grades, usable dimensions, printing, inserts and order quantities. Confirm CAD or USD, tooling and sample charges, freight and responsibility for clearance, duties and taxes; a unit price alone does not establish the cost at your Canadian or US receiving location."
+      "a": "Box dimensions, materials, print coverage, quantities, tooling, sample requirements and freight all affect the proposal."
     }
   ],
   "relatedArticle": {
@@ -140,10 +140,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve production and delivery', description: 'Confirm the physical or digital sample, final quantity, packing method, and GTA receiving requirements before the run is scheduled.' }
     ],
     faqs: [
-      { q: 'What types of custom packaging can Toronto businesses order?', a: "Apex can quote corrugated shipping boxes, printed mailers, folding cartons, retail displays, polybags, protective inserts, and coordinated multi-format packaging programs. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'What information is needed for a Toronto custom packaging quote?', a: "Send the product or inside box dimensions, packed weight, quantity, material preference, print coverage, artwork status, delivery postal code, and required date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'Can Apex help prepare a dieline and packaging artwork?', a: "Yes. Apex offers structural and artwork support, including dielines, print-ready file preparation, and 3D mockups before production approval. Trial the proposed board and closure with the actual contents using the intended manual or machine packing method. Record opening, loading, locking and removal issues before approval, and include assembly labour and storage volume in the cost comparison." },
-      { q: 'Can an order be split between Toronto-area locations?', a: "Multi-location delivery can be reviewed during quoting. Provide each receiving address, quantity split, dock requirements, and target date so the production and freight plan can be assessed. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." }
+      { q: 'What types of custom packaging can Toronto businesses order?', a: "Apex quotes shipping boxes, mailers, cartons, displays, bags and protective inserts." },
+      { q: 'What information is needed for a Toronto custom packaging quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." },
+      { q: 'Can Apex help prepare a dieline and packaging artwork?', a: "Yes; dieline and artwork support are confirmed for the project." },
+      { q: 'Can an order be split between Toronto-area locations?', a: "Multi-location delivery can be reviewed during quoting." }
     ],
     relatedArticle: { title: 'Packaging supplier checklist', href: '/blog/canada-packaging-supplier-checklist-lead-time-moq-certs-samples', description: 'Questions to ask about samples, specifications, lead times, certifications, and reorders.' },
     ctaHeading: 'Get a Toronto custom packaging quote built around the full job.',
@@ -180,10 +180,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Lock the approved specification', description: 'Approve the dieline or sample and document artwork, labels, packing, pallet, and reorder details before production.' }
     ],
     faqs: [
-      { q: 'Does Apex supply custom packaging for Chicago businesses?', a: "Apex quotes custom boxes and packaging programs for businesses in Chicago and the wider Midwest, with delivery requirements reviewed as part of each project. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'Which packaging formats are available for Chicago orders?', a: "Available programs include corrugated shipping boxes, printed mailers, folding cartons, retail displays, polybags, protective inserts, and industrial bulk packaging. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'What should a Chicago buyer include in an RFQ?', a: "Provide inside dimensions, packed weight, annual and order quantities, material and print requirements, artwork status, delivery ZIP code, receiving constraints, and target date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'Can Apex support packaging used in both the USA and Canada?', a: "Yes. Buyers can request a coordinated specification for cross-border programs. Label content, freight, receiving points, quantity splits, and compliance responsibilities should be confirmed during quoting. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." }
+      { q: 'Does Apex supply custom packaging for Chicago businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Which packaging formats are available for Chicago orders?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
+      { q: 'What should a Chicago buyer include in an RFQ?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." },
+      { q: 'Can Apex support packaging used in both the USA and Canada?', a: "Yes; buyers can request a coordinated specification for cross-border programs." }
     ],
     relatedArticle: { title: 'Custom shipping boxes for heavy products', href: '/blog/custom-shipping-boxes-heavy-products-ect-flute-pallet-stacking', description: 'How ECT, flute, packed weight, and pallet stacking influence a shipping-box specification.' },
     ctaHeading: 'Request a Chicago packaging quote with freight and receiving details included.',
@@ -220,10 +220,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve the production specification', description: 'Confirm the dieline or sample, artwork, quantity, pack-out, receiving details, and reorder plan before production begins.' }
     ],
     faqs: [
-      { q: 'Does Apex supply custom packaging to Vancouver businesses?', a: "Yes. Apex quotes custom boxes and coordinated packaging programs for Vancouver and Lower Mainland businesses, with the final BC delivery location and receiving needs reviewed during quoting. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'What custom packaging can Vancouver brands order?', a: "Programs can include printed corrugated mailers, shipping boxes, folding cartons, retail displays, polybags, protective inserts, and multi-format packaging for launches or reorders. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'What details speed up a Vancouver packaging quote?', a: "Send the product or inside dimensions, packed weight, quantity, material preference, print coverage, artwork status, delivery postal code, and required date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'Can Apex help with dielines and samples before production?', a: "Yes. Design support can include structural dielines, artwork preparation, 3D mockups, and physical or digital sample options based on the project. Trial the proposed board and closure with the actual contents using the intended manual or machine packing method. Record opening, loading, locking and removal issues before approval, and include assembly labour and storage volume in the cost comparison." }
+      { q: 'Does Apex supply custom packaging to Vancouver businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'What custom packaging can Vancouver brands order?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
+      { q: 'What details speed up a Vancouver packaging quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." },
+      { q: 'Can Apex help with dielines and samples before production?', a: "Confirm the sample type, cost, timing and limitations before production approval." }
     ],
     relatedArticle: { title: 'Custom packaging in Canada for multi-location buyers', href: '/blog/custom-packaging-in-canada-for-multi-location-buyers-2026-09-11', description: 'Plan specifications, inventory, freight, and reorders when packaging serves more than one Canadian location.' },
     ctaHeading: 'Request a Vancouver custom packaging quote with delivery details included.',
@@ -260,10 +260,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Confirm production controls', description: 'Approve the sample or dieline, artwork revision, case pack, pallet requirements, quantity, and delivery plan before scheduling.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Dallas–Fort Worth businesses?', a: "Yes. Apex quotes custom packaging for businesses across Dallas–Fort Worth and Texas, with delivery ZIP code, freight method, and receiving requirements included in project review. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'Which box styles are available for Dallas shipping programs?', a: "Options include RSC and FOL shipping cases, die-cut mailers, folding cartons, retail displays, protective inserts, and bulk corrugated containers. Evaluate the actual product, insert, outer carton and closure as one loaded system for the intended parcel or pallet route. Agree the validation scope and acceptance criteria; a material rating or empty-box sample alone does not demonstrate shipment performance." },
-      { q: 'How should a Dallas buyer request a custom box quote?', a: "Provide inside dimensions, packed product weight, order and annual quantities, material and print requirements, artwork status, delivery ZIP code, and target date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'Can packaging be designed for both parcel and pallet distribution?', a: "Yes. Share the parcel, LTL, pallet, and warehouse conditions during quoting so board grade, inserts, case dimensions, labels, and pallet configuration can be reviewed as one system. Evaluate the actual product, insert, outer carton and closure as one loaded system for the intended parcel or pallet route. Agree the validation scope and acceptance criteria; a material rating or empty-box sample alone does not demonstrate shipment performance." }
+      { q: 'Does Apex quote custom packaging for Dallas–Fort Worth businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Which box styles are available for Dallas shipping programs?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
+      { q: 'How should a Dallas buyer request a custom box quote?', a: "Send internal dimensions, weight, quantity, materials, artwork, delivery ZIP code and required date." },
+      { q: 'Can packaging be designed for both parcel and pallet distribution?', a: "Yes, provided materials and the complete packout meet both distribution requirements." }
     ],
     relatedArticle: { title: 'RSC boxes versus die-cut boxes', href: '/blog/rsc-boxes-vs-die-cut-boxes', description: 'Compare production efficiency, protection, assembly, and presentation before selecting a corrugated box style.' },
     ctaHeading: 'Get a Dallas custom packaging quote built for the distribution route.',
@@ -300,10 +300,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve production and receiving', description: 'Confirm the dieline or sample, final artwork, quantity, pallet details, delivery split, and receiving requirements before scheduling.' }
     ],
     faqs: [
-      { q: 'Does Apex supply custom packaging for Montreal businesses?', a: "Yes. Apex quotes custom boxes and coordinated packaging programs for businesses in Montreal and Greater Montreal, with the Quebec delivery location and receiving requirements reviewed during quoting. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'Can packaging artwork include French and English content?', a: "Yes. Provide approved bilingual copy and any required marks early so panel space, typography, barcodes, and print tolerances can be reviewed before proof approval. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'What details are needed for a Montreal custom packaging quote?', a: "Send inside dimensions, packed weight, quantity, material and print preferences, artwork status, delivery postal code, receiving constraints, and required in-hand date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'Which packaging formats can Montreal buyers order?', a: "Programs can include corrugated shipping boxes, printed mailers, folding cartons, retail displays, polybags, protective inserts, and coordinated multi-format packaging. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." }
+      { q: 'Does Apex supply custom packaging for Montreal businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Can packaging artwork include French and English content?', a: "Yes; supply approved bilingual copy before panel layout and print approval." },
+      { q: 'What details are needed for a Montreal custom packaging quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." },
+      { q: 'Which packaging formats can Montreal buyers order?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." }
     ],
     relatedArticle: { title: 'Canada packaging supplier checklist', href: '/blog/canada-packaging-supplier-checklist-lead-time-moq-certs-samples', description: 'Review the specifications, samples, lead times, certifications, and reorder questions to include in a supplier RFQ.' },
     ctaHeading: 'Request a Montreal custom packaging quote with artwork and delivery details included.',
@@ -340,10 +340,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Confirm the production standard', description: 'Approve the dieline or sample, artwork revision, case pack, pallet plan, receiving instructions, and reorder details.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Atlanta businesses?', a: "Yes. Apex quotes custom boxes and packaging programs for Atlanta-area and Southeast businesses, with delivery ZIP code, freight method, and receiving details included in project review. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'What packaging works for Atlanta distribution operations?', a: "Depending on the product and route, options include RSC and FOL cases, die-cut mailers, retail cartons, protective inserts, bulk containers, pallet wrap, and coordinated packaging systems. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'What should an Atlanta packaging RFQ include?', a: "Provide inside dimensions, packed weight, order and annual quantities, material and print requirements, artwork status, shipping method, delivery ZIP code, and target date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'Can Apex design one pack for parcel and pallet shipments?', a: "Yes. Share each handling route and expected conditions so corrugated grade, inserts, case dimensions, labels, and pallet configuration can be reviewed as one system. Evaluate the actual product, insert, outer carton and closure as one loaded system for the intended parcel or pallet route. Agree the validation scope and acceptance criteria; a material rating or empty-box sample alone does not demonstrate shipment performance." }
+      { q: 'Does Apex quote custom packaging for Atlanta businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'What packaging works for Atlanta distribution operations?', a: "Choose cartons, mailers, displays, inserts or bulk packaging around the product and distribution route." },
+      { q: 'What should an Atlanta packaging RFQ include?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." },
+      { q: 'Can Apex design one pack for parcel and pallet shipments?', a: "Yes, provided the complete packout is assessed for both handling routes." }
     ],
     relatedArticle: { title: 'Shipping boxes for ecommerce, parcel, and LTL', href: '/blog/shipping-boxes-ecommerce-parcel-ltl-packaging', description: 'Compare box strength, sizing, inserts, labels, and testing requirements across common distribution routes.' },
     ctaHeading: 'Get an Atlanta custom packaging quote built around the complete shipping route.',
@@ -380,10 +380,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve production and delivery', description: 'Confirm the sample or dieline, artwork revision, pack-out, quantity, receiving instructions, and reorder specifications.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Calgary businesses?', a: "Yes. Apex quotes custom boxes and coordinated packaging programs for Calgary and Alberta businesses, with the final delivery postal code, freight method, and receiving requirements reviewed during quoting. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'Which packaging formats are available for Calgary orders?', a: "Options include corrugated shipping boxes, printed mailers, folding cartons, polybags, protective foam and corrugated inserts, VCI materials, bulk containers, and pallet-stabilization supplies. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'What should a Calgary custom packaging RFQ include?', a: "Provide inside dimensions, packed weight, order and annual quantities, material and print requirements, artwork status, product risks, delivery postal code, and target date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'Can packaging be specified for industrial parts and equipment?', a: "Yes. Share part weight, contact points, corrosion sensitivity, handling method, stacking conditions, and shipping route so the structure, cushioning, barrier materials, and pallet plan can be reviewed. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." }
+      { q: 'Does Apex quote custom packaging for Calgary businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Which packaging formats are available for Calgary orders?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
+      { q: 'What should a Calgary custom packaging RFQ include?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." },
+      { q: 'Can packaging be specified for industrial parts and equipment?', a: "Yes; specify part dimensions, weight, sensitive surfaces, corrosion risks and handling conditions." }
     ],
     relatedArticle: { title: 'Automotive parts packaging with VCI, foam, and pallet loads', href: '/blog/automotive-parts-packaging-boxes-vci-foam-pallet-loads', description: 'Plan corrosion control, cushioning, corrugated strength, labels, and unit-load stability for heavy parts.' },
     ctaHeading: 'Request a Calgary packaging quote built for the product and freight route.',
@@ -420,10 +420,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Lock production and receiving details', description: 'Approve the sample or dieline, artwork, quantity, pack-out, delivery appointment, location split, and reorder plan.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for New York businesses?', a: "Yes. Apex quotes custom boxes and packaging programs for New York businesses, with the final ZIP code, freight method, building or 3PL receiving rules, and required date reviewed during quoting. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'What packaging can New York brands order?', a: "Programs can include printed mailers, retail folding cartons, corrugated shipping boxes, rigid-style gift packaging, displays, polybags, protective inserts, and coordinated launch kits. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'How can New York buyers manage packaging with limited storage?', a: "Share available storage, monthly usage, SKU count, and reorder timing. Apex can compare run quantities, flat-packed footprint, print economics, and phased or split-delivery requirements during quoting. Specify the storage duration, humidity or temperature exposure, stacking and protection from contamination. Request the supplier’s handling limits for the quoted construction and check the packaging after conditioning before relying on an earlier dry-room trial." },
-      { q: 'What details speed up a New York custom box quote?', a: "Send inside dimensions, packed weight, quantity by SKU, material and print preferences, artwork status, delivery ZIP code, receiving constraints, and target date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." }
+      { q: 'Does Apex quote custom packaging for New York businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'What packaging can New York brands order?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
+      { q: 'How can New York buyers manage packaging with limited storage?', a: "Share available storage, monthly usage, SKU count, and reorder timing." },
+      { q: 'What details speed up a New York custom box quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Custom product boxes for launches and reorders', href: '/blog/custom-product-boxes-packaging-for-launches-reorders', description: 'Plan dielines, samples, print, inserts, MOQ, and reorder controls before a product launch.' },
     ctaHeading: 'Get a New York custom packaging quote that accounts for storage and receiving.',
@@ -460,10 +460,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve production and receiving', description: 'Confirm the dieline or sample, artwork revision, final quantity, delivery split, appointment needs, and reorder record.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Ottawa businesses?', a: "Yes. Apex quotes custom boxes and coordinated packaging programs for Ottawa and Eastern Ontario businesses, with the final postal code, freight method, receiving requirements, and required date included in project review. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'Can Ottawa packaging include English and French artwork?', a: "Yes. Provide approved bilingual copy and required marks early so panel space, type size, barcodes, and print tolerances can be reviewed before proof approval. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'What packaging formats can Ottawa buyers order?', a: "Options include corrugated shipping boxes, printed mailers, folding cartons, retail displays, polybags, protective inserts, launch kits, and coordinated multi-format programs. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'What information speeds up an Ottawa custom box quote?', a: "Send inside dimensions, packed weight, quantity, material and print preferences, artwork status, delivery postal code, receiving constraints, and target date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." }
+      { q: 'Does Apex quote custom packaging for Ottawa businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Can Ottawa packaging include English and French artwork?', a: "Yes; supply approved bilingual copy before panel layout and print approval." },
+      { q: 'What packaging formats can Ottawa buyers order?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
+      { q: 'What information speeds up an Ottawa custom box quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Custom packaging in Canada for multi-location buyers', href: '/blog/custom-packaging-in-canada-for-multi-location-buyers-2026-09-11', description: 'Plan specifications, inventory, freight, and reorders when one packaging program serves several Canadian locations.' },
     ctaHeading: 'Request an Ottawa custom packaging quote with artwork and delivery details included.',
@@ -500,10 +500,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Lock the production standard', description: 'Approve the dieline or sample, artwork revisions, pack-out instructions, quantity, receiving plan, and reorder details.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Boston businesses?', a: "Yes. Apex quotes custom boxes and packaging programs for Greater Boston and New England businesses, with the final ZIP code, shipment method, receiving rules, and required date reviewed during quoting. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'Can Apex package fragile technology or laboratory products?', a: "Apex can review corrugated structures, foam or corrugated inserts, static-sensitive materials, moisture controls, and shipping conditions. Buyers should provide product risks and any testing or documentation requirements with the RFQ. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'Which box types are available for Boston product launches?', a: "Options include printed mailers, folding cartons, corrugated shipping boxes, protective inserts, product sleeves, launch kits, retail displays, and coordinated packaging across multiple SKUs. Separate artwork and sample approval, manufacture, freight and customs clearance in the schedule. Give the required in-hand date and receiving postal or ZIP code, and confirm milestones before booking a launch; a production estimate is not a guaranteed delivery date." },
-      { q: 'What details speed up a Boston custom packaging quote?', a: "Send inside dimensions, packed weight, quantity by SKU, product risks, material and print preferences, artwork status, delivery ZIP code, and target date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." }
+      { q: 'Does Apex quote custom packaging for Boston businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Can Apex package fragile technology or laboratory products?', a: "Apex can review fitted protection, static-control materials and moisture protection for the product." },
+      { q: 'Which box types are available for Boston product launches?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
+      { q: 'What details speed up a Boston custom packaging quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Custom foam inserts when corrugated alone is not enough', href: '/blog/custom-foam-inserts-corrugated-alone-not-enough', description: 'Compare product risk, insert materials, testing needs, packing labour, and the total cost of damage prevention.' },
     ctaHeading: 'Get a Boston custom packaging quote built around product risk and receiving.',
@@ -540,10 +540,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve production controls', description: 'Confirm the sample or dieline, artwork revision, pack-out, quantity, receiving instructions, and reorder specification.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Edmonton businesses?', a: "Yes. Apex quotes custom boxes and coordinated packaging programs for Edmonton and northern Alberta businesses, with delivery postal code, freight method, receiving requirements, and required date reviewed during quoting. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'Which packaging formats are available for Edmonton orders?', a: "Options include corrugated shipping boxes, printed mailers, folding cartons, polybags, protective foam and corrugated inserts, VCI materials, bulk containers, and pallet-stabilization supplies. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'Can packaging be specified for industrial parts and equipment?', a: "Yes. Share part weight, contact points, fragility, corrosion sensitivity, handling method, stacking conditions, and shipping route so the structure, cushioning, barriers, and pallet plan can be reviewed. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'What should an Edmonton custom packaging RFQ include?', a: "Provide inside dimensions, packed weight, order and annual quantities, material and print requirements, product risks, artwork status, delivery postal code, and target date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." }
+      { q: 'Does Apex quote custom packaging for Edmonton businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Which packaging formats are available for Edmonton orders?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
+      { q: 'Can packaging be specified for industrial parts and equipment?', a: "Yes; specify part dimensions, weight, sensitive surfaces, corrosion risks and handling conditions." },
+      { q: 'What should an Edmonton custom packaging RFQ include?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Industrial packaging for bulk and pallet shipments', href: '/blog/industrial-packaging-for-bulk-and-pallet-shipments-2026-08-31', description: 'Plan bulk containers, corrugated strength, wrapping, labels, pallet stability, and receiving requirements.' },
     ctaHeading: 'Request an Edmonton packaging quote built for the product and freight route.',
@@ -580,10 +580,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Lock production and receiving', description: 'Approve the sample or dieline, artwork revision, case pack, pallet configuration, quantity, delivery plan, and reorder record.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Houston businesses?', a: "Yes. Apex quotes custom boxes and packaging programs for Houston and Gulf Coast businesses, with the final ZIP code, shipment method, receiving requirements, and required date included in project review. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'What packaging works for Houston industrial shipments?', a: "Depending on the product and route, options include single-wall or double-wall corrugated cases, die-cut inserts, foam, VCI materials, bulk containers, pallet wrap, and handling or identification labels. Evaluate the actual product, insert, outer carton and closure as one loaded system for the intended parcel or pallet route. Agree the validation scope and acceptance criteria; a material rating or empty-box sample alone does not demonstrate shipment performance." },
-      { q: 'Can packaging account for heat and humidity?', a: "Yes. Share expected storage, warehouse, and transit conditions so board, coatings, adhesives, barriers, ventilation, and product sensitivities can be reviewed. Final material choices depend on the complete application. Specify the storage duration, humidity or temperature exposure, stacking and protection from contamination. Request the supplier’s handling limits for the quoted construction and check the packaging after conditioning before relying on an earlier dry-room trial." },
-      { q: 'What details speed up a Houston custom box quote?', a: "Send inside dimensions, packed weight, quantity, material and print requirements, product risks, artwork status, delivery ZIP code, receiving constraints, and target date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." }
+      { q: 'Does Apex quote custom packaging for Houston businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'What packaging works for Houston industrial shipments?', a: "Compare reinforced cartons, fitted inserts, corrosion protection and pallet supplies for the actual load." },
+      { q: 'Can packaging account for heat and humidity?', a: "Yes; specify expected temperatures, humidity, duration and product sensitivities before selecting materials." },
+      { q: 'What details speed up a Houston custom box quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'VCI packaging for metal parts and hardware', href: '/blog/vci-packaging-metal-parts-rust-prevention-transit', description: 'Review metal type, corrosion risk, barrier materials, closure, storage, and transit details before specifying VCI packaging.' },
     ctaHeading: 'Get a Houston packaging quote built around climate, handling, and receiving.',
@@ -620,10 +620,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve production controls', description: 'Confirm the dieline or sample, artwork revision, quantity, pack-out, receiving requirements, and reorder specification.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Winnipeg businesses?', a: "Yes. Apex quotes custom boxes and coordinated packaging programs for Winnipeg and Manitoba businesses, with the final postal code, freight method, receiving requirements, and required date reviewed during quoting. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'Which packaging formats are available for Winnipeg orders?', a: "Options include corrugated shipping cases, printed mailers, folding cartons, retail displays, polybags, protective inserts, bulk containers, and coordinated secondary packaging. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'Can packaging be planned for Prairie weather and long freight routes?', a: "Yes. Share expected storage, temperature, moisture, stacking, transfer, parcel, and pallet conditions so materials, closures, inserts, and barriers can be reviewed for the route. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'What should a Winnipeg custom box RFQ include?', a: "Provide inside dimensions, packed weight, order and annual quantities, product sensitivities, material and print requirements, artwork status, delivery postal code, and target date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." }
+      { q: 'Does Apex quote custom packaging for Winnipeg businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Which packaging formats are available for Winnipeg orders?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
+      { q: 'Can packaging be planned for Prairie weather and long freight routes?', a: "Yes; specify temperature, moisture, storage and handling conditions before selecting the packaging." },
+      { q: 'What should a Winnipeg custom box RFQ include?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Food packaging boxes for dry, chilled, and bulk programs', href: '/blog/food-packaging-boxes-corrugated-specs-dry-chilled-bulk-food', description: 'Review board, barriers, case packs, labels, cold-chain exposure, and receiving details before requesting a food-box quote.' },
     ctaHeading: 'Request a Winnipeg packaging quote built for the product and Prairie route.',
@@ -660,10 +660,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Confirm production and delivery', description: 'Approve the sample or dieline, artwork revision, case pack, quantity, receiving plan, and documented reorder standard.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Phoenix businesses?', a: "Yes. Apex quotes custom boxes and packaging programs for Greater Phoenix and Arizona businesses, with delivery ZIP code, shipment method, receiving rules, and required date included in project review. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'Can custom packaging account for Phoenix heat?', a: "Yes. Share expected trailer, warehouse, dock, and outdoor exposure plus product sensitivities so board, adhesives, coatings, films, inserts, and storage guidance can be reviewed. Final choices depend on the full application. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'Which packaging formats can Phoenix buyers order?', a: "Options include corrugated shipping cases, printed mailers, folding cartons, retail displays, polybags, protective foam or corrugated inserts, and coordinated fulfilment packaging. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'What details speed up a Phoenix custom box quote?', a: "Send inside dimensions, packed weight, quantity, heat or product risks, material and print requirements, artwork status, delivery ZIP code, receiving constraints, and target date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." }
+      { q: 'Does Apex quote custom packaging for Phoenix businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Can custom packaging account for Phoenix heat?', a: "Yes; specify expected heat exposure, storage duration and product sensitivities for material review." },
+      { q: 'Which packaging formats can Phoenix buyers order?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
+      { q: 'What details speed up a Phoenix custom box quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Packaging cost drivers for a complete box quote', href: '/blog/packaging-cost-drivers-box-quote-canada', description: 'See how dimensions, material, print, quantity, freight, storage, and reorders shape the real packaging cost.' },
     ctaHeading: 'Get a Phoenix custom packaging quote built around heat, handling, and fulfilment.',
@@ -700,10 +700,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve production and delivery', description: 'Confirm the dieline, artwork revision, pack-out, quantity, receiving requirements, and reorder record before scheduling.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Los Angeles businesses?', a: "Yes. Apex quotes custom boxes and coordinated packaging programs for Los Angeles and Southern California businesses, with the delivery ZIP code, receiving requirements, quantity, and deadline reviewed during quoting. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'What packaging can Los Angeles brands customize?', a: "Options include printed corrugated mailers, shipping cases, folding cartons, sleeves, retail displays, polybags, and corrugated or foam inserts. The recommended format depends on the product and sales channel. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'Can Apex help with packaging for a product launch?', a: "Yes. Share the launch date, product dimensions, quantity, artwork status, desired unboxing experience, fulfilment location, and sampling needs so the schedule and production path can be assessed. Separate artwork and sample approval, manufacture, freight and customs clearance in the schedule. Give the required in-hand date and receiving postal or ZIP code, and confirm milestones before booking a launch; a production estimate is not a guaranteed delivery date." },
-      { q: 'What details speed up a Los Angeles custom box quote?', a: "Provide inside dimensions, packed weight, order quantity, material and print preferences, artwork files, delivery ZIP code, receiving constraints, and required in-hand date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." }
+      { q: 'Does Apex quote custom packaging for Los Angeles businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'What packaging can Los Angeles brands customize?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
+      { q: 'Can Apex help with packaging for a product launch?', a: "Yes; send product details, quantity, artwork status, sample requirements and the launch date." },
+      { q: 'What details speed up a Los Angeles custom box quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Product launch packaging for small runs and reorders', href: '/blog/product-launch-packaging-small-runs-samples-reorders', description: 'Plan prototypes, print, quantities, approval gates, and replenishment before a launch packaging run.' },
     ctaHeading: 'Request a Los Angeles packaging quote built around your launch and fulfilment plan.',
@@ -740,10 +740,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Lock the production standard', description: 'Confirm the sample or dieline, artwork revision, pack-out, pallet details, quantity split, delivery plan, and reorder record.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Mississauga businesses?', a: "Yes. Apex quotes custom boxes and packaging programs for Mississauga, Peel Region, and GTA operations, with delivery postal code, freight, receiving requirements, and target date reviewed during quoting. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'Which custom boxes are available for Mississauga warehouses?', a: "Options include RSC and FOL shipping cases, die-cut mailers, folding cartons, bulk corrugated containers, retail displays, partitions, foam inserts, and coordinated pallet-packaging supplies. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'Can packaging orders be split between GTA facilities?', a: "Split delivery can be reviewed during quoting. Provide each receiving address, quantity allocation, dock or appointment requirements, pallet rules, and required date so freight and production can be planned. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'What should a Mississauga packaging RFQ include?', a: "Send inside dimensions, packed product weight, order and annual quantities, material and print requirements, artwork status, delivery postal code, receiving constraints, and target date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." }
+      { q: 'Does Apex quote custom packaging for Mississauga businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Which custom boxes are available for Mississauga warehouses?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
+      { q: 'Can packaging orders be split between GTA facilities?', a: "Split delivery can be reviewed during quoting." },
+      { q: 'What should a Mississauga packaging RFQ include?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Custom packaging in Canada for multi-location buyers', href: '/blog/custom-packaging-in-canada-for-multi-location-buyers-2026-09-11', description: 'Plan common specifications, inventory, freight, and reorders across Canadian plants, warehouses, and stores.' },
     ctaHeading: 'Get a Mississauga packaging quote built around warehouse and delivery requirements.',
@@ -780,10 +780,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve production and receiving', description: 'Confirm the sample or dieline, artwork revision, pack-out, quantity, pallet details, delivery plan, and reorder record.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Seattle businesses?', a: "Yes. Apex quotes custom boxes and coordinated packaging programs for Seattle and Puget Sound businesses, with the delivery ZIP code, shipment method, receiving rules, quantity, and deadline reviewed during quoting. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'What packaging can Seattle ecommerce brands customize?', a: "Options include printed corrugated mailers, shipping cases, folding cartons, product sleeves, retail displays, polybags, and corrugated or foam inserts. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'Can a box be designed to reduce dimensional shipping weight?', a: "Yes. Provide the product dimensions, packed configuration, carrier method, protection needs, and current package size so structure and empty space can be reviewed. Final freight charges remain subject to the carrier. Evaluate the actual product, insert, outer carton and closure as one loaded system for the intended parcel or pallet route. Agree the validation scope and acceptance criteria; a material rating or empty-box sample alone does not demonstrate shipment performance." },
-      { q: 'What details speed up a Seattle packaging quote?', a: "Send inside dimensions, packed weight, quantity, material and print requirements, artwork status, delivery ZIP code, receiving constraints, and required date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." }
+      { q: 'Does Apex quote custom packaging for Seattle businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'What packaging can Seattle ecommerce brands customize?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
+      { q: 'Can a box be designed to reduce dimensional shipping weight?', a: "Yes; right-size the validated packout and check the carrier’s current billing rules." },
+      { q: 'What details speed up a Seattle packaging quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Ecommerce packaging for lower damage and better unboxing', href: '/blog/ecommerce-packaging-for-lower-damage-and-better-unboxing-2026-08-30', description: 'Balance right-sizing, product protection, packing labour, returns, and branded presentation.' },
     ctaHeading: 'Get a Seattle custom packaging quote built around fulfilment and delivery.',
@@ -820,10 +820,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Lock production and delivery', description: 'Approve the sample or dieline, artwork revision, pack-out, quantity split, receiving instructions, and reorder specification.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Brampton businesses?', a: "Yes. Apex quotes custom boxes and packaging programs for Brampton, Peel Region, and GTA operations, with delivery postal code, freight, receiving requirements, quantity, and target date reviewed during quoting. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'Which boxes are available for Brampton manufacturers and warehouses?', a: "Options include RSC and FOL shipping cases, die-cut boxes, printed mailers, folding cartons, bulk corrugated containers, partitions, foam inserts, and coordinated pallet-packaging supplies. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'Can orders be split between Brampton and other GTA facilities?', a: "Split delivery can be reviewed during quoting. Provide each address, quantity allocation, dock or appointment requirements, pallet rules, and required date so freight and production can be planned. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'What should a Brampton custom packaging RFQ include?', a: "Send inside dimensions, packed product weight, order and annual quantities, material and print requirements, product risks, artwork status, delivery postal code, and target date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." }
+      { q: 'Does Apex quote custom packaging for Brampton businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Which boxes are available for Brampton manufacturers and warehouses?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
+      { q: 'Can orders be split between Brampton and other GTA facilities?', a: "Split delivery can be reviewed during quoting." },
+      { q: 'What should a Brampton custom packaging RFQ include?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Pallet packaging for LTL and warehouse loads', href: '/blog/pallet-packaging-for-ltl-and-warehouse-loads-2026-09-10', description: 'Plan cases, pallet patterns, stretch wrap, edge protection, labels, and receiving requirements as one load.' },
     ctaHeading: 'Request a Brampton packaging quote built for warehouse and freight requirements.',
@@ -860,10 +860,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve production controls', description: 'Confirm the sample or dieline, artwork revision, case pack, quantity, receiving instructions, and reorder specification.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Miami businesses?', a: "Yes. Apex quotes custom boxes and coordinated packaging programs for Miami and South Florida businesses, with the delivery ZIP code, shipment method, receiving rules, quantity, and deadline reviewed during quoting. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'Can custom packaging account for Miami humidity?', a: "Yes. Share expected warehouse, dock, trailer, storage, and product conditions so corrugated grade, coatings, adhesives, barriers, and closure methods can be reviewed for the application. Specify the storage duration, humidity or temperature exposure, stacking and protection from contamination. Request the supplier’s handling limits for the quoted construction and check the packaging after conditioning before relying on an earlier dry-room trial." },
-      { q: 'Can boxes be specified for export shipments from South Florida?', a: "Packaging can be planned around the stated export route and handling profile. Buyers should provide product details, transport mode, pallet requirements, destination, labels, and any carrier or regulatory requirements during quoting. Evaluate the actual product, insert, outer carton and closure as one loaded system for the intended parcel or pallet route. Agree the validation scope and acceptance criteria; a material rating or empty-box sample alone does not demonstrate shipment performance." },
-      { q: 'What details speed up a Miami custom box quote?', a: "Provide inside dimensions, packed weight, quantity, material and print preferences, exposure risks, artwork status, delivery ZIP code, receiving constraints, and required date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." }
+      { q: 'Does Apex quote custom packaging for Miami businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Can custom packaging account for Miami humidity?', a: "Yes; specify moisture exposure, storage conditions and product sensitivities for material review." },
+      { q: 'Can boxes be specified for export shipments from South Florida?', a: "Packaging can be planned around the stated export route and handling profile." },
+      { q: 'What details speed up a Miami custom box quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Custom shipping boxes for heavy products', href: '/blog/custom-shipping-boxes-heavy-products-ect-flute-pallet-stacking', description: 'Review ECT, flute, packed weight, pallet stacking, inserts, and route conditions before requesting a shipping-box quote.' },
     ctaHeading: 'Get a Miami packaging quote built around presentation, climate, and transit.',
@@ -900,10 +900,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Confirm production and delivery', description: 'Approve the dieline or sample, final artwork revision, pack-out, quantity, receiving instructions, and reorder record.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Québec City businesses?', a: "Yes. Apex quotes custom boxes and packaging programs for Québec City and Capitale-Nationale businesses, with the final postal code, freight method, receiving requirements, quantity, and deadline reviewed during quoting. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'Can packaging artwork include French and English copy?', a: "Yes. Supply the final approved bilingual copy, hierarchy, barcode files, legal panels, and brand standards. Apex can prepare the dieline and production proof, while the buyer remains responsible for approving regulatory content. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'Which custom boxes are available for Québec City orders?', a: "Options include corrugated shipping cases, printed mailers, folding cartons, retail displays, polybags, protective inserts, and coordinated secondary packaging. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'What should a Québec City packaging RFQ include?', a: "Send inside dimensions, packed weight, order and annual quantities, material and print requirements, bilingual artwork status, delivery postal code, receiving constraints, and target date. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." }
+      { q: 'Does Apex quote custom packaging for Québec City businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Can packaging artwork include French and English copy?', a: "Yes; supply the final approved bilingual copy, hierarchy, barcode files, legal panels, and brand standards." },
+      { q: 'Which custom boxes are available for Québec City orders?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
+      { q: 'What should a Québec City packaging RFQ include?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Custom packaging in Canada for multi-location buyers', href: '/blog/custom-packaging-in-canada-for-multi-location-buyers-2026-09-11', description: 'Plan common specifications, bilingual artwork, inventory, freight, and reorders across Canadian facilities and stores.' },
     ctaHeading: 'Request a Québec City packaging quote built around artwork and delivery.',
@@ -940,10 +940,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve the revision and receiving plan', description: 'Record the approved drawing, board and insert specification, artwork revision, pack count, and delivery instructions. Confirm production timing and freight in the quote before placing the order.' }
     ],
     faqs: [
-      { q: 'Can I order custom parts packaging for delivery to Detroit?', a: "Yes. Apex quotes corrugated boxes, protective inserts, and industrial packaging for Detroit buyers. Provide the delivery ZIP code, receiving requirements, quantity, and target date so freight and production availability can be confirmed. For this decision, review complete loaded packout, closure, cushioning and external shipping dimensions with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'Can corrugated packaging replace a reusable parts tote?', a: "An expendable pack can be reviewed for overflow or one-way shipments. Send the tote dimensions, part count, weight, contact restrictions, and customer packaging specification. The alternative requires sample approval and any testing requested by the receiving operation. For this decision, review complete loaded packout, closure, cushioning and external shipping dimensions with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'Can one quote cover Detroit and Windsor deliveries?', a: "Request separate quantity and delivery lines for each address. Confirm freight scope, receiving instructions, border-related responsibilities, and required dates before approving an order; do not assume one delivered price applies to both destinations. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'What are the minimum order quantity and lead time for Detroit custom boxes?', a: "Both depend on box construction, dimensions, print method, inserts, and quantity. Send the complete specification to receive the applicable minimum, sample schedule, production timing, and delivery estimate in the quote. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing." }
+      { q: 'Can I order custom parts packaging for delivery to Detroit?', a: "Yes; Apex quotes corrugated boxes, protective inserts, and industrial packaging for Detroit buyers." },
+      { q: 'Can corrugated packaging replace a reusable parts tote?', a: "An expendable pack can be reviewed for overflow or one-way shipments." },
+      { q: 'Can one quote cover Detroit and Windsor deliveries?', a: "Request separate quantity and delivery lines for each address." },
+      { q: 'What are the minimum order quantity and lead time for Detroit custom boxes?', a: "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design." }
     ],
     relatedArticle: { title: 'Automotive parts packaging: boxes, inserts, and pallet loads', href: '/blog/automotive-parts-packaging-boxes-vci-foam-pallet-loads', description: 'Review part separation, corrosion exposure, foam fit, and pallet handling before finalizing the packaging specification.' },
     ctaHeading: 'Send your Detroit parts specification for a packaging quote.',
@@ -980,10 +980,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve the specification for repeat orders', description: 'Record the approved board, dimensions, insert, artwork revision, pack count, and receiving instructions. Confirm the delivery scope and reorder quantity before placing the production order.' }
     ],
     faqs: [
-      { q: 'Can I request custom boxes for delivery to Halifax or Dartmouth?', a: "Yes. Apex quotes custom corrugated boxes, printed mailers, and protective packaging for these delivery locations. Supply the full postal code, order quantity, receiving access, and required date so availability and freight can be confirmed. For this decision, review complete loaded packout, closure, cushioning and external shipping dimensions with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'Is delivery included in the price of Halifax custom packaging?', a: "Ask for the delivery scope to be itemized in your quote. The receiving address, shipment size, unloading facilities, appointment requirements, and any split deliveries affect the freight plan. Do not assume a box unit price includes freight. Compare identical material grades, usable dimensions, printing, inserts and order quantities. Confirm CAD or USD, tooling and sample charges, freight and responsibility for clearance, duties and taxes; a unit price alone does not establish the cost at your Canadian or US receiving location." },
-      { q: 'Can packaging be reviewed for shipments elsewhere in Atlantic Canada?', a: "Yes. Describe the outbound route, product weight, stacking, transfers, and expected exposure. Material and insert choices can then be reviewed against those conditions, with sample approval and any agreed transit testing completed before production. Evaluate the actual product, insert, outer carton and closure as one loaded system for the intended parcel or pallet route. Agree the validation scope and acceptance criteria; a material rating or empty-box sample alone does not demonstrate shipment performance." },
-      { q: 'What are the minimum order and lead time for Halifax printed boxes?', a: "The applicable minimum and schedule depend on dimensions, construction, print coverage, tooling, and order quantity. Send the specification and delivery date to obtain a quote covering samples, production, and freight timing. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing." }
+      { q: 'Can I request custom boxes for delivery to Halifax or Dartmouth?', a: "Yes; Apex quotes custom corrugated boxes, printed mailers, and protective packaging for these delivery locations." },
+      { q: 'Is delivery included in the price of Halifax custom packaging?', a: "Ask for the delivery scope to be itemized in your quote." },
+      { q: 'Can packaging be reviewed for shipments elsewhere in Atlantic Canada?', a: "Yes; describe the outbound route, product weight, stacking, transfers, and expected exposure." },
+      { q: 'What are the minimum order and lead time for Halifax printed boxes?', a: "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design." }
     ],
     relatedArticle: { title: 'Packaging supplier checklist for Canadian buyers', href: '/blog/canada-packaging-supplier-checklist-lead-time-moq-certs-samples', description: 'Use the checklist to compare sample requirements, minimum quantities, lead times, and supplier documentation before approving an order.' },
     ctaHeading: 'Request a Halifax packaging quote with delivery details included.',
@@ -1020,10 +1020,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Confirm delivery and reorder details', description: 'Approve the drawing, material, print revision, quantities, and packing method. Confirm freight scope, receiving access, production timing, and the specification to retain for subsequent orders.' }
     ],
     faqs: [
-      { q: 'Can Denver businesses order custom printed boxes from Apex?', a: "Yes. Apex quotes printed mailers, corrugated boxes, and protective packaging for Denver delivery. Provide the construction, dimensions, quantity, artwork, receiving ZIP code, and required date so production availability and freight can be confirmed. Define the board, ink or foil reference, finishing sequence and agreed viewing conditions. Approve a representative finished sample where appearance is critical and retain the approved reference; a monitor or unprinted structural sample cannot establish final colour or surface performance." },
-      { q: 'Can one box fit several outdoor-accessory kits?', a: "It may be possible when the products share similar dimensions and can be held securely. Send the full range of kit combinations. Compare adjustable inserts or multiple box sizes using packed samples before committing to a common format. Measure the final packed product, including labels, caps, wraps and inserts, and state internal versus external dimensions in consistent units. Confirm clearance using representative products at their dimensional limits before approving the production dieline." },
-      { q: 'Can a quote include Denver and Aurora receiving locations?', a: "List each address, quantity allocation, unloading facility, and appointment requirement separately. Ask for the delivery scope and freight assumptions for each location to be included in the quote. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes." },
-      { q: 'What are the minimum quantity and lead time for Denver custom packaging?', a: "Minimums and timing depend on box size, structure, print coverage, tooling, inserts, and order quantity. Request the sample schedule, production lead time, and delivery estimate with your specification rather than assuming a standard turnaround. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing." }
+      { q: 'Can Denver businesses order custom printed boxes from Apex?', a: "Yes; Apex quotes printed mailers, corrugated boxes, and protective packaging for Denver delivery." },
+      { q: 'Can one box fit several outdoor-accessory kits?', a: "It may be possible when the products share similar dimensions and can be held securely." },
+      { q: 'Can a quote include Denver and Aurora receiving locations?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." },
+      { q: 'What are the minimum quantity and lead time for Denver custom packaging?', a: "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design." }
     ],
     relatedArticle: { title: 'Custom mailer boxes: print, inserts, and order quantities', href: '/blog/custom-mailer-boxes-ecommerce-print-inserts-moq', description: 'Compare mailer construction, print options, protective inserts, and quoting details before approving a kit format.' },
     ctaHeading: 'Request a Denver packaging quote for your actual product mix.',
@@ -1060,10 +1060,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Confirm the order and repeat-run specification', description: 'Record the approved drawing, board, print revision, inserts, and quantities. Confirm production timing and delivery charges in the quote, and retain the specification when ordering replacement stock.' }
     ],
     faqs: [
-      { q: 'Can Portland businesses request custom printed packaging from Apex?', a: "Yes. Request a quote with the box style, internal dimensions, quantity, artwork, and Portland delivery ZIP code. Apex can review mailers, corrugated shipping cases, and protective inserts with production availability and freight confirmed for the order. Define the board, ink or foil reference, finishing sequence and agreed viewing conditions. Approve a representative finished sample where appearance is critical and retain the approved reference; a monitor or unprinted structural sample cannot establish final colour or surface performance." },
-      { q: 'Can one mailer hold several seasonal gift assortments?', a: "A shared mailer may work when the contents have compatible dimensions and can be secured with suitable inserts. Send every intended combination and review packed samples. A second box size may be more practical when products differ substantially in size or weight. Separate artwork and sample approval, manufacture, freight and customs clearance in the schedule. Give the required in-hand date and receiving postal or ZIP code, and confirm milestones before booking a launch; a production estimate is not a guaranteed delivery date." },
-      { q: 'Can I split packaging delivery between Portland and Beaverton?', a: "Include both addresses, quantities, receiving hours, and unloading access in the request. Ask for each delivery allocation and its freight scope to be itemized before ordering; the unit box price alone does not define split-delivery charges. For this decision, review display stability, product facings, replenishment access and scanning on the assembled pack with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'What minimum order and lead time apply to Portland custom boxes?', a: "The applicable minimum and schedule depend on dimensions, construction, print coverage, tooling, inserts, and quantity. Request sample timing, production timing, and a delivery estimate against your specific brief and required arrival date. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing." }
+      { q: 'Can Portland businesses request custom printed packaging from Apex?', a: "Yes; request a quote with the box style, internal dimensions, quantity, artwork, and Portland delivery ZIP code." },
+      { q: 'Can one mailer hold several seasonal gift assortments?', a: "A shared mailer may work when the contents have compatible dimensions and can be secured with suitable inserts." },
+      { q: 'Can I split packaging delivery between Portland and Beaverton?', a: "Include both addresses, quantities, receiving hours, and unloading access in the request." },
+      { q: 'What minimum order and lead time apply to Portland custom boxes?', a: "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design." }
     ],
     relatedArticle: { title: 'Gift boxes: inserts, rigid packaging, and mailer options', href: '/blog/gift-boxes-inserts-rigid-mailer-packaging-guide', description: 'Compare gift-box structures and insert choices before settling on the presentation and shipping format for an assortment.' },
     ctaHeading: 'Request a Portland packaging quote for your retail assortment.',
@@ -1100,10 +1100,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Confirm quantities and destinations', description: 'Approve the dieline, artwork revision, material specification, carton packing, and destination split. Confirm the quoted production and freight schedule before committing to a launch date.' }
     ],
     faqs: [
-      { q: 'Can I quote launch kits and regular ecommerce boxes together for Austin?', a: "Yes. Send a separate quantity and contents list for each version. Apex can review whether the formats can share dimensions or components and explain which differences affect the quote. Separate artwork and sample approval, manufacture, freight and customs clearance in the schedule. Give the required in-hand date and receiving postal or ZIP code, and confirm milestones before booking a launch; a production estimate is not a guaranteed delivery date." },
-      { q: 'Can packaging be delivered to an Austin office without a loading dock?', a: "Include that requirement with the delivery address and order quantity. Access, unloading arrangements, and any receiving appointment must be reviewed during quoting; warehouse delivery assumptions may not suit an office. Trial the proposed board and closure with the actual contents using the intended manual or machine packing method. Record opening, loading, locking and removal issues before approval, and include assembly labour and storage volume in the cost comparison." },
-      { q: 'What is the minimum order for custom boxes in Austin?', a: "Minimum quantities depend on the box structure, material, print method, and finishing. Send your target launch and reorder quantities so Apex can assess a suitable production option and confirm the minimum in the quote. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing." },
-      { q: 'How do I plan delivery before an Austin product launch?', a: "Provide the required in-hand date, artwork readiness, sample needs, and final receiving address. Ask the quote to distinguish proof approval, production, and freight timing. The schedule should be confirmed for your project before a launch commitment is made. Separate artwork and sample approval, manufacture, freight and customs clearance in the schedule. Give the required in-hand date and receiving postal or ZIP code, and confirm milestones before booking a launch; a production estimate is not a guaranteed delivery date." }
+      { q: 'Can I quote launch kits and regular ecommerce boxes together for Austin?', a: "Yes; send a separate quantity and contents list for each version." },
+      { q: 'Can packaging be delivered to an Austin office without a loading dock?', a: "Include that requirement with the delivery address and order quantity." },
+      { q: 'What is the minimum order for custom boxes in Austin?', a: "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design." },
+      { q: 'How do I plan delivery before an Austin product launch?', a: "Provide the required in-hand date, artwork readiness, sample needs, and final receiving address." }
     ],
     relatedArticle: { title: 'Plan packaging for a small product launch', href: '/blog/product-launch-packaging-small-runs-samples-reorders', description: 'Review small-run specifications, sample decisions, and reorder planning before approving launch packaging.' },
     ctaHeading: 'Get an Austin packaging quote for the launch and the reorder.',
@@ -1140,10 +1140,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve artwork and allocation details', description: 'Confirm the dieline, print revision, case labels, quantities per destination, and who will assemble the kits. Agree on production and freight timing before tying the packaging order to an event date.' }
     ],
     faqs: [
-      { q: 'Can I order custom merchandise boxes for Nashville delivery?', a: "Apex can quote printed mailers, shipping cartons, and protective components for Nashville delivery. Send the complete bundle dimensions, quantities, artwork requirements, delivery ZIP code, and receiving deadline for a project-specific quote. For this decision, review complete loaded packout, closure, cushioning and external shipping dimensions with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-      { q: 'Can one box fit several apparel sizes and a keepsake?', a: "It may be possible, but the folded dimensions and keepsake protection need to be checked together. Supply the smallest and largest packed combinations so a sample can establish fit, movement, and closure before the design is approved. Measure the final packed product, including labels, caps, wraps and inserts, and state internal versus external dimensions in consistent units. Confirm clearance using representative products at their dimensional limits before approving the production dieline." },
-      { q: 'Can custom packaging ship directly to a Nashville event venue?', a: "Submit the venue address, receiving contact, allowed delivery dates, appointment rules, and unloading requirements with your RFQ. Direct delivery feasibility and freight arrangements must be confirmed for that destination; an event date alone is not enough to schedule receiving. Evaluate the actual product, insert, outer carton and closure as one loaded system for the intended parcel or pallet route. Agree the validation scope and acceptance criteria; a material rating or empty-box sample alone does not demonstrate shipment performance." },
-      { q: 'What minimum quantity and lead time apply to Nashville custom boxes?', a: "Minimums and timing depend on structure, material, print, finishing, sample approvals, and freight. Include your quantity by version and required in-hand date so Apex can confirm the production option and schedule in the quote. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing." }
+      { q: 'Can I order custom merchandise boxes for Nashville delivery?', a: "Apex can quote printed mailers, shipping cartons, and protective components for Nashville delivery." },
+      { q: 'Can one box fit several apparel sizes and a keepsake?', a: "It may be possible, but the folded dimensions and keepsake protection need to be checked together." },
+      { q: 'Can custom packaging ship directly to a Nashville event venue?', a: "Yes, subject to confirmed delivery windows, receiving contacts and unloading arrangements." },
+      { q: 'What minimum quantity and lead time apply to Nashville custom boxes?', a: "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design." }
     ],
     relatedArticle: { title: 'Apparel packaging for ecommerce and returns', href: '/blog/apparel-mailer-packaging-ecommerce-returns-guide', description: 'Compare garment fit, parcel protection, and return handling before choosing packaging for merchandise orders.' },
     ctaHeading: 'Request a Nashville merchandise packaging quote.',
@@ -1212,19 +1212,19 @@ export const commercialLocations: CommercialLocation[] = [
     "faqs": [
         {
             "q": "Can Apex quote custom boxes for a Cleveland sample-kit program?",
-            "a": "Yes. Send the full sample list, dimensions, weights, quantities, print requirements, and Cleveland delivery ZIP code. Apex can review mailers, inserts, and outer cartons as separate quote items so the scope is clear. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+            "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
         },
         {
             "q": "Can the same insert hold several component sizes?",
-            "a": "Possibly, depending on the size range, weight, contact restrictions, and how the kit is handled. Send all variants and check a representative loaded sample. A common insert should not be approved based on the smallest component alone. Measure the final packed product, including labels, caps, wraps and inserts, and state internal versus external dimensions in consistent units. Confirm clearance using representative products at their dimensional limits before approving the production dieline."
+            "a": "Possibly, depending on the size range, weight, contact restrictions, and how the kit is handled."
         },
         {
             "q": "Does a printed sample box also work as a parcel shipping box?",
-            "a": "That depends on the contents, structure, protection, and handling conditions. Identify whether the box will travel by parcel or inside a larger case. The quote and sample review should establish whether an outer shipper or additional cushioning is needed. Define the board, ink or foil reference, finishing sequence and agreed viewing conditions. Approve a representative finished sample where appearance is critical and retain the approved reference; a monitor or unprinted structural sample cannot establish final colour or surface performance."
+            "a": "That depends on the contents, structure, protection, and handling conditions."
         },
         {
             "q": "What minimum quantity and lead time apply to Cleveland packaging orders?",
-            "a": "Minimums and timing vary with structure, materials, print, finishing, sample approvals, and freight. Supply quantities by version and your required arrival date. Apex will need to confirm the production option and delivery schedule for the specific project. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing."
+            "a": "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."
         }
     ],
     "relatedArticle": {
@@ -1298,19 +1298,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom gift boxes for Baltimore retailers?",
-      "a": "Yes. Send the product assortment, dimensions, weights, box quantities, print requirements, and delivery ZIP code. Apex can review printed mailers, dividers, and replenishment cartons as separate items in the quote. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can one gift box cover multiple seasonal assortments?",
-      "a": "Possibly, if the size range and protection requirements allow it. Provide every planned assortment and check representative packed samples. A common outer box may still need different dividers or packing materials for each version. Separate artwork and sample approval, manufacture, freight and customs clearance in the schedule. Give the required in-hand date and receiving postal or ZIP code, and confirm milestones before booking a launch; a production estimate is not a guaranteed delivery date."
+      "a": "Possibly, if the size range and protection requirements allow it."
     },
     {
       "q": "Can packaging be allocated between Baltimore and other Maryland addresses?",
-      "a": "Include each address, quantity, receiving contact, and unloading restrictions in the quote request. Split-delivery feasibility, freight charges, and scheduling need to be confirmed for the specific order. For this decision, review display stability, product facings, replenishment access and scanning on the assembled pack with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
+      "a": "Include each address, quantity, receiving contact, and unloading restrictions in the quote request."
     },
     {
       "q": "What are the minimum order and lead time for Baltimore custom packaging?",
-      "a": "Minimums and timing depend on box structure, material, printing, finishing, approvals, and freight. Provide quantities by version and your required receiving date so Apex can confirm an appropriate production option and schedule. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing."
+      "a": "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."
     }
   ],
   "relatedArticle": {
@@ -1384,19 +1384,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom mailer boxes for Charlotte apparel brands?",
-      "a": "Yes. Send folded garment dimensions, bundle contents, quantities by box size, print requirements, and the receiving ZIP code. Apex can review mailer boxes, garment bags, and inventory cartons as separate quote items. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Should every apparel order use the same box size?",
-      "a": "That depends on the range of packed dimensions and the order mix. Compare the smallest and largest common orders in samples. A second box size may be worth quoting when one format leaves substantial empty space or compresses larger bundles. Measure the final packed product, including labels, caps, wraps and inserts, and state internal versus external dimensions in consistent units. Confirm clearance using representative products at their dimensional limits before approving the production dieline."
+      "a": "That depends on the range of packed dimensions and the order mix."
     },
     {
       "q": "Can customers reuse the mailer for a return?",
-      "a": "Potentially, depending on the structure, how it is opened, and its condition after delivery. Specify the intended return procedure, check reclosure in a sample, and establish whether fresh tape or a separate return bag is needed. Test engagement, opening and reclosing on the filled pack through the expected handling cycle. Agree whether labels, tape or another seal are included; a closure that looks secure in a mockup may still need separate transport or performance validation."
+      "a": "Potentially, depending on the structure, how it is opened, and its condition after delivery."
     },
     {
       "q": "What minimum order and delivery timing apply to Charlotte?",
-      "a": "Minimums and timing depend on structure, material, print, finishing, approvals, and freight. Include quantities for each size and artwork version, the receiving address, and the date needed for packing. Confirm the production schedule and freight terms in the quote. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing."
+      "a": "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."
     }
   ],
   "relatedArticle": {
@@ -1470,19 +1470,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom boxes for Milwaukee equipment accessories?",
-      "a": "Yes. Send accessory dimensions, weights, component photos, quantities, print requirements, and your receiving ZIP code. Identify individual-order and distributor-case requirements so boxes and protective components can be quoted as separate items. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can one accessory box work for both parcel and distributor orders?",
-      "a": "Possibly, but each shipping method needs a review. A unit box packed inside a distributor carton may need added outer protection for individual parcel delivery. Check the complete pack and agree on appropriate testing before production. Evaluate the actual product, insert, outer carton and closure as one loaded system for the intended parcel or pallet route. Agree the validation scope and acceptance criteria; a material rating or empty-box sample alone does not demonstrate shipment performance."
+      "a": "Possibly, but each shipping method needs a review."
     },
     {
       "q": "What should I send when an accessory has loose hardware?",
-      "a": "Include a component list, counts, dimensions, weights, and photos showing the intended arrangement. Identify sharp edges and surfaces that must not touch. This helps define separate compartments, bags, or other protective components for the quote. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Include a component list, counts, dimensions, weights, and photos showing the arrangement."
     },
     {
       "q": "What are the minimum order and lead time for delivery to Milwaukee?",
-      "a": "Minimums and timing depend on structure, material, printing, quantities, approvals, and freight. Provide quantities for each box and insert version, the delivery address, and the date packaging is needed. Confirm the production schedule and delivery terms in the quote. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing."
+      "a": "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."
     }
   ],
   "relatedArticle": {
@@ -1556,19 +1556,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging for a business in London, Ontario?",
-      "a": "Yes. Apex is based in London, Ontario and coordinates production through qualified overseas facilities. Send your product measurements, packaging quantities, artwork requirements, receiving postal code, and target packing date. Identify whether you need individual mailers, gift-set inserts, outer cartons, or a combination so each item can be scoped."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can different gift sets use the same mailer box?",
-      "a": "Sometimes. Compare the largest complete set with the smaller combinations and review insert options for each. A shared box can simplify stock, but excess space or an unsuitable insert may make separate sizes more practical. Confirm fit using representative products. Identify which product or artwork versions can share the approved structure and which need separate inserts, tooling or print setups. Trial the largest, smallest and heaviest relevant configurations rather than assuming one successful sample covers the entire range."
+      "a": "Sometimes; compare the largest complete set with the smaller combinations and review insert options for each."
     },
     {
       "q": "Can packaging be quoted for London and St. Thomas receiving sites?",
-      "a": "Provide both addresses, the quantity allocated to each, and receiving restrictions. Split delivery can be reviewed during quoting; confirm freight charges, packing arrangements, and scheduling before approving production. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Provide both addresses, the quantity allocated to each, and receiving restrictions."
     },
     {
       "q": "What minimum quantity and lead time should London buyers plan for?",
-      "a": "Minimums and timing depend on box structure, material, print method, version count, sample approval, and delivery requirements. Request quantities by design and confirm the production and freight schedule in your quote rather than assuming one minimum or lead time applies to every format. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing."
+      "a": "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."
     }
   ],
   "relatedArticle": {
@@ -1642,19 +1642,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging for Kitchener and Waterloo businesses?",
-      "a": "Yes. Provide product dimensions, packed weight, quantities, artwork requirements, delivery postal codes, and the required packing date. Apex reviews the box, protective components, and delivery requirements together for the quote. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can one box hold different equipment kit configurations?",
-      "a": "A shared outer box may work with different inserts when the dimensions and weights allow it. Compare every configuration, including the smallest order. Use representative contents to check fit and protection before choosing a common size. Identify which product or artwork versions can share the approved structure and which need separate inserts, tooling or print setups. Trial the largest, smallest and heaviest relevant configurations rather than assuming one successful sample covers the entire range."
+      "a": "A shared outer box may work with different inserts when the dimensions and weights allow it."
     },
     {
       "q": "Are standard foam or corrugated inserts suitable for static-sensitive electronics?",
-      "a": "Do not assume a standard insert provides static protection. Identify sensitive components and provide your handling and material requirements in the RFQ. Material suitability and any required verification must be confirmed for the specific product. Trial the proposed material against the actual product surface and expected contact duration. Document marking, transfer or compatibility limits and retain the approved material grade; a visually similar replacement may behave differently."
+      "a": "Do not assume a standard insert provides static protection."
     },
     {
       "q": "What minimum order and delivery timing apply in Kitchener–Waterloo?",
-      "a": "Minimums and timing vary by structure, material, print method, version count, and approval requirements. Request pricing by configuration and provide each receiving address. Confirm the production schedule and freight terms in the quote; there is no single lead time for every kit. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing."
+      "a": "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."
     }
   ],
   "relatedArticle": {
@@ -1728,19 +1728,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom boxes for Hamilton metal parts?",
-      "a": "Yes. Send part dimensions, weights, quantities, photos or drawings, surface-protection needs, and delivery details. Apex can review the outer carton and protective components together. Material suitability must be confirmed for the specific contents and shipment. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can the same carton serve bulk orders and small service orders?",
-      "a": "Sometimes, but compare the smallest and largest packed configurations first. A common box may require different dividers or excess filling for small orders. Request separate prices when dedicated sizes could simplify packing or reduce unused space. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
+      "a": "Sometimes, but compare the smallest and largest packed configurations first."
     },
     {
       "q": "Does a corrugated divider protect metal parts against rust?",
-      "a": "A corrugated divider primarily separates components. Do not treat it as corrosion protection. State your corrosion-control requirements separately, including any approved wrapping or bag specification, so the complete pack can be reviewed. Trial the proposed material against the actual product surface and expected contact duration. Document marking, transfer or compatibility limits and retain the approved material grade; a visually similar replacement may behave differently."
+      "a": "A corrugated divider primarily separates components."
     },
     {
       "q": "How are minimum quantities and delivery to Hamilton confirmed?",
-      "a": "Minimum quantities depend on structure, material, print, and the number of versions. Provide a quantity per version and a postal code for each receiving site. Production timing and freight terms are confirmed in the quote after the specification and approvals are reviewed. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing."
+      "a": "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."
     }
   ],
   "relatedArticle": {
@@ -1814,19 +1814,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging for Sacramento home-goods brands?",
-      "a": "Yes. Send product dimensions, packed weights, photos, quantities, and delivery details. Apex can review custom corrugated boxes, mailers, and protective components together. Final structure and material selection depend on the contents and handling requirements. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Should different home-goods products share one box size?",
-      "a": "Compare the actual order combinations first. A common carton may simplify stock management but require more filling or a different insert for each product. Request prices for dedicated sizes alongside the common-box option to compare packing work and storage needs. Measure the final packed product, including labels, caps, wraps and inserts, and state internal versus external dimensions in consistent units. Confirm clearance using representative products at their dimensional limits before approving the production dieline."
+      "a": "Use one size only when each product fits securely without excessive cushioning or freight cost."
     },
     {
       "q": "Can packaging stock be delivered to more than one Sacramento-area address?",
-      "a": "Provide each receiving address, quantity allocation, unloading access, and target date during quoting. Split delivery and freight costs can then be assessed. Do not assume a quote for one destination covers additional delivery points. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
+      "a": "Provide each receiving address, quantity allocation, unloading access, and target date during quoting."
     },
     {
       "q": "What are the minimum quantity and lead time for printed boxes?",
-      "a": "These depend on size, structure, material, print method, and the number of artwork versions. Request quantities per version and share your required in-hand date. Minimum orders and timing are confirmed after the specification and approval steps are reviewed. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing."
+      "a": "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."
     }
   ],
   "relatedArticle": {
@@ -1901,19 +1901,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom gift-kit boxes for Tampa businesses?",
-      "a": "Yes. Send the kit contents, dimensions, packed weight, quantities, artwork, and receiving ZIP code. Apex can review the outer box and inserts together. Indicate whether the finished kits will be handed to recipients or shipped individually. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can one box fit several hospitality gift assortments?",
-      "a": "It may, depending on the size and weight differences. Supply every assortment and request a fit review for the smallest and largest configurations. Different inserts may allow a shared outer box; compare that option with dedicated sizes before ordering. Measure the final packed product, including labels, caps, wraps and inserts, and state internal versus external dimensions in consistent units. Confirm clearance using representative products at their dimensional limits before approving the production dieline."
+      "a": "It may, depending on the size and weight differences."
     },
     {
       "q": "Can empty boxes ship directly to a Tampa hotel or assembly partner?",
-      "a": "Provide the address, receiving contact, delivery window, unloading restrictions, and allocated quantity when requesting a quote. Delivery arrangements and freight are confirmed for the specified site. Shipping empty packaging does not include assembling or distributing finished kits unless separately agreed. Evaluate the actual product, insert, outer carton and closure as one loaded system for the intended parcel or pallet route. Agree the validation scope and acceptance criteria; a material rating or empty-box sample alone does not demonstrate shipment performance."
+      "a": "Yes; confirm the address, receiving contact, delivery window and unloading restrictions."
     },
     {
       "q": "What should I include for an event-date packaging quote?",
-      "a": "Give the date your packing team needs the packaging, the event date, quantities per artwork version, and the status of product samples and print files. Ask Apex to confirm sampling, approval, production, and freight timing before committing to the schedule. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code."
     }
   ],
   "relatedArticle": {
@@ -1988,19 +1988,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom boxes for a Moncton business?",
-      "a": "Yes. Send the product measurements, packed weights, box quantities, artwork, and delivery postal code. Apex can review corrugated cartons, printed mailers, and protective components for the specified packing operation. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Should retail replenishment and online orders use the same box?",
-      "a": "Compare the contents and handling first. A case holding several retail units may leave too much space around a single order. Request a separate parcel option and compare the packaging cost, packing work, and storage requirements before choosing sizes. Trial the proposed board and closure with the actual contents using the intended manual or machine packing method. Record opening, loading, locking and removal issues before approval, and include assembly labour and storage volume in the cost comparison."
+      "a": "Compare the contents and handling first."
     },
     {
       "q": "Can I request packaging delivery to Dieppe or Riverview?",
-      "a": "Include the exact address, allocated quantity, receiving hours, and unloading restrictions with the quote request. Freight and delivery arrangements are confirmed for each destination; a Moncton delivery quote does not automatically cover multiple receiving points. For this decision, review display stability, product facings, replenishment access and scanning on the assembled pack with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
+      "a": "Include the exact address, allocated quantity, receiving hours, and unloading restrictions with the quote request."
     },
     {
       "q": "How are minimum quantities and bilingual artwork versions quoted?",
-      "a": "Provide quantities for each size and artwork version, along with approved English and French text where required. Minimum quantities and print costs depend on the structure, material, and print method. Ask for the quantity per version and approval schedule to be stated in the quote."
+      "a": "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."
     }
   ],
   "relatedArticle": {
@@ -2074,19 +2074,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging for Richmond, Virginia?",
-      "a": "Yes. Send your product dimensions, packed weights, assortment list, quantities, artwork, and Richmond-area delivery ZIP code. Apex can review printed mailers, shipping cartons, and protective components for the requested application. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can one sample box hold several product combinations?",
-      "a": "A common outer box may work with different inserts or dividers. Check each combination, including partially filled packs, before approving the structure. Ask for a comparison with dedicated sizes when empty space or assembly work becomes significant. Identify which product or artwork versions can share the approved structure and which need separate inserts, tooling or print setups. Trial the largest, smallest and heaviest relevant configurations rather than assuming one successful sample covers the entire range."
+      "a": "A common outer box may work with different inserts or dividers."
     },
     {
       "q": "What details are needed for delivery to Henrico or Chesterfield?",
-      "a": "Provide the exact receiving address, allocated quantities, unloading facilities, receiving hours, and any appointment requirements. Freight and delivery feasibility must be confirmed for each location in the quote. For this decision, review complete loaded packout, closure, cushioning and external shipping dimensions with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
+      "a": "Provide each address, allocated quantity, receiving hours, unloading facilities and appointment rules."
     },
     {
       "q": "What are the minimum quantity and lead time for printed boxes?",
-      "a": "Both depend on the box structure, material, print method, artwork versions, and approval requirements. Request quantity breaks and a schedule that includes sample review, print approval, production, and freight to your specified Virginia address. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing."
+      "a": "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."
     }
   ],
   "relatedArticle": {
@@ -2161,19 +2161,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom boxes for Victoria, BC?",
-      "a": "Yes. Send product sizes, packed weights, quantities, print requirements, and the delivery postal code. Apex can review mailers, corrugated cartons, and protective components for your Victoria packing operation. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can the same box work for shop pickup and parcel shipping?",
-      "a": "It may, depending on the contents and handling. A presentation box can require an outer carton or additional protection for parcel delivery. Review the complete packed product, closure, and label placement, and confirm any testing needed before choosing one format. Evaluate the actual product, insert, outer carton and closure as one loaded system for the intended parcel or pallet route. Agree the validation scope and acceptance criteria; a material rating or empty-box sample alone does not demonstrate shipment performance."
+      "a": "It may, depending on the contents and handling."
     },
     {
       "q": "What should I include for a Vancouver Island delivery quote?",
-      "a": "Provide the full receiving address, quantity, unloading access, receiving hours, and required arrival date. Identify storefront deliveries and appointment requirements. Freight and delivery timing should be confirmed for the specific destination rather than assumed from a mainland quote. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code."
     },
     {
       "q": "Can I compare small runs with a larger repeat order?",
-      "a": "Ask for quantity breaks for each structure and artwork version. Minimum quantities depend on the material, print method, and box construction. Compare tooling, freight, storage volume, and sample approval requirements alongside the unit price. Retain the approved drawing, material grade, artwork revision and sample reference with the purchase specification. Require approval of substitutions and review changes to the product, packing process or delivery route before releasing a repeat order."
+      "a": "Ask for quantity breaks for each structure and artwork version."
     }
   ],
   "relatedArticle": {
@@ -2247,19 +2247,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging for Cincinnati businesses?",
-      "a": "Yes. Send product measurements, packed weights, quantities, print requirements, and the receiving ZIP code. Apex can review corrugated boxes, printed mailers, and protective components for your retail or ecommerce packing program. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can I order retail cases and ecommerce mailers together?",
-      "a": "Request both in one quote, with quantities and specifications listed separately. Different structures or print methods can have different minimums and schedules. Confirm whether the formats will ship together or require separate deliveries. For this decision, review complete loaded packout, closure, cushioning and external shipping dimensions with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
+      "a": "Request both in one quote, with quantities and specifications listed separately."
     },
     {
       "q": "What details are needed for delivery to Northern Kentucky?",
-      "a": "Provide the exact address, quantities, unloading facilities, receiving hours, and appointment requirements. Identify any split between Ohio and Kentucky sites. Freight and timing must be confirmed for each destination in the quote. For this decision, review complete loaded packout, closure, cushioning and external shipping dimensions with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
+      "a": "Provide the exact address, quantities, unloading facilities, receiving hours, and appointment requirements."
     },
     {
       "q": "Should a retail product box also be the shipping box?",
-      "a": "That depends on its structure, contents, and expected handling. Review closure, protection, and the space needed for shipping labels. An outer carton may be appropriate where the retail presentation must remain intact; confirm the complete pack before production. Evaluate the actual product, insert, outer carton and closure as one loaded system for the intended parcel or pallet route. Agree the validation scope and acceptance criteria; a material rating or empty-box sample alone does not demonstrate shipment performance."
+      "a": "That depends on its structure, contents, and expected handling."
     }
   ],
   "relatedArticle": {
@@ -2333,19 +2333,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging for Pittsburgh parts suppliers?",
-      "a": "Yes. Send the component measurements, packed weights, kit contents, quantities, printing needs, and delivery ZIP code. Apex can review corrugated cartons, mailers, and protective components for the proposed packing configuration. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can one box hold both a complete kit and a replacement part?",
-      "a": "Sometimes a shared outer box with different inserts is practical. Compare product movement, protection, assembly time, and shipping size for both configurations. A dedicated smaller carton may suit the replacement-only order better; review packed samples before deciding. Identify which product or artwork versions can share the approved structure and which need separate inserts, tooling or print setups. Trial the largest, smallest and heaviest relevant configurations rather than assuming one successful sample covers the entire range."
+      "a": "Sometimes a shared outer box with different inserts is practical."
     },
     {
       "q": "Do protective inserts provide anti-static protection?",
-      "a": "Do not assume that a standard foam or corrugated insert provides anti-static protection. If your components have electrostatic sensitivity, state the required material properties and verification criteria in the quote brief so suitable options can be reviewed. Trial the proposed material against the actual product surface and expected contact duration. Document marking, transfer or compatibility limits and retain the approved material grade; a visually similar replacement may behave differently."
+      "a": "Do not assume that a standard foam or corrugated insert provides anti-static protection."
     },
     {
       "q": "What is needed to quote delivery outside Pittsburgh city limits?",
-      "a": "Provide the full receiving address in Monroeville, Cranberry Township, or your other destination, along with quantities, unloading facilities, and appointment needs. Pricing and timing must be confirmed for each address, including any split delivery. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code."
     }
   ],
   "relatedArticle": {
@@ -2419,19 +2419,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom gift packaging for Kelowna businesses?",
-      "a": "Yes. Send the assortment dimensions, filled weights, quantities, print requirements, and receiving postal code. Apex can review printed boxes, corrugated cartons, and protective components for the proposed retail or shipping pack. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can a gift box be used to ship bottles by parcel?",
-      "a": "That depends on the complete structure, dividers, cushioning, filled weight, and handling conditions. Review a loaded sample and agree on testing requirements. A separate outer shipping carton may be needed; the appearance of the gift box alone does not establish shipping performance. Evaluate the actual product, insert, outer carton and closure as one loaded system for the intended parcel or pallet route. Agree the validation scope and acceptance criteria; a material rating or empty-box sample alone does not demonstrate shipment performance."
+      "a": "That depends on the complete structure, dividers, cushioning, filled weight, and handling conditions."
     },
     {
       "q": "Can seasonal gift assortments share one box size?",
-      "a": "A shared outer box may work with different inserts or layouts. Compare fit, packing time, and material use for every assortment. List quantities by artwork and insert version so minimums and costs can be confirmed separately. Separate artwork and sample approval, manufacture, freight and customs clearance in the schedule. Give the required in-hand date and receiving postal or ZIP code, and confirm milestones before booking a launch; a production estimate is not a guaranteed delivery date."
+      "a": "A shared outer box may work with different inserts or layouts."
     },
     {
       "q": "What is needed for delivery to West Kelowna or Lake Country?",
-      "a": "Include the full address, postal code, receiving hours, unloading access, and quantity for each site. Note any appointment or liftgate requirement. Freight and delivery timing need confirmation for each destination before the packaging order is approved. For this decision, review loaded fit, opening, carrying where applicable and protection of decorative surfaces with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
+      "a": "Include the full address, postal code, receiving hours, unloading access, and quantity for each site."
     }
   ],
   "relatedArticle": {
@@ -2505,19 +2505,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging for Indianapolis parts and distribution orders?",
-      "a": "Yes. Send product measurements, packed weights, kit contents, quantities, print or label requirements, and the delivery ZIP code. Apex can review corrugated cartons, protective components, and pallet packaging for the proposed route. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can a parts kit and replacement component use the same outer box?",
-      "a": "Sometimes, particularly when the outer dimensions are similar and dedicated inserts control movement. Compare the loaded fit, packing time, shipping size, and protection for every configuration. A smaller replacement-only carton may be more practical for some orders. Identify which product or artwork versions can share the approved structure and which need separate inserts, tooling or print setups. Trial the largest, smallest and heaviest relevant configurations rather than assuming one successful sample covers the entire range."
+      "a": "Sometimes, particularly when the outer dimensions are similar and dedicated inserts control movement."
     },
     {
       "q": "Do corrugated inserts prevent scratches or static damage?",
-      "a": "Not automatically. The correct protective material depends on product surfaces, contact points, electrostatic sensitivity, storage conditions, and the shipment route. State the required performance and verification criteria in the quote brief so appropriate options can be reviewed. Evaluate the actual product, insert, outer carton and closure as one loaded system for the intended parcel or pallet route. Agree the validation scope and acceptance criteria; a material rating or empty-box sample alone does not demonstrate shipment performance."
+      "a": "No; surface protection and ESD requirements need suitable materials and application-specific evidence."
     },
     {
       "q": "What is needed for delivery to Plainfield or another Indianapolis-area warehouse?",
-      "a": "Provide the full receiving address, ZIP code, quantity, hours, unloading equipment, pallet limits, and appointment requirements. Freight and delivery timing must be confirmed for each destination, especially when packaging is split across sites. For this decision, review complete loaded packout, closure, cushioning and external shipping dimensions with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
+      "a": "Provide the address, ZIP code, quantity, receiving hours, unloading facilities and appointment requirements."
     }
   ],
   "relatedArticle": {
@@ -2591,19 +2591,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom boxes delivered to Burnaby?",
-      "a": "Yes. Provide the product measurements, packed weights, quantities, print requirements, and receiving postal code. Include unloading access and delivery hours so the quote can cover the packaging and freight to your Burnaby site. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can one branded box work for retail pickup and online orders?",
-      "a": "It may, but the parcel version can require an outer carton, cushioning, or a different closure. Compare complete loaded packs for both channels. A box that presents well at pickup does not by itself establish protection during shipping. Trial the proposed board and closure with the actual contents using the intended manual or machine packing method. Record opening, loading, locking and removal issues before approval, and include assembly labour and storage volume in the cost comparison."
+      "a": "It may, but the parcel version can require an outer carton, cushioning, or a different closure."
     },
     {
       "q": "Can an order be split between Burnaby and Vancouver?",
-      "a": "Request separate delivery allocations in the quote and provide the quantity, address, postal code, and receiving requirements for each site. Confirm any additional freight or handling charges before approving the order. For this decision, review complete loaded packout, closure, cushioning and external shipping dimensions with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
+      "a": "Yes; specify quantities, addresses and receiving requirements for both deliveries."
     },
     {
       "q": "What minimum quantity and lead time apply to printed Burnaby orders?",
-      "a": "Minimums and timing depend on the structure, material, print method, artwork versions, and delivery plan. Ask for quantities by design, sampling options, production timing after approval, and estimated transit time in the written quote. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing."
+      "a": "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."
     }
   ],
   "relatedArticle": {
@@ -2677,19 +2677,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging delivered to Surrey, BC?",
-      "a": "Yes. Send product dimensions, packed weights, quantities, print requirements, and the receiving postal code. Include delivery hours and unloading access so the quote can account for freight to your Surrey packing site. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can the same box hold a single item and a homeware gift set?",
-      "a": "Sometimes, with different inserts, but a shared box can add empty space and packing material to smaller orders. Compare complete loaded samples and total packing costs with a two-size option before choosing the structure. For this decision, review cavity support, abrasion, product removal and performance inside the final outer carton with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
+      "a": "Sometimes, with different inserts, but a shared box can add empty space and packing material to smaller orders."
     },
     {
       "q": "Do ceramic products need a shipping carton outside the printed box?",
-      "a": "That depends on the product, insert, box construction, closure, and shipping route. Provide the actual item and packed weight for review. Confirm the sample and handling tests; the appearance of a printed box is not evidence of protection. Define the board, ink or foil reference, finishing sequence and agreed viewing conditions. Approve a representative finished sample where appearance is critical and retain the approved reference; a monitor or unprinted structural sample cannot establish final colour or surface performance."
+      "a": "That depends on the product, insert, box construction, closure, and shipping route."
     },
     {
       "q": "What minimum order applies to custom boxes for Surrey?",
-      "a": "Minimum quantities depend on material, structure, print method, and the number of artwork versions. Request pricing by design and quantity, including sample costs, tooling, freight, and production timing after approval. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing."
+      "a": "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."
     }
   ],
   "relatedArticle": {
@@ -2763,19 +2763,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom boxes delivered to Salt Lake City?",
-      "a": "Yes. Send product measurements, quantities by design, print requirements, and the receiving ZIP code. Include unloading access and delivery hours so the quote can account for delivery to your Salt Lake City packing location. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can one printed box accommodate different outdoor accessory bundles?",
-      "a": "A shared outer box with different inserts may work when the assortments have similar size and weight. Compare loaded samples and assembly costs. A small replacement item may still need its own shipping format. Define the board, ink or foil reference, finishing sequence and agreed viewing conditions. Approve a representative finished sample where appearance is critical and retain the approved reference; a monitor or unprinted structural sample cannot establish final colour or surface performance."
+      "a": "A shared outer box with different inserts may work when the assortments have similar size and weight."
     },
     {
       "q": "Does a printed mailer need an outer shipping carton?",
-      "a": "The answer depends on the contents, box construction, insert, closure, and handling conditions. Provide a representative loaded pack for review and agree on testing before treating the printed box as the complete shipping pack. Define the board, ink or foil reference, finishing sequence and agreed viewing conditions. Approve a representative finished sample where appearance is critical and retain the approved reference; a monitor or unprinted structural sample cannot establish final colour or surface performance."
+      "a": "The answer depends on the contents, box construction, insert, closure, and handling conditions."
     },
     {
       "q": "What minimum order applies to Salt Lake City custom packaging?",
-      "a": "Minimums depend on structure, material, print method, and artwork versions. Request pricing by quantity and design, including samples, tooling, freight, and production timing after approval. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing."
+      "a": "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."
     }
   ],
   "relatedArticle": {
@@ -2849,19 +2849,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom sample boxes delivered to Omaha?",
-      "a": "Yes. Send the sample list, dimensions, weights, quantity, print requirements, and receiving ZIP code. Include unloading access and receiving hours so the quote can account for delivery to your Omaha assembly site. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can one box hold different dealer sample assortments?",
-      "a": "A shared outer box with different inserts may work if the assortments have similar dimensions. Compare loaded prototypes and quantities by insert version. A substantially smaller assortment may be better quoted in a separate box size. Identify which product or artwork versions can share the approved structure and which need separate inserts, tooling or print setups. Trial the largest, smallest and heaviest relevant configurations rather than assuming one successful sample covers the entire range."
+      "a": "A shared outer box with different inserts may work if the assortments have similar dimensions."
     },
     {
       "q": "Can a sample presentation box ship without an outer carton?",
-      "a": "That depends on its construction, closure, contents, and handling conditions. Ask for a review of the complete loaded pack and appropriate testing. A presentation finish alone does not establish shipping protection. Evaluate the actual product, insert, outer carton and closure as one loaded system for the intended parcel or pallet route. Agree the validation scope and acceptance criteria; a material rating or empty-box sample alone does not demonstrate shipment performance."
+      "a": "That depends on its construction, closure, contents, and handling conditions."
     },
     {
       "q": "What minimum quantity applies to Omaha sample packaging?",
-      "a": "Minimum quantities depend on structure, materials, print method, and artwork versions. Request a breakdown by design, including samples, tooling, freight, and the production schedule after approval. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing."
+      "a": "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."
     }
   ],
   "relatedArticle": {
@@ -2935,19 +2935,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom gift boxes delivered to Tucson?",
-      "a": "Yes. Send product dimensions, photographs, packed weights, quantities, print requirements, and your receiving ZIP code. Include dock or ground-level access and receiving hours so delivery requirements can be included in the quote. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can one insert hold different ceramic mug shapes?",
-      "a": "Possibly, if the sizes and support points are compatible. Review samples of every shape, including handle clearance. Separate inserts may be needed when a shared cavity allows movement or places pressure on a fragile part. Identify which product or artwork versions can share the approved structure and which need separate inserts, tooling or print setups. Trial the largest, smallest and heaviest relevant configurations rather than assuming one successful sample covers the entire range."
+      "a": "Possibly, if the sizes and support points are compatible."
     },
     {
       "q": "Is a printed gift box enough for parcel shipping?",
-      "a": "That depends on the contents, construction, cushioning, closure, and handling conditions. Review and test the complete loaded pack. An outer carton may be needed to protect both the ceramics and the presentation finish. Define the board, ink or foil reference, finishing sequence and agreed viewing conditions. Approve a representative finished sample where appearance is critical and retain the approved reference; a monitor or unprinted structural sample cannot establish final colour or surface performance."
+      "a": "That depends on the contents, construction, cushioning, closure, and handling conditions."
     },
     {
       "q": "What minimum order applies to Tucson custom packaging?",
-      "a": "Minimums depend on the box structure, material, print process, and number of artwork or insert versions. Ask for quantity-based pricing with tooling, samples, freight, and production timing listed separately. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing."
+      "a": "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."
     }
   ],
   "relatedArticle": {
@@ -3021,19 +3021,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging delivered to Reno or Sparks?",
-      "a": "Yes. Provide the receiving ZIP code, quantity, product dimensions, packed weight, print requirements, and target date. Include appointment and unloading restrictions so delivery can be assessed with the packaging quote. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can customers reuse the original box for a return?",
-      "a": "That depends on the box condition, closure, protection, and product. Evaluate the complete pack for the intended journeys. Provide a separate return kit when the original packaging is missing or unsuitable; reuse should not be assumed without review. Test engagement, opening and reclosing on the filled pack through the expected handling cycle. Agree whether labels, tape or another seal are included; a closure that looks secure in a mockup may still need separate transport or performance validation."
+      "a": "That depends on the box condition, closure, protection, and product."
     },
     {
       "q": "Should a return kit use the same insert as the outbound pack?",
-      "a": "Only when the return contents and support requirements match. If accessories stay with the customer, the remaining product may move inside an outbound insert. Review a sample with the actual return contents before approving a shared design. Test engagement, opening and reclosing on the filled pack through the expected handling cycle. Agree whether labels, tape or another seal are included; a closure that looks secure in a mockup may still need separate transport or performance validation."
+      "a": "Only when the return contents and support requirements match."
     },
     {
       "q": "What affects the price of a Reno return packaging program?",
-      "a": "Box dimensions, board, inserts, print coverage, quantities per version, tooling, and delivery requirements affect pricing. Ask for separate outbound and return-kit line items, plus sample costs, freight terms, and production timing. Compare identical material grades, usable dimensions, printing, inserts and order quantities. Confirm CAD or USD, tooling and sample charges, freight and responsibility for clearance, duties and taxes; a unit price alone does not establish the cost at your Canadian or US receiving location."
+      "a": "Size, materials, printing, tooling, finishes, quantity and delivery affect the quoted price."
     }
   ],
   "relatedArticle": {
@@ -3107,19 +3107,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging for Spokane and Spokane Valley?",
-      "a": "Yes. Send product measurements, packed weights, kit contents, quantities, artwork requirements, and the receiving ZIP code. Include unloading or appointment restrictions so the packaging and delivery requirements can be reviewed together. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can one box hold several service-kit versions?",
-      "a": "A shared outer box may work when the dimensions and weights are compatible. Different inserts or labelled compartments may still be required. Compare every version with actual components before approving a common structure. Identify which product or artwork versions can share the approved structure and which need separate inserts, tooling or print setups. Trial the largest, smallest and heaviest relevant configurations rather than assuming one successful sample covers the entire range."
+      "a": "A shared outer box may work when the dimensions and weights are compatible."
     },
     {
       "q": "Should dealer restock orders use the same box as individual kits?",
-      "a": "Not necessarily. An individual kit needs component control and identification, while an outer case needs to contain the agreed number of kits through handling. Specify both loaded formats and assess their fit, weight, and protection together. For this decision, review complete loaded packout, closure, cushioning and external shipping dimensions with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
+      "a": "Not necessarily; individual kits and dealer shipping cases have different packing and protection needs."
     },
     {
       "q": "What affects the minimum quantity and price for Spokane custom boxes?",
-      "a": "Structure, board, print method, insert design, and quantities per artwork version affect the quote. Provide expected reorder volumes as well as the first order, and request written minimums, sample costs, tooling charges, freight terms, and timing. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing."
+      "a": "Size, materials, printing, tooling, finishes, quantity and delivery affect the quoted price."
     }
   ],
   "relatedArticle": {
@@ -3193,19 +3193,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging for Laval businesses?",
-      "a": "Yes. Send product dimensions, packed weights, order quantities, artwork needs, and the delivery postal code. Apex can review retail cartons, corrugated shipping boxes, and design support for your Laval packaging program. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can related products share a carton size?",
-      "a": "A common carton may work if the products fit securely and the closures work for each version. Compare actual samples and any inserts required. Quote quantities by artwork version even when the carton dimensions are shared. Measure the final packed product, including labels, caps, wraps and inserts, and state internal versus external dimensions in consistent units. Confirm clearance using representative products at their dimensional limits before approving the production dieline."
+      "a": "A common carton may work if the products fit securely and the closures work for each version."
     },
     {
       "q": "Can I request French and English packaging artwork?",
-      "a": "Include the approved French and English text and specify whether both appear on one carton or on separate versions. Design support can review placement on the dieline. Your team should approve the wording and applicable labelling requirements before production. For this decision, review display stability, product facings, replenishment access and scanning on the assembled pack with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
+      "a": "Include the approved French and English text and specify whether both appear on one carton or on separate versions."
     },
     {
       "q": "How should I quote delivery to Laval and Montréal?",
-      "a": "Provide each receiving address, postal code, quantity allocation, unloading arrangement, and requested arrival date. Ask for freight and delivery conditions by destination so the split is included in the quotation rather than added after approval. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Provide each receiving address, postal code, quantity allocation, unloading arrangement, and requested arrival date."
     }
   ],
   "relatedArticle": {
@@ -3280,19 +3280,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom sample-kit packaging for Wichita?",
-      "a": "Yes. Share the sample list, measurements, weights, kit quantities, print requirements, and receiving ZIP code. Include whether recipients receive the kits by parcel or in person so the presentation box and shipping protection can be reviewed together. State whether dimensions are internal or external, use one unit system, and provide the Canadian postal code or US ZIP code. Request a written specification, quote currency and clear responsibility for freight, customs clearance, duties and taxes."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can I order spare inserts without changing the printed box?",
-      "a": "Include spare insert quantities in the quotation request. Reusing a box depends on the new layout fitting its internal dimensions and supporting the loaded weight. Approve a sample of the revised combination before placing the order. Define the board, ink or foil reference, finishing sequence and agreed viewing conditions. Approve a representative finished sample where appearance is critical and retain the approved reference; a monitor or unprinted structural sample cannot establish final colour or surface performance."
+      "a": "Include spare insert quantities in the quotation request."
     },
     {
       "q": "Does a presentation box need an outer shipping carton?",
-      "a": "It may, especially if the printed surface must arrive clean or the contents require additional cushioning. Compare the complete packed configuration, including closures and any outer carton, against the expected handling route. Evaluate the actual product, insert, outer carton and closure as one loaded system for the intended parcel or pallet route. Agree the validation scope and acceptance criteria; a material rating or empty-box sample alone does not demonstrate shipment performance."
+      "a": "It may, especially if the printed surface must arrive clean or the contents require additional cushioning."
     },
     {
       "q": "How do I request delivery to Wichita, Derby, and Andover?",
-      "a": "Provide each delivery address, quantity allocation, receiving hours, and unloading restrictions. Ask for freight terms by destination and confirm the empty-packaging arrival date separately from your finished-kit distribution schedule. For this decision, review fit, packing, artwork revisions and the agreed acceptance criteria with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
+      "a": "Provide each delivery address, quantity allocation, receiving hours, and unloading restrictions."
     }
   ],
   "relatedArticle": {
@@ -3366,19 +3366,19 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex supply custom boxes to Albuquerque?",
-      "a": "Apex can review custom packaging projects for Albuquerque delivery. Production is coordinated through overseas facilities; the quote should confirm freight scope, receiving address and schedule. For this decision, review display stability, product facings, replenishment access and scanning on the assembled pack with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
+      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
     },
     {
       "q": "Can one box hold several gift assortments?",
-      "a": "Potentially. Share every assortment and product dimension so a common box with alternate inserts can be assessed. A packed sample helps identify movement and unused space. Identify which product or artwork versions can share the approved structure and which need separate inserts, tooling or print setups. Trial the largest, smallest and heaviest relevant configurations rather than assuming one successful sample covers the entire range."
+      "a": "Potentially; share every assortment and product dimension so a common box with alternate inserts can be assessed."
     },
     {
       "q": "What is the minimum order quantity?",
-      "a": "Minimums depend on structure, material, printing and production setup. Send your planned quantities for each size and artwork version to receive a project-specific quote. Ask for the minimum and quantity tiers for each size and artwork version, including separate tooling or plate charges. Forecasts and combined SKU totals are not automatically one production minimum; compare the approved specification and delivered cost before committing."
+      "a": "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."
     },
     {
       "q": "Are presentation boxes suitable for parcel shipping?",
-      "a": "That depends on the construction and packed contents. Request review of the outer shipping carton, cushioning and closure, and agree testing requirements before treating the pack as parcel-ready. Evaluate the actual product, insert, outer carton and closure as one loaded system for the intended parcel or pallet route. Agree the validation scope and acceptance criteria; a material rating or empty-box sample alone does not demonstrate shipment performance."
+      "a": "That depends on the construction and packed contents."
     }
   ],
   "relatedArticle": {

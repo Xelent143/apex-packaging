@@ -19,9 +19,9 @@ const breadcrumb = buildBreadcrumbSchema([
 ]);
 const article = buildArticleSchema({ title, description, url, datePublished, author: 'Apex Packaging Solutions' });
 const faq = buildFAQSchema([
-  { q: 'How can buyers speed up custom packaging production?', a: "Send complete dimensions, product weight, artwork files, quantity, delivery location, approval contact, and target date in the first request. Missing information is the most common delay. For this decision, review colour under agreed lighting, fold performance, finish adhesion and readable codes with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-  { q: 'What slows packaging orders down most often?', a: "Artwork revisions, missing dieline details, unclear quantities, late approvals, unavailable materials, complex finishes, and freight assumptions usually create the biggest delays. For this decision, review colour under agreed lighting, fold performance, finish adhesion and readable codes with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-  { q: 'Can fast turnaround packaging still be custom printed?', a: "Yes, but the print method, artwork readiness, colour requirements, proofing process, and quantity decide how fast the order can move. Separate artwork and sample approval, manufacture, freight and customs clearance in the schedule. Give the required in-hand date and receiving postal or ZIP code, and confirm milestones before booking a launch; a production estimate is not a guaranteed delivery date." }
+  { q: 'How can buyers speed up custom packaging production?', a: "Provide complete specifications and artwork, then approve proofs and samples promptly." },
+  { q: 'What slows packaging orders down most often?', a: "Missing specifications, artwork changes, late approvals, material availability and freight delays can extend schedules." },
+  { q: 'Can fast turnaround packaging still be custom printed?', a: "Confirm production and transit separately; timing depends on specifications, approvals, quantity and destination." }
 ]);
 ---
 <BaseLayout title="Fast Turnaround Packaging Canada" description={description} image={image} schemaBlocks={[breadcrumb, article, faq]}>

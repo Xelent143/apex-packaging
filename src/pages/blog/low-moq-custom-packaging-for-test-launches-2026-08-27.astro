@@ -24,15 +24,15 @@ const article = {
 const faqItems = [
   {
     q: 'How should pilot packaging quantity be divided across SKUs?',
-    a: "Build the quantity from the planned sellable units for each SKU, then identify separate needs for samples, setup checks, photography, damage replacement and internal retention. Do not apply one contingency percentage without explaining what it covers. For this decision, review fit, packing, artwork revisions and the agreed acceptance criteria with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity."
+    a: "Allocate each SKU’s saleable quantity, trials, retained samples and agreed reserve separately."
   },
   {
     q: 'Should a pilot launch use production tooling?',
-    a: "That depends on the packaging format, print process, approval objective and likelihood of reuse. Ask the supplier to separate non-recurring and reusable items and explain what changes would require new tooling. Separate artwork and sample approval, manufacture, freight and customs clearance in the schedule. Give the required in-hand date and receiving postal or ZIP code, and confirm milestones before booking a launch; a production estimate is not a guaranteed delivery date."
+    a: "That depends on the packaging format, print process, approval objective and likelihood of reuse."
   },
   {
     q: 'Which records should control a packaging reorder?',
-    a: "Keep the approved dieline and artwork revision, construction and material description, print references, approved sample or proof, packing instructions, acceptance notes and supplier job identifiers in one controlled package. Retain the approved drawing, material grade, artwork revision and sample reference with the purchase specification. Require approval of substitutions and review changes to the product, packing process or delivery route before releasing a repeat order."
+    a: "Use the approved dieline, artwork, materials, sample reference, packing instructions and acceptance criteria."
   }
 ];
 const faq = buildFAQSchema(faqItems);

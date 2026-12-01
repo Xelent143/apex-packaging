@@ -18,9 +18,9 @@ const breadcrumb = buildBreadcrumbSchema([
 ]);
 const article = buildArticleSchema({ title, description, url, datePublished, author: 'Apex Packaging Solutions' });
 const faq = buildFAQSchema([
-  { q: 'Is kraft corrugated always cheaper than white corrugated?', a: "Kraft is often more economical, but final price depends on board grade, order quantity, print coverage, tooling, and whether white liner reduces ink or label requirements. For this decision, review complete loaded packout, closure, cushioning and external shipping dimensions with the complete product configuration. Record the accepted construction and any limitations before committing to a production quantity." },
-  { q: 'Does white corrugated print better than kraft?', a: "White liner usually gives stronger colour contrast and cleaner brand panels. Kraft can work well for one-colour marks, black ink, earthy brand cues, and low-coverage designs. Define the board, ink or foil reference, finishing sequence and agreed viewing conditions. Approve a representative finished sample where appearance is critical and retain the approved reference; a monitor or unprinted structural sample cannot establish final colour or surface performance." },
-  { q: 'Which corrugated liner is more sustainable?', a: "Neither should be judged by colour alone. Buyers should ask for FSC status, recycled-content documentation, liner specification, and whether the final box remains recyclable in the intended market. Check the entire finished pack, including coatings, windows, adhesives and inserts, against available local collection routes. Recycled content, recyclability and compostability are separate claims; request evidence for the particular claim rather than relying on a kraft appearance or a general material name." }
+  { q: 'Is kraft corrugated always cheaper than white corrugated?', a: "Not always; compare the complete board, printing and quantity specification." },
+  { q: 'Does white corrugated print better than kraft?', a: "White liner usually gives stronger colour contrast and cleaner brand panels." },
+  { q: 'Which corrugated liner is more sustainable?', a: "Neither should be judged by colour alone." }
 ]);
 ---
 <BaseLayout title="Kraft vs White Corrugated Boxes Canada" description={description} image="/images/home/category-banners/custom-kraft-boxes-banner.webp" schemaBlocks={[breadcrumb, article, faq]}>
