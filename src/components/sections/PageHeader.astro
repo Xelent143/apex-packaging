@@ -15,6 +15,7 @@ const { eyebrow, heading, lead, imageSrc, imageAlt = '', imageIsFullBanner = fal
 const hasImage = Boolean(imageSrc);
 ---
 {imageSrc && imageIsFullBanner ? (
+  <>
   <section class="relative overflow-hidden border-b border-neutral-200 bg-white">
     <h1 class="sr-only">{heading}</h1>
     {eyebrow && <p class="sr-only">{eyebrow}</p>}
@@ -29,9 +30,10 @@ const hasImage = Boolean(imageSrc);
       decoding="async"
       fetchpriority="high"
     />
-    <HolidayBannerRibbon />
     <HeroFeatureStrip items={featureItems} />
   </section>
+  <HolidayBannerRibbon />
+  </>
 ) : (
 <section
   class:list={[
