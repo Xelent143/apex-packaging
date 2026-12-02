@@ -1,6 +1,8 @@
 ---
 import HolidayHero from '../campaigns/HolidayHero.astro';
 import HolidayBannerRibbon from '../campaigns/HolidayBannerRibbon.astro';
+// Temporarily paused by request; restore manually when the seasonal banner is replaced.
+const showStandardBanners = false;
 const heroSlides = [
   {
     src: '/images/home/hero-ultra/signature-collection-branded.webp',
@@ -26,7 +28,7 @@ const responsiveImageSrcset = (src: string, widths: number[]) => widths.map((wid
 ---
   <HolidayHero />
   <HolidayBannerRibbon />
-  <section class="apex-banner-slider overflow-hidden border-b border-[#e2d6bd] bg-[#fffdf8]">
+  {showStandardBanners && <section class="apex-banner-slider overflow-hidden border-b border-[#e2d6bd] bg-[#fffdf8]">
     <div class="relative aspect-[2172/724] w-full">
       {heroSlides.map((slide, index) => (
         <img
@@ -45,7 +47,7 @@ const responsiveImageSrcset = (src: string, widths: number[]) => widths.map((wid
         />
       ))}
     </div>
-  </section>
+  </section>}
 
   <style>
     .apex-banner-slide {
