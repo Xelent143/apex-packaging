@@ -9,6 +9,7 @@ import { buildArticleSchema, buildBreadcrumbSchema, buildFAQSchema } from '../..
 const title = 'Packaging Material Comparison Guide';
 const description = 'Compare kraft paper, SBS paperboard, corrugated board, rigid chipboard, and recycled packaging materials by strength, print, finish, cost, shipping, and best use.';
 const url = '/blog/packaging-material-comparison-guide';
+const image = '/images/blog/technical-guides/materials-banner.webp';
 const faqs = [
   { q: 'Which packaging material is best for shipping?', a: "Corrugated is commonly used, with the final construction selected for the loaded product and route." },
   { q: 'Is kraft packaging always more sustainable?', a: "No; brown colour alone proves no environmental benefit." },
@@ -16,13 +17,17 @@ const faqs = [
   { q: 'Can recycled board support premium printing?', a: "Recyclability depends on the finished materials and local collection rules, including any required separation." }
 ];
 const breadcrumb = buildBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Blog', url: '/blog' }, { name: title, url }]);
-const article = buildArticleSchema({ title, description, url, datePublished: '2026-09-26', author: 'Apex Packaging Solutions' });
+const article = buildArticleSchema({ title, description, url, datePublished: '2026-09-26', author: 'Apex Packaging Solutions', image });
 ---
-<BaseLayout title={`${title} | Apex Packaging`} description={description} schemaBlocks={[breadcrumb, article, buildFAQSchema(faqs)]}>
-  <PageHeader eyebrow="Material selection" heading={title} lead="Choose packaging material by product weight, presentation, print, protection, shipping, storage, and end-of-life requirements—not appearance alone." />
+<BaseLayout title={`${title} | Apex Packaging`} description={description} image={image} schemaBlocks={[breadcrumb, article, buildFAQSchema(faqs)]}>
+  <PageHeader eyebrow="Material selection" heading={title} lead="Choose packaging material by product weight, presentation, print, protection, shipping, storage, and end-of-life requirements—not appearance alone." imageSrc={image} imageAlt="Corrugated mailer, folding carton, rigid box and flexible pouch displayed side by side" />
 
   <article class="py-14 md:py-24">
     <div class="container max-w-default prose-apex">
+      <figure class="my-10 overflow-hidden rounded-lg border border-neutral-200 bg-white">
+        <img src="/images/blog/technical-guides/materials-edges.webp" alt="Close-up of exposed corrugated flutes and other packaging material edges" width="1500" height="1000" loading="lazy" decoding="async" class="h-auto w-full" />
+        <figcaption class="px-5 py-4 text-sm text-neutral-600">Inspect the material edge and construction before comparing surface finish or print appearance.</figcaption>
+      </figure>
       <h2>Quick packaging material comparison</h2>
       <div class="overflow-x-auto">
         <table>

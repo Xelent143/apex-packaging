@@ -9,6 +9,7 @@ import { buildArticleSchema, buildBreadcrumbSchema, buildFAQSchema } from '../..
 const title = 'Packaging Paper GSM & Thickness Guide';
 const description = 'Understand packaging paper GSM, caliper, board construction, strength, printing, and practical material ranges for folding cartons and corrugated boxes.';
 const url = '/blog/packaging-paper-gsm-thickness-guide';
+const image = '/images/blog/technical-guides/gsm-banner.webp';
 const faqs = [
   { q: 'Does a higher GSM always make packaging stronger?', a: "No; GSM measures material weight, not finished-pack strength." },
   { q: 'Can GSM be converted directly to millimetres?', a: "No reliable universal conversion exists because material density and construction vary." },
@@ -16,10 +17,10 @@ const faqs = [
   { q: 'How should corrugated board be specified?', a: "Specify construction, flute, dimensions, strength requirements, loaded weight and handling conditions." }
 ];
 const breadcrumb = buildBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Blog', url: '/blog' }, { name: title, url }]);
-const article = buildArticleSchema({ title, description, url, datePublished: '2026-09-26', author: 'Apex Packaging Solutions' });
+const article = buildArticleSchema({ title, description, url, datePublished: '2026-09-26', author: 'Apex Packaging Solutions', image });
 ---
-<BaseLayout title={`${title} | Apex Packaging`} description={description} schemaBlocks={[breadcrumb, article, buildFAQSchema(faqs)]}>
-  <PageHeader eyebrow="Packaging specifications" heading={title} lead="GSM is useful, but it is only one part of a packaging specification. Use it alongside caliper, construction, product weight, printing, finishing, and the actual handling route." />
+<BaseLayout title={`${title} | Apex Packaging`} description={description} image={image} schemaBlocks={[breadcrumb, article, buildFAQSchema(faqs)]}>
+  <PageHeader eyebrow="Packaging specifications" heading={title} lead="GSM is useful, but it is only one part of a packaging specification. Use it alongside caliper, construction, product weight, printing, finishing, and the actual handling route." imageSrc={image} imageAlt="Stacks of paper and board swatches beside a thickness gauge" />
 
   <article class="py-14 md:py-24">
     <div class="container max-w-default prose-apex">
@@ -27,6 +28,10 @@ const article = buildArticleSchema({ title, description, url, datePublished: '20
       <p><strong>GSM</strong> means grams per square metre. It describes the mass of a sheet material over a standard area. If a paper is listed as 300 GSM, one square metre of that paper weighs approximately 300 grams. Buyers use GSM to compare papers and paperboards within a known material family, but GSM does not by itself describe thickness, rigidity, burst strength, or how a finished package will perform.</p>
       <p>This distinction matters when requesting <a href="/services/cardboard-boxes">custom folding cartons</a>, sleeves, printed mailers, or <a href="/services/corrugated-boxes">corrugated shipping boxes</a>. A carton that looks substantial on a sample table may still crease poorly, bow after lamination, or fail under packed weight if the board and structure are not matched to the application.</p>
 
+      <figure class="my-10 overflow-hidden rounded-lg border border-neutral-200 bg-white">
+        <img src="/images/blog/technical-guides/gsm-caliper.webp" alt="Technician measuring a paperboard swatch with a flat-anvil gauge" width="1500" height="1000" loading="lazy" decoding="async" class="h-auto w-full" />
+        <figcaption class="px-5 py-4 text-sm text-neutral-600">Measure thickness separately from GSM; sheet weight alone does not tell you the caliper.</figcaption>
+      </figure>
       <h2>GSM versus thickness or caliper</h2>
       <p>Thickness—often called <strong>caliper</strong>—is the physical distance between the two faces of a sheet. It may be stated in microns, millimetres, points, or thousandths of an inch. GSM and caliper often rise together within the same product line, but they are not interchangeable. Dense coated stock can have a higher GSM while remaining relatively thin. A bulkier uncoated or recycled board can be thicker at a similar GSM.</p>
       <p>That is why universal GSM-to-millimetre conversion charts should be treated as rough references rather than production specifications. When fit, stiffness, scoring, or insert tolerances matter, ask for the exact board name, nominal GSM, measured caliper, and a representative sample.</p>

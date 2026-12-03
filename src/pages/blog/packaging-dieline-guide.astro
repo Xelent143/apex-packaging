@@ -9,6 +9,7 @@ import { buildArticleSchema, buildBreadcrumbSchema, buildFAQSchema } from '../..
 const title = 'Packaging Dieline Guide';
 const description = 'Prepare packaging artwork correctly with cut lines, fold lines, bleed, safe zones, glue areas, CMYK files, fonts, images, and a practical prepress checklist.';
 const url = '/blog/packaging-dieline-guide';
+const image = '/images/blog/technical-guides/dieline-banner.webp';
 const faqs = [
   { q: 'What is a packaging dieline?', a: "A packaging dieline is the flat technical drawing used to cut, crease, fold, glue, and position artwork for a package." },
   { q: 'How much bleed should packaging artwork include?', a: "Use the amount stated by the printer or converter for the exact dieline." },
@@ -16,10 +17,10 @@ const faqs = [
   { q: 'Which file format should I send?', a: "Send a print-ready PDF and editable source files as required by the production team." }
 ];
 const breadcrumb = buildBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Blog', url: '/blog' }, { name: title, url }]);
-const article = buildArticleSchema({ title, description, url, datePublished: '2026-09-26', author: 'Apex Packaging Solutions' });
+const article = buildArticleSchema({ title, description, url, datePublished: '2026-09-26', author: 'Apex Packaging Solutions', image });
 ---
-<BaseLayout title={`${title} | Apex Packaging`} description={description} schemaBlocks={[breadcrumb, article, buildFAQSchema(faqs)]}>
-  <PageHeader eyebrow="Artwork and prepress" heading={title} lead="A dieline connects structural design to printed artwork. Keep technical lines controlled, build art to the approved revision, and check every panel before production." />
+<BaseLayout title={`${title} | Apex Packaging`} description={description} image={image} schemaBlocks={[breadcrumb, article, buildFAQSchema(faqs)]}>
+  <PageHeader eyebrow="Artwork and prepress" heading={title} lead="A dieline connects structural design to printed artwork. Keep technical lines controlled, build art to the approved revision, and check every panel before production." imageSrc={image} imageAlt="Flat folding-carton blank beside an assembled teal carton" />
 
   <article class="py-14 md:py-24">
     <div class="container max-w-default prose-apex">
@@ -27,6 +28,10 @@ const article = buildArticleSchema({ title, description, url, datePublished: '20
       <p>A <strong>dieline</strong> is a flat technical drawing of a package before it is cut, folded, and assembled. It shows the panels, flaps, tabs, cuts, creases, glue areas, and other production features that define the finished structure. Designers place artwork on this drawing so logos, copy, barcodes, and graphics land on the correct faces after conversion.</p>
       <p>The correct term is <em>dieline</em>. A dieline should come from the converter, structural designer, or an approved existing specification. Downloaded templates can help with early concepts, but they should not be treated as production-ready when the material, tooling, tolerances, or equipment are different.</p>
 
+      <figure class="my-10 overflow-hidden rounded-lg border border-neutral-200 bg-white">
+        <img src="/images/blog/technical-guides/dieline-proof.webp" alt="Hands folding a carton prototype beside a flat artwork proof" width="1500" height="1000" loading="lazy" decoding="async" class="h-auto w-full" />
+        <figcaption class="px-5 py-4 text-sm text-neutral-600">Fold a proof to check which way each panel reads before approving artwork.</figcaption>
+      </figure>
       <h2>Read the technical lines before designing</h2>
       <div class="overflow-x-auto">
         <table>
