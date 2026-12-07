@@ -98,7 +98,7 @@ test('isSafeRedirectPath only allows same-site redirect paths', () => {
 });
 
 test('homepage quote follows the provider-accepted path and includes a correlation reference', async () => {
-  const formData = new FormData();
+  const formData = completeSpecifications();
   formData.set('source', 'Home Quote Form');
   formData.set('name', 'Alex Buyer');
   formData.set('email', 'alex@example.com');
@@ -131,7 +131,7 @@ test('homepage quote follows the provider-accepted path and includes a correlati
 });
 
 test('handleQuoteRequest rejects submissions without human confirmation', async () => {
-  const formData = new FormData();
+  const formData = completeSpecifications();
   formData.set('name', 'Alex Buyer');
   formData.set('email', 'alex@example.com');
 
@@ -160,8 +160,9 @@ test('handleQuoteRequest rejects submissions without human confirmation', async 
 });
 
 test('handleQuoteRequest returns JSON for the interactive RFQ flow', async () => {
-  const formData = new FormData();
+  const formData = completeSpecifications();
   formData.set('source', 'Interactive RFQ');
+  formData.set('details', 'Need custom packaging');
   formData.set('name', 'Alex Buyer');
   formData.set('email', 'alex@example.com');
   formData.set('product', 'Mailer Boxes');
@@ -202,7 +203,7 @@ test('handleQuoteRequest returns JSON for the interactive RFQ flow', async () =>
 });
 
 test('contact quote shows a retryable failure outcome when the provider rejects delivery', async () => {
-  const formData = new FormData();
+  const formData = completeSpecifications();
   formData.set('source', 'Contact Page');
   formData.set('name', 'Alex Buyer');
   formData.set('email', 'alex@example.com');
@@ -240,14 +241,14 @@ test('contact quote shows a retryable failure outcome when the provider rejects 
   });
   assert.deepEqual(failureRecord, {
     correlationId,
-    stage: 'primary_delivery'
+    stage: 'attachment_fallback_delivery'
   });
   assert.doesNotMatch(JSON.stringify(outcome), /Provider rejected|alex@example\.com/);
   assert.doesNotMatch(JSON.stringify(failureRecord), /Provider rejected|alex@example\.com|fields/);
 });
 
 test('failed-delivery backup errors do not change the safe provider-failure response', async () => {
-  const formData = new FormData();
+  const formData = completeSpecifications();
   formData.set('source', 'Contact Page');
   formData.set('name', 'Alex Buyer');
   formData.set('email', 'alex@example.com');
@@ -279,7 +280,7 @@ test('failed-delivery backup errors do not change the safe provider-failure resp
 });
 
 test('handleQuoteRequest retries without attachments if the email provider rejects them', async () => {
-  const formData = new FormData();
+  const formData = completeSpecifications();
   formData.set('source', 'Contact Page');
   formData.set('name', 'Alex Buyer');
   formData.set('email', 'alex@example.com');
@@ -316,7 +317,7 @@ test('handleQuoteRequest retries without attachments if the email provider rejec
 });
 
 test('non-JavaScript provider failure returns an error page instead of a success redirect', async () => {
-  const formData = new FormData();
+  const formData = completeSpecifications();
   formData.set('source', 'Contact Page');
   formData.set('name', 'Alex Buyer');
   formData.set('email', 'alex@example.com');
@@ -350,7 +351,7 @@ test('non-JavaScript provider failure returns an error page instead of a success
 });
 
 test('honeypot rejection does not send email or create an accepted or failure record', async () => {
-  const formData = new FormData();
+  const formData = completeSpecifications();
   formData.set('source', 'Home Quote Form');
   formData.set('name', 'Automated Submitter');
   formData.set('email', 'bot@example.com');
@@ -388,7 +389,7 @@ test('honeypot rejection does not send email or create an accepted or failure re
 });
 
 test('invalid contact-form email remains a validation outcome and is not sent', async () => {
-  const formData = new FormData();
+  const formData = completeSpecifications();
   formData.set('source', 'Request Quote Contact Form');
   formData.set('name', 'Alex Buyer');
   formData.set('email', 'not-an-email');
@@ -420,12 +421,12 @@ test('invalid contact-form email remains a validation outcome and is not sent', 
   assert.equal(sendCalled, false);
 });
 
-test('homepage and contact submissions require their visible project-details fields but not phone', async () => {
+test('homepage and contact submissions require their visible project-details fields and all inquiry specifications', async () => {
   for (const testCase of [
     { source: 'Home Quote Form', requiredField: 'message' },
     { source: 'Request Quote Contact Form', requiredField: 'details' }
   ]) {
-    const formData = new FormData();
+    const formData = completeSpecifications();
     formData.set('source', testCase.source);
     formData.set('name', 'Alex Buyer');
     formData.set('email', 'alex@example.com');
@@ -452,72 +453,21 @@ test('homepage and contact submissions require their visible project-details fie
   }
 });
 
-test('oversized artwork is omitted with disclosure and the non-JavaScript quote still submits', async () => {
-  const formData = new FormData();
-  formData.set('source', 'Request Quote Contact Form');
-  formData.set('name', 'Alex Buyer');
-  formData.set('email', 'alex@example.com');
-  formData.set('details', 'Need 500 boxes');
-  formData.set('humanConfirmation', 'confirmed');
-  formData.set('redirectTo', '/thank-you');
-  formData.set('artwork', new File([
-    new Uint8Array((8 * 1024 * 1024) + 1)
-  ], 'large-dieline.pdf', { type: 'application/pdf' }));
-
-  let sentEmail;
-  const response = await handleQuoteRequest(new Request('https://example.com/api/quote', {
-    method: 'POST',
-    body: formData
-  }), {
-    apiKey: 'test-key',
-    from: 'Apex Packaging <sales@apexpackagingsolutions.com>',
-    to: 'sales@apexpackagingsolutions.com',
-    sendEmail: async (_apiKey, email) => {
-      sentEmail = email;
-      return { id: 'email_oversized' };
-    },
-    createCorrelationId
-  });
-
-  assert.equal(response.status, 303);
-  assert.equal(response.headers.get('Location'), `/thank-you?reference=${correlationId}&artwork=omitted#artwork-omitted`);
-  assert.equal(sentEmail.attachments, undefined);
-  assert.match(sentEmail.text, /Attachment Delivery Note/);
-  assert.match(sentEmail.text, /large-dieline.pdf \(8\.0 MB\) - File is larger than 8\.0 MB and was not attached/);
-});
-
-test('unsupported artwork is omitted with explicit JSON disclosure', async () => {
-  const formData = new FormData();
-  formData.set('source', 'Request Quote Contact Form');
-  formData.set('name', 'Alex Buyer');
-  formData.set('email', 'alex@example.com');
-  formData.set('details', 'Need 500 boxes');
-  formData.set('humanConfirmation', 'confirmed');
-  formData.set('redirectTo', '/thank-you');
-  formData.set('artwork', new File(['archive'], 'artwork.zip', { type: 'application/zip' }));
-
-  let sentEmail;
-  const response = await handleQuoteRequest(new Request('https://example.com/api/quote', {
-    method: 'POST',
-    headers: { Accept: 'application/json' },
-    body: formData
-  }), {
-    apiKey: 'test-key',
-    from: 'Apex Packaging <sales@apexpackagingsolutions.com>',
-    to: 'sales@apexpackagingsolutions.com',
-    sendEmail: async (_apiKey, email) => {
-      sentEmail = email;
-      return { id: 'email_unsupported' };
-    },
-    createCorrelationId
-  });
-
-  assert.equal(response.status, 200);
-  const outcome = await response.json();
-  assert.equal(outcome.attachmentOmitted, true);
-  assert.equal(outcome.redirectTo, `/thank-you?reference=${correlationId}&artwork=omitted#artwork-omitted`);
-  assert.equal(sentEmail.attachments, undefined);
-  assert.match(sentEmail.text, /Unsupported file type/);
+test('invalid artwork blocks submission rather than silently omitting the file', async () => {
+  for (const file of [
+    new File([new Uint8Array(8 * 1024 * 1024 + 1)], 'large.pdf', { type: 'application/pdf' }),
+    new File(['archive'], 'artwork.zip', { type: 'application/zip' }),
+    new File([], 'empty.pdf', { type: 'application/pdf' })
+  ]) {
+    const form = completeSpecifications();
+    for (const [key, value] of Object.entries({name:'Alex', email:'alex@example.com', details:'Boxes', humanConfirmation:'confirmed'})) form.set(key, value);
+    form.set('artwork', file);
+    const response = await handleQuoteRequest(new Request('https://example.com/api/quote', {
+      method:'POST', headers:{Accept:'application/json'}, body:form
+    }), {apiKey:'test', sendEmail:async () => assert.fail('Invalid request sent')});
+    assert.equal(response.status, 400);
+    assert.equal((await response.json()).field, 'artwork');
+  }
 });
 
 test('declared oversized request bodies are rejected before provider delivery', async () => {
@@ -613,7 +563,7 @@ test('malformed or unsupported request bodies receive a controlled rejection', a
 });
 
 test('provider timeout is reported as uncertain without an automatic retry', async () => {
-  const formData = new FormData();
+  const formData = completeSpecifications();
   formData.set('source', 'Request Quote Contact Form');
   formData.set('name', 'Alex Buyer');
   formData.set('email', 'alex@example.com');
@@ -662,7 +612,7 @@ test('provider timeout is reported as uncertain without an automatic retry', asy
 });
 
 test('an attachment provider timeout does not trigger a possibly duplicate fallback send', async () => {
-  const formData = new FormData();
+  const formData = completeSpecifications();
   formData.set('source', 'Request Quote Contact Form');
   formData.set('name', 'Alex Buyer');
   formData.set('email', 'alex@example.com');
@@ -694,7 +644,7 @@ test('an attachment provider timeout does not trigger a possibly duplicate fallb
 });
 
 test('non-JavaScript timeout response prevents an uncertain retry', async () => {
-  const formData = new FormData();
+  const formData = completeSpecifications();
   formData.set('source', 'Request Quote Contact Form');
   formData.set('name', 'Alex Buyer');
   formData.set('email', 'alex@example.com');
@@ -720,4 +670,44 @@ test('non-JavaScript timeout response prevents an uncertain retry', async () => 
   assert.match(html, /couldn’t confirm whether your request was submitted/);
   assert.doesNotMatch(html, /Return to the form and try again/);
   assert.match(html, new RegExp(correlationId));
+});
+
+function completeSpecifications() {
+  const form = new FormData();
+  for (const [key,value] of Object.entries({
+    product:'Soap box', length:'10', width:'5', depth:'3', unit:'cm',
+    material:'Kraft Boxes', printing:'No print', quantity:'500', phone:'+1 905 555 1234', country:'Canada'
+  })) form.set(key,value);
+  form.set('artwork', new File(['sample artwork'], 'proof.pdf', {type:'application/pdf'}));
+  return form;
+}
+
+test('every inquiry field is enforced even when source is missing or forged', async () => {
+  for (const source of ['', 'Home Quote Form', 'Request Quote Contact Form', 'forged']) {
+    for (const field of ['name','email','product','length','width','depth','unit','material','printing','quantity','phone','country','artwork','humanConfirmation','details']) {
+      const form = completeSpecifications();
+      for (const [key,value] of Object.entries({source, name:'Alex', email:'alex@example.com', details:'Boxes', humanConfirmation:'confirmed'})) form.set(key,value);
+      if (source === 'Home Quote Form') {form.set('message', 'Boxes'); form.delete('details');}
+      const target = field === 'details' && source === 'Home Quote Form' ? 'message' : field;
+      form.delete(target);
+      const response = await handleQuoteRequest(new Request('https://example.com/api/quote', {
+        method:'POST', headers:{Accept:'application/json'}, body:form
+      }), {apiKey:'test', sendEmail:async () => assert.fail('Incomplete request sent')});
+      assert.equal(response.status, 400, source + ':' + target);
+      assert.equal((await response.json()).field, target);
+    }
+  }
+});
+
+test('whitespace and invalid quantities, dimensions and choices cannot be submitted', async () => {
+  for (const [field,value] of [['product','  '],['phone','  '],['length','0'],['width','-1'],['depth','NaN'],['quantity','1.5'],['quantity','0'],['unit','bad'],['material','bad'],['printing','bad']]) {
+    const form = completeSpecifications();
+    for (const [key,text] of Object.entries({name:'Alex', email:'alex@example.com', details:'Boxes', humanConfirmation:'confirmed'})) form.set(key,text);
+    form.set(field,value);
+    const response = await handleQuoteRequest(new Request('https://example.com/api/quote', {
+      method:'POST', headers:{Accept:'application/json'}, body:form
+    }), {apiKey:'test', sendEmail:async () => assert.fail('Invalid request sent')});
+    assert.equal(response.status,400);
+    assert.equal((await response.json()).field,field);
+  }
 });

@@ -294,7 +294,7 @@ const responsiveImageSrcset = (src: string, widths: number[]) => widths.map((wid
           Start with what you know. Final dimensions, material, quantity, and artwork are helpful but not required for the first enquiry. Apex reviews the brief and confirms the information needed to prepare a project-specific quotation.
         </p>
         <p class="mt-3 max-w-2xl text-sm font-semibold text-neutral-700">
-          Required to submit: your name, email address, a short project brief, and the human-confirmation checkbox. All other fields are optional.
+          All inquiry fields are required: product, dimensions, unit, material, printing, quantity, artwork, contact details, country, project brief, and human confirmation.
         </p>
       </div>
 
@@ -318,7 +318,7 @@ const responsiveImageSrcset = (src: string, widths: number[]) => widths.map((wid
                 </span>
                 Product Information
               </legend>
-              <input class="h-12 border border-transparent bg-white px-4 text-sm font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="product" placeholder="Product Name (Optional)" aria-label="Product name (optional)" />
+              <input required class="h-12 border border-transparent bg-white px-4 text-sm font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="product" placeholder="Product Name*" aria-label="Product name (required)" />
             </fieldset>
 
             <fieldset class="grid gap-3">
@@ -329,11 +329,11 @@ const responsiveImageSrcset = (src: string, widths: number[]) => widths.map((wid
                 Select Sizes
               </legend>
               <div class="grid min-w-0 gap-2 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,0.82fr)]">
-                <input class="h-12 border border-transparent bg-white px-3 text-sm font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="length" placeholder="Length (Optional)" aria-label="Package length (optional)" />
-                <input class="h-12 border border-transparent bg-white px-3 text-sm font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="width" placeholder="Width (Optional)" aria-label="Package width (optional)" />
-                <input class="h-12 border border-transparent bg-white px-3 text-sm font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="depth" placeholder="Depth (Optional)" aria-label="Package depth (optional)" />
-                <select class="h-12 border border-transparent bg-white px-3 text-sm font-semibold text-neutral-700 focus:border-accent" name="unit" aria-label="Measurement unit (optional)">
-                  <option value="">Unit (Optional)</option>
+                <input required type="number" min="0" step="any" class="h-12 border border-transparent bg-white px-3 text-sm font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="length" placeholder="Length*" aria-label="Package length (required)" />
+                <input required type="number" min="0" step="any" class="h-12 border border-transparent bg-white px-3 text-sm font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="width" placeholder="Width*" aria-label="Package width (required)" />
+                <input required type="number" min="0" step="any" class="h-12 border border-transparent bg-white px-3 text-sm font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="depth" placeholder="Depth*" aria-label="Package depth (required)" />
+                <select required class="h-12 border border-transparent bg-white px-3 text-sm font-semibold text-neutral-700 focus:border-accent" name="unit" aria-label="Measurement unit (required)">
+                  <option value="">Unit*</option>
                   <option>inch</option>
                   <option>cm</option>
                   <option>mm</option>
@@ -349,20 +349,20 @@ const responsiveImageSrcset = (src: string, widths: number[]) => widths.map((wid
                 Choose Materials
               </legend>
               <div class="grid min-w-0 gap-2 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,0.85fr)]">
-                <select class="h-12 border border-transparent bg-white px-3 text-sm font-semibold text-neutral-700 focus:border-accent" name="material" aria-label="Packaging material (optional)">
-                  <option value="">Material (Optional)</option>
+                <select required class="h-12 border border-transparent bg-white px-3 text-sm font-semibold text-neutral-700 focus:border-accent" name="material" aria-label="Packaging material (required)">
+                  <option value="">Material*</option>
                   <option>Cardboard Boxes</option>
                   <option>Kraft Boxes</option>
                   <option>Rigid Boxes</option>
                   <option>Corrugated Boxes</option>
                 </select>
-                <select class="h-12 border border-transparent bg-white px-3 text-sm font-semibold text-neutral-700 focus:border-accent" name="printing" aria-label="Printing option (optional)">
-                  <option value="">Printing (Optional)</option>
+                <select required class="h-12 border border-transparent bg-white px-3 text-sm font-semibold text-neutral-700 focus:border-accent" name="printing" aria-label="Printing option (required)">
+                  <option value="">Printing*</option>
                   <option>Full-color exterior</option>
                   <option>Inside and outside print</option>
                   <option>No print</option>
                 </select>
-                <input class="h-12 border border-transparent bg-white px-3 text-sm font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="quantity" placeholder="Quantity (Optional)" aria-label="Quantity (optional)" />
+                <input required type="number" min="1" step="1" class="h-12 border border-transparent bg-white px-3 text-sm font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="quantity" placeholder="Quantity*" aria-label="Quantity (required)" />
               </div>
             </fieldset>
 
@@ -371,11 +371,11 @@ const responsiveImageSrcset = (src: string, widths: number[]) => widths.map((wid
                 <span class="grid h-6 w-6 place-items-center rounded bg-[#c99700] text-neutral-950" aria-hidden="true">
                   <PackagingIcon name="design-proof" class="h-4 w-4" />
                 </span>
-                Upload Artwork
+                Upload Artwork*
               </legend>
               <label class="flex min-h-12 cursor-pointer items-center bg-white px-4 text-sm font-semibold text-neutral-500 transition hover:ring-1 hover:ring-accent">
                 <span class="sr-only">Upload artwork file</span>
-                <input
+                <input required
                   class="text-sm"
                   name="artwork"
                   type="file"
@@ -405,9 +405,9 @@ const responsiveImageSrcset = (src: string, widths: number[]) => widths.map((wid
               <div class="grid min-w-0 gap-2 sm:grid-cols-3">
                 <input required class="h-12 border border-transparent bg-white px-3 text-sm font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="name" placeholder="Full Name*" autocomplete="name" aria-label="Full name" />
                 <input required class="h-12 border border-transparent bg-white px-3 text-sm font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="email" placeholder="Email ID*" type="email" autocomplete="email" aria-label="Email address" />
-                <input class="h-12 border border-transparent bg-white px-3 text-sm font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="phone" placeholder="Contact Number (Optional)" type="tel" autocomplete="tel" aria-label="Contact number (optional)" />
+                <input required class="h-12 border border-transparent bg-white px-3 text-sm font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="phone" placeholder="Contact Number*" type="tel" autocomplete="tel" aria-label="Contact number (required)" />
               </div>
-              <input class="h-12 border border-transparent bg-white px-3 text-sm font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="country" placeholder="Country (Optional)" autocomplete="country-name" aria-label="Country" />
+              <input required class="h-12 border border-transparent bg-white px-3 text-sm font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="country" placeholder="Country*" autocomplete="country-name" aria-label="Country" />
             </fieldset>
 
             <fieldset class="grid gap-3">

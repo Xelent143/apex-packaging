@@ -34,7 +34,7 @@ const reviewedBuyerFaqs = additionalBuyerFaqs['/contact'];
         </div>
 
         <div class="border-b border-[#d8cba7] bg-white px-5 py-4 text-sm leading-relaxed text-neutral-700 md:px-8">
-          <p>You may enquire before final dimensions, material, quantity, or artwork are known. Required to submit: your name, email address, a short project brief, and the human-confirmation checkbox. All other fields are optional.</p>
+          <p>All inquiry fields are required: product, dimensions, unit, material, printing, quantity, artwork, contact details, country, project brief, and human confirmation.</p>
         </div>
 
         <form
@@ -59,11 +59,11 @@ const reviewedBuyerFaqs = additionalBuyerFaqs['/contact'];
               </span>
               Product Information
             </legend>
-            <input
+            <input required
               class="h-14 border border-transparent bg-white px-5 text-base font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent"
               name="product"
-              placeholder="Product Name (Optional)"
-              aria-label="Product name (optional)"
+              placeholder="Product Name*"
+              aria-label="Product name (required)"
             />
           </fieldset>
 
@@ -75,11 +75,11 @@ const reviewedBuyerFaqs = additionalBuyerFaqs['/contact'];
               Select Sizes
             </legend>
             <div class="grid gap-3 md:grid-cols-[1fr_1fr_1fr_8rem]">
-              <input class="h-14 border border-transparent bg-white px-4 text-base font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="length" placeholder="Length (Optional)" aria-label="Package length (optional)" />
-              <input class="h-14 border border-transparent bg-white px-4 text-base font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="width" placeholder="Width (Optional)" aria-label="Package width (optional)" />
-              <input class="h-14 border border-transparent bg-white px-4 text-base font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="depth" placeholder="Depth (Optional)" aria-label="Package depth (optional)" />
-              <select class="h-14 border border-transparent bg-white px-4 text-base font-semibold text-neutral-800 focus:border-accent" name="unit" aria-label="Measurement unit (optional)">
-                <option value="">Unit (Optional)</option>
+              <input required type="number" min="0" step="any" class="h-14 border border-transparent bg-white px-4 text-base font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="length" placeholder="Length*" aria-label="Package length (required)" />
+              <input required type="number" min="0" step="any" class="h-14 border border-transparent bg-white px-4 text-base font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="width" placeholder="Width*" aria-label="Package width (required)" />
+              <input required type="number" min="0" step="any" class="h-14 border border-transparent bg-white px-4 text-base font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="depth" placeholder="Depth*" aria-label="Package depth (required)" />
+              <select required class="h-14 border border-transparent bg-white px-4 text-base font-semibold text-neutral-800 focus:border-accent" name="unit" aria-label="Measurement unit (required)">
+                <option value="">Unit*</option>
                 <option>inch</option>
                 <option>cm</option>
                 <option>mm</option>
@@ -95,8 +95,8 @@ const reviewedBuyerFaqs = additionalBuyerFaqs['/contact'];
               Choose Materials
             </legend>
             <div class="grid gap-3 md:grid-cols-[1fr_1fr_0.9fr]">
-              <select class="h-14 border border-transparent bg-white px-4 text-base font-semibold text-neutral-800 focus:border-accent" name="material" aria-label="Packaging material (optional)">
-                <option value="">Material (Optional)</option>
+              <select required class="h-14 border border-transparent bg-white px-4 text-base font-semibold text-neutral-800 focus:border-accent" name="material" aria-label="Packaging material (required)">
+                <option value="">Material*</option>
                 <option>Cardboard Boxes</option>
                 <option>Kraft Boxes</option>
                 <option>Rigid Boxes</option>
@@ -104,14 +104,14 @@ const reviewedBuyerFaqs = additionalBuyerFaqs['/contact'];
                 <option>Mylar Bags</option>
                 <option>Gable Boxes</option>
               </select>
-              <select class="h-14 border border-transparent bg-white px-4 text-base font-semibold text-neutral-800 focus:border-accent" name="printing" aria-label="Printing option (optional)">
-                <option value="">Printing (Optional)</option>
+              <select required class="h-14 border border-transparent bg-white px-4 text-base font-semibold text-neutral-800 focus:border-accent" name="printing" aria-label="Printing option (required)">
+                <option value="">Printing*</option>
                 <option>Full-color exterior</option>
                 <option>Inside and outside print</option>
                 <option>Black ink only</option>
                 <option>No print</option>
               </select>
-              <input class="h-14 border border-transparent bg-white px-4 text-base font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="quantity" placeholder="Quantity (Optional)" aria-label="Quantity (optional)" />
+              <input required type="number" min="1" step="1" class="h-14 border border-transparent bg-white px-4 text-base font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="quantity" placeholder="Quantity*" aria-label="Quantity (required)" />
             </div>
           </fieldset>
 
@@ -120,11 +120,11 @@ const reviewedBuyerFaqs = additionalBuyerFaqs['/contact'];
               <span class="grid h-10 w-10 place-items-center rounded-md bg-accent text-neutral-950" aria-hidden="true">
                 <PackagingIcon name="design-proof" class="h-5 w-5" />
               </span>
-              Upload Artwork
+              Upload Artwork*
             </legend>
             <label class="flex min-h-14 cursor-pointer items-center bg-white px-4 text-base font-semibold text-neutral-500 transition hover:ring-1 hover:ring-accent">
               <span class="sr-only">Upload artwork file</span>
-              <input
+              <input required
                 class="text-base"
                 name="artwork"
                 type="file"
@@ -154,9 +154,9 @@ const reviewedBuyerFaqs = additionalBuyerFaqs['/contact'];
             <div class="grid gap-3 md:grid-cols-3">
               <input required class="h-14 border border-transparent bg-white px-4 text-base font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="name" placeholder="Full Name*" autocomplete="name" aria-label="Full name" />
               <input required type="email" class="h-14 border border-transparent bg-white px-4 text-base font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="email" placeholder="Email ID*" autocomplete="email" aria-label="Email address" />
-              <input type="tel" class="h-14 border border-transparent bg-white px-4 text-base font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="phone" placeholder="Contact Number (Optional)" autocomplete="tel" aria-label="Contact number (optional)" />
+              <input required type="tel" class="h-14 border border-transparent bg-white px-4 text-base font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="phone" placeholder="Contact Number*" autocomplete="tel" aria-label="Contact number (required)" />
             </div>
-            <input class="h-14 border border-transparent bg-white px-4 text-base font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="country" placeholder="Country (Optional)" autocomplete="country-name" aria-label="Country" />
+            <input required class="h-14 border border-transparent bg-white px-4 text-base font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-accent" name="country" placeholder="Country*" autocomplete="country-name" aria-label="Country" />
           </fieldset>
 
           <fieldset class="grid gap-3">

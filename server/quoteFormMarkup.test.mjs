@@ -6,30 +6,16 @@ const homepagePath = new URL('../src/pages/index.astro', import.meta.url);
 const contactPath = new URL('../src/pages/contact.astro', import.meta.url);
 const feedbackPath = new URL('../src/components/forms/QuoteFormFeedback.astro', import.meta.url);
 
-test('homepage and contact forms align required and optional field markup', async () => {
-  const [homepage, contact] = await Promise.all([
-    readFile(homepagePath, 'utf8'),
-    readFile(contactPath, 'utf8')
-  ]);
-
-  assert.match(homepage, /<input required[^>]+name="name"/);
-  assert.match(homepage, /<input required[^>]+name="email"/);
-  assert.match(homepage, /<textarea required[^>]+name="message"/);
-  assert.match(homepage, /<input class="[^"]+" name="phone"[^>]+Contact Number \(Optional\)/);
-
-  assert.match(contact, /<input required[^>]+name="name"/);
-  assert.match(contact, /<input required[^>]+name="email"/);
-  assert.match(contact, /<textarea\s+required[\s\S]+?name="details"/);
-  assert.match(contact, /<input type="tel"[^>]+name="phone"[^>]+Contact Number \(Optional\)/);
-
-  for (const page of [homepage, contact]) {
-    assert.match(page, /Required to submit: your name, email address, a short project brief, and the human-confirmation checkbox\. All other fields are optional\./);
-    assert.match(page, /Product Name \(Optional\)/);
-    assert.match(page, /Length \(Optional\)/);
-    assert.match(page, /Material \(Optional\)/);
-    assert.match(page, /Quantity \(Optional\)/);
-    assert.match(page, /After a successful submission, keep the reference shown on screen\./);
-    assert.match(page, /Submission does not create a pricing or delivery commitment\./);
+test('all inquiry controls are required in both forms', async () => {
+  for (const path of [homepagePath, contactPath]) {
+    const page = await readFile(path, 'utf8');
+    for (const field of ['name','email','product','length','width','depth','unit','material','printing','quantity','artwork','phone','country','humanConfirmation',path === homepagePath ? 'message' : 'details']) {
+      const tag = page.match(new RegExp('<(?:input|select|textarea)\\b[^>]*name="' + field + '"[^>]*>'))?.[0];
+      assert.ok(tag, field);
+      assert.match(tag, /\brequired\b/, field);
+    }
+    assert.doesNotMatch(page, /\(Optional\)/i);
+    assert.match(page, /All inquiry fields are required/);
   }
 });
 
@@ -56,5 +42,5 @@ test('enhancement script prevents duplicate handlers and preserves explicit retr
   assert.match(feedback, /if \(submissionInFlight\) return/);
   assert.match(feedback, /retry\.classList\.toggle\('hidden', outcome\.retryAllowed === false\)/);
   assert.match(feedback, /form\.requestSubmit\(\)/);
-  assert.match(feedback, /email the artwork separately to \$\{artworkEmail\}/);
+  assert.match(feedback, /artwork.setCustomValidity\(warning\)/);
 });

@@ -7,7 +7,7 @@ export const MAX_QUOTE_REQUEST_BYTES = 10 * 1024 * 1024;
 export const DEFAULT_PROVIDER_TIMEOUT_MS = 15_000;
 const DELIVERY_FAILURE_MESSAGE = 'We couldn’t submit your request. Please try again or contact us by email or phone.';
 const DELIVERY_UNCERTAIN_MESSAGE = 'We couldn’t confirm whether your request was submitted. Please contact us by email or phone and provide the reference below before trying again.';
-const REQUEST_TOO_LARGE_MESSAGE = 'Your request is too large to submit. Artwork must be 8 MB or smaller. Please remove the file and try again, or email the artwork separately.';
+const REQUEST_TOO_LARGE_MESSAGE = 'Your request is too large to submit. Artwork must be 8 MB or smaller. Please choose a smaller artwork file and try again.';
 const INVALID_REQUEST_MESSAGE = 'We could not read your request. Please review the form and try again, or contact Apex directly.';
 const REJECTION_MESSAGE = 'We could not process this request. Please review the form and try again, or contact Apex directly.';
 const SUBMISSION_SUCCESS_MESSAGE = 'Thank you. Your quote request has been submitted.';
@@ -270,6 +270,44 @@ export async function handleQuoteRequest(request, options) {
       error: 'Tell us briefly what packaging you need.',
       field: requiredDetailsField,
       correlationId
+    }, 400, options);
+  }
+
+  const requiredFields = ['product', 'length', 'width', 'depth', 'unit', 'material', 'printing', 'quantity', 'phone', 'country'];
+  let invalidField = requiredFields.find((field) => !submission.fields[field]);
+  let validationMessage = invalidField ? `Enter your ${FIELD_LABELS[invalidField].toLowerCase()}.` : '';
+  for (const field of ['length', 'width', 'depth', 'quantity']) {
+    if (invalidField) break;
+    const value = Number(submission.fields[field]);
+    if (!Number.isFinite(value) || value <= 0 || (field === 'quantity' && !Number.isInteger(value))) {
+      invalidField = field;
+      validationMessage = field === 'quantity' ? 'Enter a whole-number quantity greater than zero.' : 'Enter a dimension greater than zero.';
+    }
+  }
+  const choices = {
+    unit: ['inch', 'cm', 'mm'],
+    material: ['Cardboard Boxes', 'Kraft Boxes', 'Rigid Boxes', 'Corrugated Boxes', 'Mylar Bags', 'Gable Boxes'],
+    printing: ['Full-color exterior', 'Inside and outside print', 'Black ink only', 'No print']
+  };
+  for (const [field, values] of Object.entries(choices)) {
+    if (!invalidField && !values.includes(submission.fields[field])) {
+      invalidField = field;
+      validationMessage = `Choose a valid ${FIELD_LABELS[field].toLowerCase()} option.`;
+    }
+  }
+  if (!invalidField && !submission.fields.message && !submission.fields.details) {
+    invalidField = 'details';
+    validationMessage = 'Tell us briefly what packaging you need.';
+  }
+  const artwork = submission.files.filter((file) => file.field === 'artwork');
+  if (!invalidField && (!artwork.length || artwork.some((file) => !file.content || file.skipped))) {
+    invalidField = 'artwork';
+    validationMessage = 'Upload a non-empty PDF, AI, EPS, PNG, JPG, JPEG or WEBP artwork file, no larger than 8 MB.';
+  }
+  if (invalidField) {
+    return outcomeResponse(request, wantsJson, {
+      ok: false, status: 'validation_failed', error: validationMessage,
+      field: invalidField, correlationId
     }, 400, options);
   }
 

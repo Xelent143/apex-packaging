@@ -56,6 +56,7 @@ import { siteConfig } from '../../site.config';
 
     const updateArtworkWarning = () => {
       if (!artwork || !artworkWarning) return;
+      artwork.setCustomValidity('');
       const file = artwork.files?.[0];
       if (!file) {
         artworkWarning.classList.add('hidden');
@@ -65,15 +66,17 @@ import { siteConfig } from '../../site.config';
       const maximumBytes = Number(artwork.dataset.maxBytes || 0);
       const supportedExtensions = (artwork.dataset.supportedExtensions || '').split(',');
       const supportedMimeTypes = (artwork.dataset.supportedMimeTypes || '').split(',');
-      const artworkEmail = artwork.dataset.artworkEmail || 'sales@apexpackagingsolutions.com';
       const extension = file.name.toLowerCase().match(/\.[^.]+$/)?.[0] || '';
       const mimeType = file.type.toLowerCase();
       let warning = '';
-      if (maximumBytes && file.size > maximumBytes) {
-        warning = `This file is larger than 8 MB and will not be attached. You can still submit the quotation request and email the artwork separately to ${artworkEmail}.`;
+      if (!file.size) {
+        warning = 'Choose a non-empty artwork file before submitting.';
+      } else if (maximumBytes && file.size > maximumBytes) {
+        warning = `Choose an artwork file no larger than 8 MB before submitting.`;
       } else if (!supportedExtensions.includes(extension) || (mimeType && !supportedMimeTypes.includes(mimeType))) {
-        warning = `This file type is not supported and will not be attached. You can still submit the quotation request and email the artwork separately to ${artworkEmail}.`;
+        warning = `Choose a supported artwork file before submitting.`;
       }
+      artwork.setCustomValidity(warning);
       artworkWarning.textContent = warning;
       artworkWarning.classList.toggle('hidden', !warning);
     };
@@ -87,6 +90,15 @@ import { siteConfig } from '../../site.config';
     form.addEventListener('submit', async (event) => {
       event.preventDefault();
       if (submissionInFlight) return;
+      updateArtworkWarning();
+      for (const field of form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('input[required]:not([type="file"]):not([type="checkbox"]), textarea[required]')) {
+        field.setCustomValidity(field.value.trim() ? '' : 'Please complete this field.');
+        if (['length', 'width', 'depth'].includes(field.name) && Number(field.value) <= 0) {
+          field.setCustomValidity('Enter a dimension greater than zero.');
+        }
+        field.addEventListener('input', () => field.setCustomValidity(''), { once: true });
+      }
+      if (!form.reportValidity()) return;
       submissionInFlight = true;
       feedback.classList.add('hidden');
       recovery.classList.add('hidden');
