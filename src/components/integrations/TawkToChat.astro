@@ -12,6 +12,25 @@ const tawkWidgetUrl =
     window.Tawk_API = window.Tawk_API || {};
     window.Tawk_LoadStart = new Date();
 
+    // Keep the floating launcher off narrow blog reading surfaces.
+    // Readers can still use the page's contact and quote links.
+    if (/^\/blog(?:\/|$)/.test(window.location.pathname)) {
+      var narrowBlog = window.matchMedia('(max-width: 767px)');
+      var previousOnLoad = window.Tawk_API.onLoad;
+      var syncBlogChat = function () {
+        var api = window.Tawk_API;
+        if (typeof api.hideWidget !== 'function' || typeof api.showWidget !== 'function') return;
+        if (narrowBlog.matches) api.hideWidget();
+        else api.showWidget();
+      };
+      window.Tawk_API.onLoad = function () {
+        if (typeof previousOnLoad === 'function') previousOnLoad.apply(this, arguments);
+        syncBlogChat();
+      };
+      narrowBlog.addEventListener('change', syncBlogChat);
+    }
+
+
     (function () {
       var script = document.createElement('script');
       var firstScript = document.getElementsByTagName('script')[0];
