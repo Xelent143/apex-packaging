@@ -1,12 +1,28 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { buildArticleSchema } from '../../lib/schema';
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { buildArticleSchema, buildFAQSchema } from '../../lib/schema';
 const title = "Your Label Artwork Is Approved. Will the Roll Run?";
 const description = "Specify label unwind, core size, roll diameter and trial evidence before ordering printed rolls for Canadian and US packing lines.";
 const image = '/images/blog/2026-12-16/printed-label-roll-orientation.webp';
 const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/roll-label-unwind-packing-line-specification', datePublished: '2026-12-16', author: 'Apex Packaging Solutions' }), image: `https://apexpackagingsolutions.com${image}` };
+const buyerFaqs = [
+  {
+    "q": "What is label unwind direction?",
+    "a": "Unwind direction identifies how each label faces and which edge leads as it leaves the roll."
+  },
+  {
+    "q": "Why must label rolls match the applicator specification?",
+    "a": "Incorrect unwind, core size or roll diameter can prevent reliable feeding and label placement."
+  },
+  {
+    "q": "What should Canadian and US buyers specify for roll labels?",
+    "a": "Confirm unwind, core size, roll diameter, label pitch, gap, substrate, adhesive and quantity."
+  }
+];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema, buildFAQSchema(buyerFaqs)]}>
 <header class="border-b border-neutral-200 bg-[#f7f2e8] py-10 md:py-16"><div class="container max-w-wide grid items-center gap-8 lg:grid-cols-2"><div><p class="eyebrow">Roll label procurement · <time datetime="2026-12-16">December 16, 2026</time></p><h1 class="mt-4 font-display text-4xl font-extrabold leading-tight md:text-5xl">{title}</h1><p class="mt-5 text-lg leading-relaxed text-neutral-600">Match the delivered roll to the packing line before approving the printed order.</p></div><img src={image} alt="Cream Veltin Goods labels unwinding from a paper roll beside matching ivory retail cartons" width="1536" height="1024" loading="eager" fetchpriority="high" class="w-full rounded-xl"/></div></header>
 <article class="container max-w-default prose-apex py-12 md:py-20">
 <p>A carton label can have the right colour, wording and adhesive yet arrive in a roll the packing team cannot use. The printed face may emerge in the wrong orientation, the roll may exceed the holder clearance, or the liner may not feed reliably through the installed equipment. An artwork approval answers none of those questions.</p>
@@ -39,4 +55,6 @@ const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/
 <h2>The release signature belongs on a complete roll specification</h2>
 <ul><li>Name the receiving site, equipment configuration and person approving the trial.</li><li>Attach the artwork revision and marked leading-edge drawing, including inward or outward winding.</li><li>Confirm core, maximum roll diameter, web dimensions and the agreed labels-per-roll quantity.</li><li>Identify the label, adhesive and liner construction used in the accepted trial.</li><li>Record splice handling, roll-end requirements, lot identification and receiving checks.</li><li>Require renewed review for changes affecting feeding, sensing, orientation or application.</li></ul>
 <p>Apex Packaging Solutions is a Canada-based supplier and project coordinator serving Canadian and US businesses through qualified overseas production partners. <a href="/contact">Send Apex your label artwork and packing equipment requirements</a> to discuss the roll specification, sampling scope and quotation details before production is released.</p>
-</article><style>.table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:620px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}figcaption{font-size:.9rem;color:#525252;margin-top:.5rem}</style></BaseLayout>
+</article><style>.table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:620px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}figcaption{font-size:.9rem;color:#525252;margin-top:.5rem}</style>
+<FAQAccordion faqs={buyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+</BaseLayout>

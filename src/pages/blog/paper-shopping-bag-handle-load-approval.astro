@@ -1,12 +1,28 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { buildArticleSchema } from '../../lib/schema';
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { buildArticleSchema, buildFAQSchema } from '../../lib/schema';
 const title = "Specify the Carry Load Before Buying Paper Shopping Bags";
 const description = "Define the retail load, handle attachment and finished-bag trial before ordering paper shopping bags for Canadian and US stores.";
 const image = '/images/blog/2026-12-11/paper-carrier-handle-reinforcement.webp';
 const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/paper-shopping-bag-handle-load-approval', datePublished: '2026-12-11', author: 'Apex Packaging Solutions' }), image: `https://apexpackagingsolutions.com${image}` };
+const buyerFaqs = [
+  {
+    "q": "How much weight can a paper shopping bag carry?",
+    "a": "Confirm the rated load for the complete bag and validate it with your actual contents and handling."
+  },
+  {
+    "q": "How should I approve shopping-bag handles?",
+    "a": "Test handles, attachment points and the base with the full intended load under agreed carrying conditions."
+  },
+  {
+    "q": "What details are needed for a custom paper-bag quote?",
+    "a": "Send filled dimensions, total weight, handle style, board, print, quantity and delivery location."
+  }
+];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema, buildFAQSchema(buyerFaqs)]}>
 <header class="border-b border-neutral-200 bg-[#f7f2e8] py-10 md:py-16"><div class="container max-w-wide grid items-center gap-8 lg:grid-cols-2"><div><p class="eyebrow">Retail carrier purchasing · <time datetime="2026-12-11">December 11, 2026</time></p><h1 class="mt-4 font-display text-4xl font-extrabold leading-tight md:text-5xl">{title}</h1><p class="mt-5 text-lg leading-relaxed text-neutral-600">Connect the contents, handle construction and finished-bag evidence before releasing a retail carrier order.</p></div><img src={image} alt="Fictional Neral Home kraft shopping bags showing twisted paper handles and internal reinforcement patches beside boxed mugs" width="1536" height="1024" loading="eager" fetchpriority="high" class="w-full rounded-xl"/></div></header>
 <article class="container max-w-default prose-apex py-12 md:py-20">
 <p>A bag can fit the purchase and still be the wrong bag to carry it. A tall carton may leave little room for fingers, two boxed items may press against a side fold, and an attractive handle may have no documented connection to the load your stores will put inside. The buying decision is the complete carrier: bag body, bottom, handles, attachments and the intended contents.</p>
@@ -38,4 +54,6 @@ const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/
 <p>Record results separately for attachment release, handle breakage, body or bottom failure, and carrying usability. Keep an accepted unused sample with the drawing, material record and test report. For later deliveries, agree receiving checks that can detect a changed handle or patch before bags reach stores. Repeat qualification when a material, attachment, size or intended basket changes.</p>
 <h2>Purchasing release checklist</h2>
 <ul><li>Every permitted basket has a recorded mass, size and packing arrangement.</li><li>Usable dimensions and grip clearance have been checked with real retail packs.</li><li>Body paper, handle material, reinforcement and attachment are identified.</li><li>Samples represent the proposed production construction, with differences disclosed.</li><li>The trial method, conditions and acceptance limits were agreed before evaluation.</li><li>Reports and retained samples are tied to the purchase specification revision.</li><li>Stores know which combinations need a different bag or a split purchase.</li></ul>
-<p>Send the carrying brief with the artwork and quantities so competing quotations address the same job. The <a href="/blog/custom-packaging-rfq-template-12-specs-buyers-include">packaging RFQ checklist</a> helps organize the remaining commercial details. Apex Packaging Solutions coordinates packaging projects from Canada, working with qualified overseas production and serving Canadian and US businesses. <a href="/contact">Ask Apex to scope a paper carrier-bag project</a> with your proposed baskets, dimensions and approval requirements.</p></article><style>.table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:620px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}figcaption{font-size:.9rem;color:#525252;margin-top:.5rem}</style></BaseLayout>
+<p>Send the carrying brief with the artwork and quantities so competing quotations address the same job. The <a href="/blog/custom-packaging-rfq-template-12-specs-buyers-include">packaging RFQ checklist</a> helps organize the remaining commercial details. Apex Packaging Solutions coordinates packaging projects from Canada, working with qualified overseas production and serving Canadian and US businesses. <a href="/contact">Ask Apex to scope a paper carrier-bag project</a> with your proposed baskets, dimensions and approval requirements.</p></article><style>.table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:620px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}figcaption{font-size:.9rem;color:#525252;margin-top:.5rem}</style>
+<FAQAccordion faqs={buyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+</BaseLayout>

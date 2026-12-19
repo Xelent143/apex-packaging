@@ -1,12 +1,28 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { buildArticleSchema } from '../../lib/schema';
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { buildArticleSchema, buildFAQSchema } from '../../lib/schema';
 const title = "Pre-Glued Cartons Arrived: Can You Release Them to Packing?";
 const description = "Check side-seam alignment, opening behaviour and lot traceability before releasing pre-glued folding cartons to Canadian or US packing operations.";
 const image = '/images/blog/2026-12-08/pre-glued-carton-side-joint.webp';
 const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/pre-glued-carton-side-seam-receiving-checks', datePublished: '2026-12-08', author: 'Apex Packaging Solutions' }), image: `https://apexpackagingsolutions.com${image}` };
+const buyerFaqs = [
+  {
+    "q": "What should I inspect on a pre-glued carton delivery?",
+    "a": "Check carton dimensions, seam alignment, bond integrity, opening, closure and approved identification."
+  },
+  {
+    "q": "What should I do if carton side seams separate?",
+    "a": "Hold the affected stock, record lot details and failure examples, and agree corrective action before use."
+  },
+  {
+    "q": "How do I approve pre-glued cartons before a bulk order?",
+    "a": "Trial production-like cartons with the actual product and packing equipment against agreed criteria."
+  }
+];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema, buildFAQSchema(buyerFaqs)]}>
 <header class="border-b border-neutral-200 bg-[#f7f2e8] py-10 md:py-16"><div class="container max-w-wide grid items-center gap-8 lg:grid-cols-2"><div><p class="eyebrow">Receiving and release · <time datetime="2026-12-08">December 8, 2026</time></p><h1 class="mt-4 font-display text-4xl font-extrabold leading-tight md:text-5xl">{title}</h1><p class="mt-5 text-lg leading-relaxed text-neutral-600">Give side-joint alignment, opening behaviour and seam integrity their own acceptance decisions.</p></div><img src={image} alt="Ivory fictional Orven Paper carton with a visible side overlap joint beside a collapsed carton on an inspection bench" width="1536" height="1024" loading="eager" fetchpriority="high" class="w-full rounded-xl"/></div></header>
 <article class="container max-w-default prose-apex py-12 md:py-20">
 <p>A delivery of printed folding cartons can look correct while still being difficult to use. The colour matches the proof, the count is right and the bundles appear tidy. Then the packer opens a flat carton and finds that it will not square up, or that its side seam separates. Receiving has accepted the shipment, but production has not accepted its behaviour.</p>
@@ -47,4 +63,6 @@ const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/
 <p>Attach this record to the purchase specification before the next order. Use the <a href="/blog/custom-packaging-rfq-template-12-specs-buyers-include">packaging RFQ checklist</a> to bring delivery form and acceptance evidence into the quotation discussion. The useful outcome is a carton the receiving team can identify and the packing team can use under the same agreed conditions.</p>
 <p>Apex Packaging Solutions is a Canada-based packaging supplier and project coordinator in London, Ontario, serving Canadian and US businesses through qualified overseas production facilities. <a href="/contact">Send Apex your carton drawing, packing method and receiving requirements</a> to define the samples and approval record needed for your project.</p></article><style>
 .table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:640px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}figcaption{font-size:.9rem;color:#525252;margin-top:.5rem}
-</style></BaseLayout>
+</style>
+<FAQAccordion faqs={buyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+</BaseLayout>

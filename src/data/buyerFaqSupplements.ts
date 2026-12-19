@@ -8,11 +8,11 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "What affects the minimum quantity for printed apparel boxes?",
-      "a": "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."
+      "a": "Minimums are quoted per design and depend on size, materials, print method and tooling."
     },
     {
       "q": "How should I plan packaging for a Canadian or US clothing launch?",
-      "a": "Work backward from the required in-hand date, allowing for garment fit approval, print approval, production and freight."
+      "a": "Allow time for garment fit checks, artwork approval, production and freight before your launch."
     },
     {
       "q": "Are tissue, ribbons and laminated apparel boxes recyclable together?",
@@ -40,7 +40,7 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
   "industries/bottle-boxes": [
     {
       "q": "Can I approve a bottle box using an empty bottle sample?",
-      "a": "Confirm the sample type, cost, timing and limitations before production approval."
+      "a": "Use the filled bottle or a weight-matched sample to approve support and protection."
     },
     {
       "q": "How much does a custom bottle insert add to the order?",
@@ -58,7 +58,7 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
   "industries/candle-boxes": [
     {
       "q": "Should I approve a printed candle-box sample before a large order?",
-      "a": "Confirm the sample type, cost, timing and limitations before production approval."
+      "a": "Yes; review a printed sample for jar fit, insert support, colour and finish before approval."
     },
     {
       "q": "Can candle cartons use less plastic without increasing breakage?",
@@ -68,7 +68,7 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
   "industries/cbd-boxes": [
     {
       "q": "What should a CBD carton quote include beyond the printed box?",
-      "a": "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code."
+      "a": "Include inserts, tooling, artwork versions, packing, delivery terms and required documentation."
     },
     {
       "q": "Can I reuse a CBD carton dieline for a new formulation?",
@@ -104,7 +104,7 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "What food-contact evidence should accompany a cereal packaging specification?",
-      "a": "Confirm the complete material specification and supporting documentation for the intended food-contact use."
+      "a": "Confirm the full material specification and evidence of suitability for the intended food contact."
     },
     {
       "q": "How should Canadian and US cereal labels be approved?",
@@ -162,13 +162,13 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "What should be confirmed for cross-border Christmas packaging freight?",
-      "a": "Specify the receiving postal or ZIP code, required arrival date and whether an appointment or liftgate is needed."
+      "a": "Confirm the delivery address, arrival date, customs responsibilities and unloading requirements."
     }
   ],
   "industries/cigarette-boxes": [
     {
       "q": "How should cigarette carton samples be approved for production?",
-      "a": "Review a structural sample on the packing equipment and approve the final destination-specific artwork separately."
+      "a": "Test carton fit on the packing line and approve destination-specific artwork separately."
     },
     {
       "q": "Can cigarette carton material changes be made on a repeat order?",
@@ -236,7 +236,7 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "What should an electronics packaging quotation include?",
-      "a": "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code."
+      "a": "Include device dimensions, packed weight, ESD needs, inserts, artwork, quantity and destination."
     },
     {
       "q": "Can I reduce plastic cushioning in an electronics kit?",
@@ -300,7 +300,7 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "What should a hardware carton quote include for heavy packs?",
-      "a": "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code."
+      "a": "Include part weight, sharp edges, board strength, inserts, quantity and delivery location."
     },
     {
       "q": "Can hardware packs include corrosion protection?",
@@ -326,13 +326,13 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "How should a health packaging reorder handle new label copy?",
-      "a": "Use controlled artwork revisions and have the responsible regulatory reviewer approve changes for each destination."
+      "a": "Control artwork revisions and obtain destination-specific approval before reprinting."
     }
   ],
   "industries/hemp-boxes": [
     {
       "q": "What should I approve on a hemp-product carton sample?",
-      "a": "Confirm the sample type, cost, timing and limitations before production approval."
+      "a": "Check product fit, closure, inserts, artwork accuracy and destination-approved label space."
     },
     {
       "q": "How do I compare costs for hemp-oil and balm cartons?",
@@ -368,7 +368,7 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
   "industries/jewelry-boxes": [
     {
       "q": "What should I approve on a jewelry-box sample?",
-      "a": "Confirm the sample type, cost, timing and limitations before production approval."
+      "a": "Check jewellery fit, restraint, removal, lining contact and the selected finish."
     },
     {
       "q": "Can jewelry packaging use less foam and still present well?",
@@ -382,11 +382,11 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "What should a kitchenware packaging quote include?",
-      "a": "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code."
+      "a": "Include item sizes, packed weight, fragile points, inserts, artwork, quantity and destination."
     },
     {
       "q": "Do kitchenware cartons need food-contact documentation?",
-      "a": "Confirm the complete material specification and supporting documentation for the intended food-contact use."
+      "a": "Request food-contact evidence for components intended to touch food or food-contact surfaces."
     },
     {
       "q": "Can kitchenware inserts be designed for easier recycling?",
@@ -432,7 +432,7 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
   "industries/pre-roll-boxes": [
     {
       "q": "What should a pre-roll packaging quote include?",
-      "a": "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code."
+      "a": "Include container fit, inserts, approved copy, closure evidence, quantity and destination."
     },
     {
       "q": "How should a pre-roll carton prototype be evaluated?",
@@ -454,7 +454,7 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "What evidence supports recycling claims on custom product packaging?",
-      "a": "Recyclability depends on the finished materials and local collection rules, including any required separation."
+      "a": "Use evidence for the finished materials and qualify claims for actual collection availability."
     }
   ],
   "industries/retail-boxes": [
@@ -472,7 +472,7 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "How should retail cartons carry recycling instructions?",
-      "a": "Recyclability depends on the finished materials and local collection rules, including any required separation."
+      "a": "Use accurate component disposal instructions that match local collection rules."
     }
   ],
   "industries/rigid-boxes": [
@@ -528,7 +528,7 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "What food-contact information should spice buyers request?",
-      "a": "Confirm the complete material specification and supporting documentation for the intended food-contact use."
+      "a": "Request evidence for the actual packaging materials, food type and intended contact conditions."
     },
     {
       "q": "How should multiple spice blends be priced in one order?",
@@ -582,13 +582,13 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "Can a paper-look tea pouch go in paper recycling?",
-      "a": "Recyclability depends on the finished materials and local collection rules, including any required separation."
+      "a": "A paper appearance does not prove recyclability; check the full pouch structure and local collection."
     }
   ],
   "industries/vape-boxes": [
     {
       "q": "What should a vape-carton quote include for several devices?",
-      "a": "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code."
+      "a": "List each device's dimensions, insert needs, artwork version, quantity and destination."
     },
     {
       "q": "How should vape packaging prototypes be approved?",
@@ -596,7 +596,7 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "Can a vape carton use a paper insert?",
-      "a": "A paperboard restraint may suit some devices, but must be checked for connector protection and product movement."
+      "a": "Yes, if the insert restrains the device and protects its connectors during handling."
     },
     {
       "q": "How should vape carton reorders handle device revisions?",
@@ -606,7 +606,7 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
   "industries/window-packaging": [
     {
       "q": "What should I approve on a window-box sample?",
-      "a": "Confirm the sample type, cost, timing and limitations before production approval."
+      "a": "Check window position, product visibility, film adhesion, carton stiffness and loaded fit."
     },
     {
       "q": "What adds cost to a custom window carton?",
@@ -624,11 +624,11 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
   "services/cardboard-boxes": [
     {
       "q": "What should a cardboard-box sample verify before production?",
-      "a": "Confirm the sample type, cost, timing and limitations before production approval."
+      "a": "Check internal dimensions, assembly, product fit, closure and the approved print placement."
     },
     {
       "q": "Can cardboard retail boxes be used as parcel shippers?",
-      "a": "Paperboard cartons usually need a protective outer pack unless the complete system has been validated for the route."
+      "a": "Use an outer shipper unless the full paperboard packout has passed suitable transport testing."
     },
     {
       "q": "How should cardboard-box artwork be prepared?",
@@ -636,7 +636,7 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "Are all cardboard boxes suitable for direct food contact?",
-      "a": "Confirm the complete material specification and supporting documentation for the intended food-contact use."
+      "a": "No; confirm that every contacting material is suitable for the specific food and use conditions."
     }
   ],
   "services/corrugated-boxes": [
@@ -668,7 +668,7 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "Can kraft boxes be used for direct food contact?",
-      "a": "Confirm the complete material specification and supporting documentation for the intended food-contact use."
+      "a": "Only when the complete construction is suitable and documented for the intended food contact."
     },
     {
       "q": "How should I schedule a kraft packaging order for Canada or the USA?",
@@ -678,11 +678,11 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
   "services/gable-boxes": [
     {
       "q": "What should I approve on a loaded gable-box sample?",
-      "a": "Confirm the sample type, cost, timing and limitations before production approval."
+      "a": "Check carrying balance, handle strength, closure and product restraint at the full packed weight."
     },
     {
       "q": "Are gable boxes suitable for direct contact with bakery food?",
-      "a": "Confirm the complete material specification and supporting documentation for the intended food-contact use."
+      "a": "Confirm food-contact suitability for the complete gable-box construction and intended use."
     },
     {
       "q": "What affects the price of custom gable boxes?",
@@ -714,7 +714,7 @@ export const buyerFaqSupplements: Record<string, { q: string; a: string }[]> = {
   "services/polybags": [
     {
       "q": "Can polybags be specified for direct food contact?",
-      "a": "Confirm the complete material specification and supporting documentation for the intended food-contact use."
+      "a": "Confirm the full material specification and evidence of suitability for the intended food contact."
     },
     {
       "q": "What should a polybag sample trial include?",

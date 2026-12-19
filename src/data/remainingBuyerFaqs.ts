@@ -16,35 +16,35 @@ const questions: Record<string, QuestionPair[]> = {
   ],
   'industries/display-boxes': [
     ["Should I choose a countertop display, PDQ tray or shelf-ready display box?", "Start with where the display will sit, how many products it must hold and how store staff will stock it."],
-    ["How do I decide the display size, product count and number of facings?", "Provide the finished dimensions and weight of each saleable unit, the desired front-facing count and the refill depth."],
+    ["How do I decide the display size, product count and number of facings?", "Provide unit sizes, loaded weights, retailer footprint, desired facings and refill depth."],
     ["Will a cardboard display hold my products securely as stock sells through?", "Select the board, base, side walls and dividers around the full load, product shape and display duration."],
     ["Can display boxes include my branding, a header, custom print and retail barcodes?", "Share vector logos where available, colour references, approved messaging and required barcodes."],
     ["What must a Canadian or US retailer approve before display production?", "Obtain the current brief for that retailer, department and placement."],
-    ["What is the minimum order, and can one display design hold several products or seasonal ranges?", "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."],
+    ["What is the minimum order, and can one display design hold several products or seasonal ranges?", "Minimums are quoted per design and depend on size, materials, print method and tooling."],
     ["How much do custom display boxes cost, and what do I need for an accurate quote?", "Size, materials, printing, tooling, finishes, quantity and delivery affect the quoted price."],
-    ["Can I approve a loaded display sample before placing a bulk order?", "Confirm the sample type, cost, timing and limitations before production approval."],
+    ["Can I approve a loaded display sample before placing a bulk order?", "Request a proof or physical sample; confirm its cost, timing and scope before production approval."],
     ["Should display boxes arrive flat-packed, assembled or already filled with products?", "Compare total logistics and store setup rather than inbound freight alone."],
     ["How do I protect a display in transit and make a tear-away opening work properly?", "A retail display and its transit packaging should be developed together."],
-    ["How long do custom display boxes take, and can Apex deliver across Canada and the USA?", "Confirm production and transit separately; timing depends on specifications, approvals, quantity and destination."],
-    ["Are printed display boxes recyclable, and can they use recycled-content board?", "Recyclability depends on the finished materials and local collection rules, including any required separation."]
+    ["How long do custom display boxes take, and can Apex deliver across Canada and the USA?", "Apex serves Canada and the USA; confirm production and transit dates for your specification and destination."],
+    ["Are printed display boxes recyclable, and can they use recycled-content board?", "Request documented recycled content; recyclability depends on finished materials and local collection."]
   ],
   'industries/pillow-boxes': [
     ["What products are pillow boxes best suited for?", "Pillow boxes suit lightweight gifts, jewellery, accessories, cosmetics and promotional items."],
     ["How do I measure a pillow box so my product fits comfortably?", "Measure the product at its widest points, including any wrap, tag, insert or accessory."],
     ["Which material and thickness should I choose, and how much weight can a pillow box hold?", "Provide the product weight, shape, contact points and handling conditions before choosing the paperboard."],
     ["How much do custom pillow boxes cost in Canada or the USA?", "Size, materials, printing, tooling, finishes, quantity and delivery affect the quoted price."],
-    ["What is the minimum order, and can I combine different pillow-box sizes or designs?", "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."],
+    ["What is the minimum order, and can I combine different pillow-box sizes or designs?", "Minimums are quoted per design and depend on size, materials, print method and tooling."],
     ["Can pillow boxes have my logo, a window, foil, embossing or ribbon details?", "Yes, where the chosen features suit the board, artwork and structure."],
-    ["Can I approve a sample or printed proof before ordering pillow boxes in bulk?", "Confirm the sample type, cost, timing and limitations before production approval."],
+    ["Can I approve a sample or printed proof before ordering pillow boxes in bulk?", "Request a proof or physical sample; confirm its cost, timing and scope before production approval."],
     ["Do pillow boxes arrive flat, and how do I stop the ends from popping open?", "Confirm the quoted delivery format, pre-gluing and case quantities."],
-    ["Can I mail a pillow box directly, or should I use an outer shipping box?", "Treat a pillow carton as presentation packaging unless the complete packout has been validated for the delivery route."],
+    ["Can I mail a pillow box directly, or should I use an outer shipping box?", "Use an outer shipper unless the complete pillow-box packout is validated for parcel delivery."],
     ["Can pillow boxes be used for sweets, chocolates or other food gifts?", "Identify whether food will touch the box directly or sit inside a separate primary pack."],
-    ["How long do custom pillow boxes take, and can Apex deliver to Canada and the USA?", "Confirm production and transit separately; timing depends on specifications, approvals, quantity and destination."],
-    ["Are pillow boxes recyclable, and can I choose recycled-content board?", "Recyclability depends on the finished materials and local collection rules, including any required separation."]
+    ["How long do custom pillow boxes take, and can Apex deliver to Canada and the USA?", "Apex serves Canada and the USA; confirm production and transit dates for your specification and destination."],
+    ["Are pillow boxes recyclable, and can I choose recycled-content board?", "Request documented recycled content; recyclability depends on finished materials and local collection."]
   ],
   'industries/window-packaging': [
-    ['Should I order an open cutout or a film-covered window?', "Choose based on product exposure, handling protection and whether the contents already have a sealed primary pack."],
-    ['How large can a carton window be?', "Approve the opening size through a structural sample that checks stiffness around corners and load-bearing panels."],
+    ['Should I order an open cutout or a film-covered window?', "Use a film window when contents need protection from handling or exposure."],
+    ['How large can a carton window be?', "Confirm the largest suitable opening with a structural sample and loaded stiffness check."],
     ['What details should I supply for food window cartons?', "Describe the food contact, temperature and storage conditions so the window film and adhesive can be assessed."],
     ['Can a window reveal the product label consistently?', "Fix the product orientation with an appropriate insert and align the cutout to the label position."],
     ['Will window film stay clear in chilled display?', "Request a trial under your expected chilled conditions to evaluate visibility and condensation."],
@@ -57,14 +57,14 @@ const questions: Record<string, QuestionPair[]> = {
     ['Are kraft boxes suitable for handmade soap and shampoo bars?', "Yes, when the board and any lining suit the product’s moisture and oil exposure."],
     ['How much do custom kraft soap boxes cost in Canada?', "Size, materials, printing, tooling, finishes, quantity and delivery affect the quoted price."],
     ['Can I order small quantities of custom soap boxes?', "Minimums depend on size, materials, printing and quantity per design."],
-    ['Can you print my logo and product information on kraft soap boxes?', "Yes—we can incorporate your logo, artwork and supplied product information into a layout designed around your soap box."],
+    ['Can you print my logo and product information on kraft soap boxes?', "Yes; supply your logo, artwork and approved product copy for the soap-box layout."],
     ['Will my brand colours look different on brown kraft packaging?', "Yes; brown kraft affects colour appearance, so approve a representative printed sample."],
     ['How do I choose the right box size for my soap bars?', "Measure ready-to-pack bars, allowing for size variation and practical closing clearance."],
     ['Can kraft soap boxes have a window to show the product?', "Yes, if the window size and position preserve the required carton strength."],
     ['Will kraft soap boxes protect against moisture and oil stains?', "Plain kraft is not waterproof or greaseproof; test compatibility and specify protective wrapping if needed."],
     ['Are kraft soap boxes recyclable in Canada?', "Recyclability depends on the finished materials and local collection rules, including any required separation."],
-    ['Can I check a sample before ordering soap boxes in bulk?', "Confirm the sample type, cost, timing and limitations before production approval."],
-    ['How long does production and delivery take across Canada?', "Confirm production and transit separately; timing depends on specifications, approvals, quantity and destination."]
+    ['Can I check a sample before ordering soap boxes in bulk?', "Request a proof or physical sample; confirm its cost, timing and scope before production approval."],
+    ['How long does production and delivery take across Canada?', "Confirm production and transit dates in your quote; both depend on specifications and destination."]
   ],
   'industries/chocolate-bar-boxes': [
     ['Should I size a chocolate carton around the wrapped bar?', "Measure the finished wrapper, folded ends and maximum bar thickness before setting the carton cavity."],
@@ -78,23 +78,23 @@ const questions: Record<string, QuestionPair[]> = {
   ],
   'industries/software-boxes': [
     ['What should I include in a boxed software kit brief?', "List activation cards, manuals, media and accessories with their dimensions and intended unpacking order."],
-    ['How can packaging keep an activation code concealed?', "Specify a separate sealed or concealed code carrier rather than exposing the credential through the outer carton."],
+    ['How can packaging keep an activation code concealed?', "Use a separate concealed or sealed code carrier inside the retail pack."],
     ['Can a software kit hold a manual and USB device separately?', "Request dedicated paperboard or foam compartments sized around the manual thickness and device profile."],
-    ['How should software edition names appear on the box?', "Assign clear edition identifiers to the front panel and packing labels so fulfilment teams can distinguish versions."],
+    ['How should software edition names appear on the box?', "Use clear edition names and matching case labels to prevent fulfilment mix-ups."],
     ['Will my QR activation link work on a matte box?', "Test a printed code at final size on the chosen finish with the destination link active."],
     ['Can I update software instructions without replacing the box?', "Quote a replaceable printed card or booklet when the outer structure can remain unchanged."],
     ['What should I check on a premium software-kit sample?', "Confirm media retention, booklet access and that the opening sequence presents activation instructions first."],
     ['How do I handle Canadian and US software-box versions?', "Keep approved language, support details and licence inserts separately identified for each market."]
   ],
   'industries/hair-extension-boxes': [
-    ['What measurements determine a hair-extension box length?', "Measure the packaged weft, attachment area and preferred fold pattern without compressing the hair excessively."],
+    ['What measurements determine a hair-extension box length?', "Measure the packed weft, attachment area and natural fold without compressing the hair."],
     ['How can an insert keep hair extensions neatly arranged?', "Specify retention points at the weft and check that the remaining length lies smoothly in the tray."],
     ['Can the same extension box fit clip-in and tape-in products?', "Compare attachment thickness and bundle volume before approving shared packaging for both formats."],
     ['How should a hair-extension drawer open?', "Trial the pull tab and drawer clearance with the full bundle so removal does not snag the fibres."],
     ['Can a window show the hair shade accurately?', "Review the hair through the film under retail lighting before approving window placement."],
     ['Where can I put extension care instructions?', "Allocate a separate card slot or readable inner panel that customers can access without disturbing the bundle."],
     ['How do I avoid mixing hair lengths during packing?', "Use distinct length and shade references on each artwork file, insert label and master-carton label."],
-    ['What should salons compare in extension-box quotations?', "Compare usable length, hair restraint, drawer construction and packed delivery cost to the salon or fulfilment centre."]
+    ['What should salons compare in extension-box quotations?', "Compare usable length, hair restraint, drawer construction and delivered cost on matching quantities."]
   ],
   'industries/apparel-boxes': [
     ['How should I measure clothing for an apparel box?', "Measure the folded garment stack with tissue, tags and any promotional inserts in place."],
@@ -109,25 +109,25 @@ const questions: Record<string, QuestionPair[]> = {
   'industries/auto-parts': [
     ['What part details are needed for automotive packaging?', "Provide part drawings, unit mass, sharp edges, surface treatment and the planned container quantity."],
     ['How can automotive inserts protect machined surfaces?', "Identify no-contact zones and approve restraints that support the part without rubbing critical finishes."],
-    ['What should I specify before selecting a VCI bag for parts?', "Identify the metal types, cleaning process, storage duration and sealing conditions for a compatibility review."],
+    ['What should I specify before selecting a VCI bag for parts?', "Provide metal types, cleaning method, storage period and sealing conditions for VCI selection."],
     ['Can a carton separate several similar automotive components?', "Assign a dedicated compartment and part identifier to each component in the kit layout."],
     ['How should oily parts be packed in corrugated cartons?', "Specify an appropriate containment liner and test the packed assembly for leaks and board exposure."],
-    ['What should an OEM approve on an automotive pack sample?', "Confirm the sample type, cost, timing and limitations before production approval."],
+    ['What should an OEM approve on an automotive pack sample?', "Approve loaded fit, restraint, sharp-edge guards, assembly and route-specific protection."],
     ['Can automotive carton labels support lot traceability?', "Reserve readable label panels for the required part, revision and lot identifiers in the receiving format."],
     ['What affects freight planning for Canada–USA parts shipments?', "Confirm loaded case weights, pallet arrangement and corrosion-protection duration for the cross-border route."]
   ],
   'industries/bakery-boxes': [
     ["How do I choose the right bakery box size for cakes, donuts, cookies or pastries?", "Start with the finished product and the number of pieces per box."],
     ["Which is better for my bakery: kraft, white paperboard or corrugated boxes?", "Choose around the filled weight, presentation, grease exposure and handling route."],
-    ["Are custom bakery boxes suitable for direct food contact in Canada and the USA?", "Confirm the complete material specification and supporting documentation for the intended food-contact use."],
+    ["Are custom bakery boxes suitable for direct food contact in Canada and the USA?", "Confirm documented suitability of all contacting materials for your food and packing conditions."],
     ["How can I prevent butter, oil or moisture from staining pastry and donut boxes?", "Describe the recipe's grease and moisture exposure and how long the product will remain packed."],
     ["Can bakery boxes have a clear window without damaging icing or weakening the lid?", "Place the window clear of icing, folds and closures while retaining enough supporting board."],
     ["How do I keep cupcakes and decorated cakes secure during pickup or delivery?", "Match cupcake insert openings to the cups and provide enough height for the frosting."],
     ["Can I use the same bakery box for warm pastries, refrigerated cakes and frozen products?", "Give Apex the packing, storage and serving conditions before choosing materials."],
     ["Can I print my bakery logo and include food labels for both Canadian and US sales?", "Share your logo, colour references, artwork and required label panels."],
-    ["How much do custom bakery boxes cost, and what is the minimum order?", "Size, materials, printing, tooling, finishes, quantity and delivery affect the quoted price."],
-    ["Can I check a sample before ordering, and will bakery boxes arrive flat or assembled?", "Confirm the sample type, cost, timing and limitations before production approval."],
-    ["How long do custom bakery boxes take, and can Apex deliver across Canada and the USA?", "Confirm production and transit separately; timing depends on specifications, approvals, quantity and destination."],
+    ["How much do custom bakery boxes cost, and what is the minimum order?", "Price and minimum quantity depend on size, materials, printing, finishes, tooling and quantity per design."],
+    ["Can I check a sample before ordering, and will bakery boxes arrive flat or assembled?", "Request a fit sample and confirm whether the quoted boxes arrive flat, pre-glued or assembled."],
+    ["How long do custom bakery boxes take, and can Apex deliver across Canada and the USA?", "Apex serves Canada and the USA; confirm production and transit dates for your specification and destination."],
     ["Are bakery boxes recyclable or compostable, especially with windows or grease barriers?", "Recyclability depends on the finished materials and local collection rules, including any required separation."]
   ],
   'industries/bottle-boxes': [
@@ -148,7 +148,7 @@ const questions: Record<string, QuestionPair[]> = {
     ['Will one carton fit several CBD bottle suppliers?', "Compare supplier drawings and actual bottle tolerances before treating the containers as interchangeable."],
     ['How can CBD carton variants be identified during fulfilment?', "Use approved SKU references on both individual carton artwork and bundled packing labels."],
     ['Does a CBD outer box establish child resistance?', "Child resistance requires appropriate evidence for the complete packaging system, not just its closure."],
-    ['What should I approve for Canadian versus US CBD cartons?', "Have the destination-specific packaging brief and final artwork reviewed before releasing either market’s print order."]
+    ['What should I approve for Canadian versus US CBD cartons?', "Approve each market's packaging requirements and final artwork before releasing either print order."]
   ],
   'industries/cereal-boxes': [
     ['How do I size a cereal carton around its liner bag?', "Measure the filled and sealed liner with space for its top fold and normal product settling."],
@@ -158,12 +158,12 @@ const questions: Record<string, QuestionPair[]> = {
     ['Can cereal sample packs use the full-size artwork?', "Rework text, barcode and panel proportions for the smaller dieline instead of simply shrinking the design."],
     ['Where should nutrition copy go on a cereal carton?', "Reserve the required panel area for final approved nutrition and ingredient content before artwork sign-off."],
     ['How many cereal cartons should fit a master case?', "Choose the case count around retailer handling, carton orientation and pallet dimensions."],
-    ['What should a Canadian private-label cereal quotation include?', "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code."]
+    ['What should a Canadian private-label cereal quotation include?', "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code."]
   ],
   'industries/chocolate-boxes': [
     ['How do I plan cavities for a mixed chocolate assortment?', "Provide the largest dimensions of each piece and a numbered flavour layout for the tray."],
     ['Can chocolate inserts protect delicate truffle toppings?', "Set cavity depth and lid clearance around the tallest topping and test the loaded tray for movement."],
-    ['What should I confirm for trays that touch chocolates?', "Confirm the complete material specification and supporting documentation for the intended food-contact use."],
+    ['What should I confirm for trays that touch chocolates?', "Confirm the full material specification and evidence of suitability for the intended food contact."],
     ['How can I stop a chocolate assortment shifting when opened?', "Trial the tray fit and piece retention with the lid removed and the box gently tilted."],
     ['Can chocolate gift boxes include a flavour key?', "Match a printed flavour card or lid diagram to the approved cavity numbering and packing sequence."],
     ['Should I use one large tray or stacked chocolate layers?', "Compare piece access, layer separators and the risk of loading delicate decorations before selecting a format."],
@@ -171,12 +171,12 @@ const questions: Record<string, QuestionPair[]> = {
     ['What should Canadian chocolate brands check before summer dispatch?', "Review temperature protection and transit duration separately from the presentation box specification."]
   ],
   'industries/christmas-boxes': [
-    ['When should Christmas packaging artwork be finalized?', "Agree a proof deadline that leaves room for sampling, production and delivery before your Christmas packing period."],
+    ['When should Christmas packaging artwork be finalized?', "Set artwork approval early enough for sampling, production and delivery before holiday packing."],
     ['Can ornament boxes hold fragile hanging decorations?', "Specify the ornament’s widest shape and hanging loop so a protective cavity can be sampled."],
     ['How can Christmas boxes suit several gift bundles?', "Keep the outer size consistent only where interchangeable inserts securely fit each planned bundle."],
     ['Can Christmas foil patterns continue across box panels?', "Approve seam and fold alignment on an assembled sample before accepting a continuous pattern."],
     ['Should Christmas boxes carry the year in their artwork?', "Use a removable dated sleeve or label if unused stock may need to serve a later season."],
-    ['How should Christmas cartons be stored before gift packing?', "Confirm flat-pack or assembled storage dimensions and protect the finished surfaces from crushing and moisture."],
+    ['How should Christmas cartons be stored before gift packing?', "Keep cartons dry, protected from crushing and stored in the approved flat or assembled format."],
     ['What should a Christmas packaging quote say about late artwork?', "Ask for the final revision cutoff and its effect on the agreed Christmas delivery schedule."],
     ['Can I split Christmas packaging deliveries between Canada and the USA?', "Request separate destination quantities and arrival milestones before approving the seasonal production plan."]
   ],
@@ -185,10 +185,10 @@ const questions: Record<string, QuestionPair[]> = {
     ['Does my coffee pouch need a degassing valve?', "Discuss roast age, packing timing and shelf-life goals before specifying the valve and barrier structure."],
     ['Can coffee valves interfere with the printed front panel?', "Approve valve location on the dieline so installation avoids critical graphics and sealing areas."],
     ['How should I test a resealable coffee bag?', "Check zipper access and resealing with a filled bag after the initial top seal is removed."],
-    ['Can subscription boxes fit changing coffee bag counts?', "Sample each planned one-bag or multi-bag arrangement with its restraint before choosing shared mailer dimensions."],
+    ['Can subscription boxes fit changing coffee bag counts?', "Yes, if every bag-count configuration fits securely in the approved mailer and inserts."],
     ['Where should roast dates be applied on coffee packaging?', "Reserve a coding area compatible with your printer and accessible after the bag is filled."],
-    ['Can a coffee pouch claim a specific shelf life from its material alone?', "Validate shelf life with the coffee, seal and storage conditions rather than assuming it from the laminate name."],
-    ['What should Canadian roasters compare in pouch quotations?', "Match fill format, barrier, valve, zipper and artwork quantities before comparing delivered costs to the roastery."]
+    ['Can a coffee pouch claim a specific shelf life from its material alone?', "No; validate shelf life with the coffee, seals and actual storage conditions."],
+    ['What should Canadian roasters compare in pouch quotations?', "Compare equal fill capacity, barrier, valve, zipper and artwork quantities at delivered cost."]
   ],
   'industries/cosmetic-boxes': [
     ['How should I size cartons for cosmetic pumps and droppers?', "Measure the final capped or locked dispenser and include any protective collar in the carton clearance."],
@@ -205,17 +205,17 @@ const questions: Record<string, QuestionPair[]> = {
     ['How can electronics inserts avoid loading connectors?', "Mark connector keep-out areas on the device drawing and support the enclosure at approved contact points."],
     ['Can one electronics carton organize a device and charging cables?', "Use separate cavities for the device and accessories so cables cannot rub the screen or controls."],
     ['What should I supply for a PCB packaging review?', "Send board dimensions, component heights, handling sensitivity and the bag-and-carton configuration."],
-    ['How should an instrument be oriented in a shipping box?', "Identify allowed support faces and sensitive projections before approving the foam cavity and opening direction."],
+    ['How should an instrument be oriented in a shipping box?', "Support only approved faces and keep fragile projections clear of the insert cavity."],
     ['Can electronics serial labels remain accessible after packing?', "Reserve an exterior label zone linked to your packing record without exposing protected device surfaces."],
-    ['What does an electronics packaging transit test need to cover?', "Define the device configuration, accessories, outer carton and route-specific test requirements as one complete pack."],
+    ['What does an electronics packaging transit test need to cover?', "Test the device, accessories, inserts and outer carton together for the intended route."],
     ['How should Canadian buyers compare electronics packaging suppliers?', "Compare protective materials, tooling, validation evidence and delivered cost."]
   ],
   'industries/food-boxes': [
     ['What food-use details are needed before selecting a carton?', "State whether contact is direct or indirect and describe the food’s temperature, moisture and oil exposure."],
-    ['Can meal-kit cartons separate dry and chilled components?', "Specify separate compartments and temperature-control requirements before approving the complete meal-kit packout."],
+    ['Can meal-kit cartons separate dry and chilled components?', "Yes, when compartments and temperature-control measures are validated as a complete packout."],
     ['Does a printed food box include an inner liner?', "List the liner as a separate quoted component with its material, size and intended food-contact conditions."],
     ['How should I approve food-carton odour performance?', "Review the finished materials with the food and storage conditions before production release."],
-    ['Can a food multipack display each product’s information?', "Check the assembled pack against approved labelling requirements and reserve outer panels where information is obscured."],
+    ['Can a food multipack display each product’s information?', "Reserve outer label space wherever the multipack hides required product information."],
     ['What should I check for food cartons on an automatic line?', "Trial blank feeding, erection, filling and sealing at the line settings."],
     ['How can food master cases support batch separation?', "Assign clear batch and product references to the case labels and packing instructions."],
     ['What should Canadian food buyers request with a packaging quote?', "Send dimensions, weight, quantity, materials, artwork, required date and delivery location."]
@@ -225,7 +225,7 @@ const questions: Record<string, QuestionPair[]> = {
     ['Will a peg-hook box carry a heavy fitting?', "Test the hang tab and board around the retailer’s peg using the fully loaded fitting pack."],
     ['How do I prevent mixed fasteners becoming jumbled?', "Use labelled compartments or sealed component bags matched to the assembly kit’s count list."],
     ['Can a window show metal hardware without weakening the base?', "Place the cutout away from load-bearing areas and validate the loaded carton structure."],
-    ['What information helps quote dense hardware packs?', "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code."],
+    ['What information helps quote dense hardware packs?', "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code."],
     ['How should hardware sizes be marked for shelf picking?', "Give the size and part number prominent readable positions on both display and picking faces."],
     ['Can hardware cartons accommodate an instruction sheet?', "Allocate a flat leaflet space that stays separate from pointed parts and does not obstruct closure."],
     ['What should I check for Canadian hardware-store case deliveries?', "Confirm retailer case counts, barcode placement and receiving labels before printing the master cartons."]
@@ -237,8 +237,8 @@ const questions: Record<string, QuestionPair[]> = {
     ['Can health accessory packs include a folded instruction leaflet?', "Specify the leaflet’s folded dimensions and insertion direction alongside the product cavity."],
     ['Does a health-product outer carton provide a sterile barrier?', "No; an outer carton does not establish a validated sterile barrier."],
     ['How can I distinguish similar supplement strengths during packing?', "Use controlled SKU identifiers and approved strength-specific artwork on cartons and bundle labels."],
-    ['What should I review on a health-kit preproduction sample?', "Confirm the sample type, cost, timing and limitations before production approval."],
-    ['What should Canadian wellness buyers confirm for cross-border packaging?', "Confirm destination-approved copy and documentation needs before quoting shared or separate health-carton runs."]
+    ['What should I review on a health-kit preproduction sample?', "Check filled-kit fit, product separation, label visibility, assembly and approved material records."],
+    ['What should Canadian wellness buyers confirm for cross-border packaging?', "Confirm destination-approved copy and documentation before quoting shared or separate carton runs."]
   ],
   'industries/hemp-boxes': [
     ['Are hemp-product cartons necessarily made from hemp fibre?', "Ask for the board composition because the product category does not establish the packaging’s fibre source."],
@@ -247,18 +247,18 @@ const questions: Record<string, QuestionPair[]> = {
     ['How should a hemp topical sleeve fit a rounded container?', "Trial the sleeve around the widest jar and lid dimensions to confirm secure retention and removal."],
     ['Can hemp retail trays separate different botanical formulas?', "Set dedicated facing positions and approved formula identifiers for each carton in the tray."],
     ['Where can batch labels go on hemp packaging?', "Reserve an unembellished label area that remains accessible after the carton or sleeve is assembled."],
-    ['What evidence is needed for environmental claims on hemp boxes?', "Request documentation for the finished board and coatings before approving specific material or disposal claims."],
+    ['What evidence is needed for environmental claims on hemp boxes?', "Request evidence for the finished board, coatings and each environmental claim before approval."],
     ['Can hemp packaging artwork be shared between Canada and the USA?', "Use common artwork only after the buyer’s reviewer approves it for the exact products and sales destinations."]
   ],
   'industries/holiday-boxes': [
-    ['How can holiday packaging work across several celebrations?', "Use a neutral base carton with replaceable event-specific sleeves or labels where the contents remain compatible."],
+    ['How can holiday packaging work across several celebrations?', "Use a shared neutral box with separate event sleeves or labels when the packouts are compatible."],
     ['Can I test a limited holiday edition before a larger order?', "Ask for a pilot quantity and repeat-order pricing against the same approved seasonal specification."],
     ['How do I handle several holiday artwork versions?', "Create a quantity schedule linking each celebration, artwork revision and delivery destination."],
     ['Should a holiday promotional pack include a removable sleeve?', "Choose a sleeve when campaign messaging changes more often than the underlying product assortment."],
     ['How can a window holiday box display a mixed bundle?', "Arrange the insert so the featured items face the cutout without pressing against the film."],
     ['What should I check when reusing last season’s holiday dieline?', "Reconfirm every component’s dimensions and packed weight before carrying the structure into a new campaign."],
     ['Can unused holiday packaging be retained for next year?', "Review dated messages, artwork permissions and storage conditions before planning to reuse leftover cartons."],
-    ['How should Canadian retailers schedule holiday packaging deliveries?', "Set separate in-store packing and arrival deadlines for each campaign rather than using one seasonal shipping date."]
+    ['How should Canadian retailers schedule holiday packaging deliveries?', "Set arrival and packing deadlines for each location and campaign, allowing time for freight delays."]
   ],
   'industries/kitchenware-boxes': [
     ['How should a mug insert protect its handle?', "Create clearance around the handle and support the mug body and base at suitable contact points."],
@@ -271,13 +271,13 @@ const questions: Record<string, QuestionPair[]> = {
     ['How should Canadian homeware stores compare packaging costs?', "Compare matching specifications in one currency, including setup, freight, duties, taxes and delivery charges."]
   ],
   'industries/pharma-boxes': [
-    ['What controlled specifications are needed for a pharma-carton quote?', "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code."],
+    ['What controlled specifications are needed for a pharma-carton quote?', "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code."],
     ['Can pharmaceutical cartons reserve serialization space?', "Specify the coding area, equipment and verification requirements before approving the panel layout."],
     ['How should a carton fit a blister pack and leaflet?', "Sample the stacked blister and folded leaflet together to confirm insertion and closure clearance."],
-    ['Does a pharma carton qualify a cold-chain shipment?', "Require validation of the complete thermal packaging configuration for the specified product and transport profile."],
+    ['Does a pharma carton qualify a cold-chain shipment?', "No; validate the complete thermal packout for the product and its transport temperature profile."],
     ['Can tamper-evident labels be added to medical cartons?', "Review seal placement, surface compatibility and opening evidence on the finished carton."],
-    ['How should pharma packaging substitutions be controlled?', "Require written approval for changes to board, coatings, adhesives or artwork against the agreed specification."],
-    ['What should I request for medical-device carton samples?', "Request representative fit samples and the agreed material records for review within your own qualification process."],
+    ['How should pharma packaging substitutions be controlled?', "Require written approval for substitutions to board, coatings, adhesives or artwork."],
+    ['What should I request for medical-device carton samples?', "Request fit samples and material records that support your device-packaging qualification process."],
     ['What should Canadian pharma buyers clarify before an overseas order?', "Confirm documentation, inspection milestones and destination delivery responsibilities."]
   ],
   'industries/pizza-boxes': [
@@ -298,7 +298,7 @@ const questions: Record<string, QuestionPair[]> = {
     ['How do I prevent long pre-roll cartons bending in a display?', "Sample the board stiffness and tray support with the loaded slim packs in their retail orientation."],
     ['Where should pre-roll batch codes be accessible?', "Allocate a flat coding area that remains visible outside the retail tray and clear of sleeve seams."],
     ['Can one pre-roll carton accommodate different tube caps?', "Check every cap diameter and total closed length before approving a shared cavity."],
-    ['What should Canadian pre-roll buyers settle before printing?', "Finalize the exact market, approved artwork and required closure documentation before ordering printed inventory."]
+    ['What should Canadian pre-roll buyers settle before printing?', "Confirm the market, approved artwork and required closure evidence before ordering printed packs."]
   ],
   'industries/retail-boxes': [
     ['How should I size a retail carton for a shelf planogram?', "Use the retailer’s allocated width, depth and height together with the product’s packed dimensions."],
@@ -308,7 +308,7 @@ const questions: Record<string, QuestionPair[]> = {
     ['Can a retail box support both hanging and shelf display?', "Trial the loaded hang feature and standing base separately before approving a dual-use carton."],
     ['How should promotional stickers fit retail cartons?', "Reserve a sticker zone that does not cover required information, product identifiers or the opening mechanism."],
     ['What should I confirm about retail carton replenishment?', "Match inner-case quantities and opening access to the store’s restocking process."],
-    ['Can one retail packaging order serve Canadian and US chains?', "Separate chain-specific case markings and approved market artwork while identifying any genuinely shared components."]
+    ['Can one retail packaging order serve Canadian and US chains?', "Yes, if shared components meet both programs and market-specific artwork and case labels are separated."]
   ],
   'industries/shipping-boxes': [
     ['Should shipping-box measurements be internal or external?', "Provide required internal product space and request finished external dimensions for freight planning."],
@@ -327,12 +327,12 @@ const questions: Record<string, QuestionPair[]> = {
     ["Can soap oils or fragrance stain the box, and do I need an inner wrap?", "Yes; test compatibility and specify an inner wrap if oils or fragrance affect the board."],
     ["Can soap boxes have windows, cut-outs, foil or embossed logos?", "Share the features and artwork you want so Apex can review them against the board and box dimensions."],
     ["What information should I print on soap boxes for Canada and the USA?", "Use destination-approved identity, quantity, business details, ingredients and applicable warnings."],
-    ["How much do custom soap boxes cost, and what is the minimum order?", "Size, materials, printing, tooling, finishes, quantity and delivery affect the quoted price."],
+    ["How much do custom soap boxes cost, and what is the minimum order?", "Price and minimum quantity depend on size, materials, printing, finishes, tooling and quantity per design."],
     ["Can I combine different soap scents, sizes or seasonal designs in one order?", "List each version with its dimensions, artwork and quantity."],
-    ["Can I approve samples before ordering soap boxes in bulk?", "Confirm the sample type, cost, timing and limitations before production approval."],
+    ["Can I approve samples before ordering soap boxes in bulk?", "Request a proof or physical sample; confirm its cost, timing and scope before production approval."],
     ["Do soap boxes arrive flat, and can I add inserts for gift sets?", "Confirm the quoted delivery format, assembly method and whether inserts are supplied separately."],
-    ["How long do custom soap boxes take, and can Apex deliver to Canada and the USA?", "Confirm production and transit separately; timing depends on specifications, approvals, quantity and destination."],
-    ["Are soap boxes recyclable, and can I request recycled-content packaging?", "Recyclability depends on the finished materials and local collection rules, including any required separation."]
+    ["How long do custom soap boxes take, and can Apex deliver to Canada and the USA?", "Apex serves Canada and the USA; confirm production and transit dates for your specification and destination."],
+    ["Are soap boxes recyclable, and can I request recycled-content packaging?", "Request documented recycled content; recyclability depends on finished materials and local collection."]
   ],
   'industries/spice-packaging': [
     ['How should I size a spice carton around a shaker lid?', "Include the widest cap, dispensing feature and jar shoulder in the packed measurements."],
@@ -352,14 +352,14 @@ const questions: Record<string, QuestionPair[]> = {
     ['Can a drawer box hold several stationery refills?', "Specify refill count and divider positions so the drawer stays organized as items are removed."],
     ['How do I keep printed stationery clean inside its box?', "Test interior surfaces and separators against the paper stock for rubbing and colour transfer."],
     ['Should stationery gift sets include a paper band or a lid?', "Choose around display access, component retention and the protection required during distribution."],
-    ['How can Canadian stationery brands compare packaging quantities?', "Price separate notebook, card and pen-kit formats against forecast sales instead of assuming one shared carton size."]
+    ['How can Canadian stationery brands compare packaging quantities?', "Quote notebook, card and pen-kit quantities separately against the sales forecast."]
   ],
   'industries/tea-packaging': [
     ['How do I size a carton for individually wrapped tea sachets?', "Stack the sachet count in its retail orientation and measure the complete bundle before adding clearance."],
     ['What should I specify for loose-leaf tea pouches?', "Provide leaf volume, fill weight and aroma-protection targets so the pouch structure can be reviewed."],
     ['Can a tea sampler keep several blends organized?', "Assign labelled compartments to each blend and confirm that the primary packs prevent unwanted aroma transfer."],
     ['How should a tea tin fit inside a presentation carton?', "Measure the lid rim and base, then trial insert support and finger clearance for removal."],
-    ['Can a tear-open tea carton dispense sachets neatly?', "Request a dispensing sample and check that the opening releases one sachet without spilling the remaining stack."],
+    ['Can a tear-open tea carton dispense sachets neatly?', "Test a dispensing sample for single-sachet removal without spilling the remaining contents."],
     ['Where should brewing instructions appear on tea packaging?', "Place the approved steeping guide on a panel customers can read without opening or dismantling the pack."],
     ['Will a paper tea carton alone retain delicate aromas?', "Define the primary barrier requirement separately and validate the complete pack with the tea."],
     ['What should Canadian tea importers compare in carton quotations?', "Compare sachet capacity, insert layout, language versions and packed delivery volume for each blend format."]
@@ -372,26 +372,26 @@ const questions: Record<string, QuestionPair[]> = {
     ['Can cartridge box inserts fit different mouthpieces?', "Sample the tallest and widest mouthpiece profiles before approving a shared insert."],
     ['How should vape display trays identify product variants?', "Link each facing to the approved variant identifier and keep carton codes visible for stock picking."],
     ['Does a retail vape carton establish suitability for battery shipping?', "Review any battery transport packaging requirements separately from the retail carton’s presentation design."],
-    ['What should Canadian vape buyers approve before a US print run?', "Confirm destination-specific artwork and packaging requirements for the exact device or cartridge before production."]
+    ['What should Canadian vape buyers approve before a US print run?', "Approve the exact device's destination-specific artwork and packaging requirements before printing."]
   ],
   'services/cardboard-boxes': [
     ['Which paperboard specification should a cardboard-box quote state?', "Ask for the board grade, thickness and surface finish rather than accepting the word cardboard alone."],
     ['How can I compare white and recycled-content carton stocks?', "Recyclability depends on the finished materials and local collection rules, including any required separation."],
     ['Will my cardboard carton fold cleanly through dark artwork?', "Approve crease quality on the printed and finished board to check for visible cracking at folds."],
     ['Can a paperboard sleeve slide over an existing product tray?', "Provide the final tray dimensions and sample the sleeve after applying the selected print finish."],
-    ['How should I choose between paperboard and fluted cardboard?', "Compare the required retail appearance and loaded protection using representative samples of both constructions."],
+    ['How should I choose between paperboard and fluted cardboard?', "Compare loaded protection and print appearance on samples of paperboard and corrugated board."],
     ['Can small text stay legible on a cardboard carton?', "Approve a final-size printed proof on the chosen stock before accepting fine text or reversed lettering."],
     ['What changes cardboard-box tooling costs?', "Windows, custom outlines, embossing and separate insert dies can add setup costs beyond a basic carton cut."],
     ['How should Canadian buyers compare cardboard-box price tiers?', "Compare matching specifications in one currency, including setup, freight, duties, taxes and delivery charges."]
   ],
   'services/corrugated-boxes': [
-    ['What should I send to select a corrugated flute and grade?', "Send the loaded mass, carton dimensions, stacking conditions and handling route for a board specification review."],
+    ['What should I send to select a corrugated flute and grade?', "Send packed weight, carton size, stack height and shipping route for a board-grade recommendation."],
     ['When should I request full-overlap corrugated flaps?', "Ask for an overlap construction review when the product needs additional flap coverage or base support."],
     ['Can telescoping corrugated cartons suit tall products?', "Provide the height range and required lid overlap so fit and restraint can be checked at each extreme."],
     ['How do corrugated print methods affect artwork choices?', "Compare samples of the flexo, digital or laminated process using your actual graphics and liner."],
-    ['What should a corrugated sample confirm before tooling approval?', "Confirm the sample type, cost, timing and limitations before production approval."],
+    ['What should a corrugated sample confirm before tooling approval?', "Check product fit, assembly, closure, inserts and strength before approving corrugated tooling."],
     ['Can a corrugated grade alone guarantee my transit performance?', "Validate the complete packed system because board grade alone does not establish performance on your route."],
-    ['How should corrugated reorders record material consistency?', "Retain the approved flute, liners, strength specification and converting tolerances with the supplier’s order reference."],
+    ['How should corrugated reorders record material consistency?', "Retain flute, liner grades, strength targets, tolerances and the approved order reference."],
     ['What delivery details matter for corrugated bundles in Canada?', "Confirm bundle dimensions, pallet height and receiving equipment so freight can be quoted to the warehouse."]
   ],
   'services/custom-kraft-boxes': [
@@ -401,27 +401,27 @@ const questions: Record<string, QuestionPair[]> = {
     ['Does a kraft finish establish that a box is recyclable?', "Recyclability depends on the finished materials and local collection rules, including any required separation."],
     ['Can kraft boxes keep the same brown shade on reorders?', "Agree a physical shade reference and acceptable variation with the selected stock specification."],
     ['What should I check on a minimalist kraft logo proof?', "Inspect ink spread, fine lettering and contrast on the uncoated surface."],
-    ['Can kraft inserts match the outer carton visually?', "Specify the insert stock and colour reference separately because inner and outer constructions may use different boards."],
+    ['Can kraft inserts match the outer carton visually?', "Specify insert stock and colour separately because insert and outer-carton boards can differ."],
     ['How should Canadian brands compare kraft packaging offers?', "Compare matching specifications in one currency, including setup, freight, duties, taxes and delivery charges."]
   ],
   'services/gable-boxes': [
     ['How much weight can a custom gable handle carry?', "Approve the handle through a loaded sample test using the contents and intended carrying duration."],
     ['How do I measure usable height in a gable box?', "Measure the rectangular body space below the sloping roof and handle folds."],
-    ['Can gable boxes hold drinks alongside food?', "Request separate fitted compartments and test balance, leakage containment and carrying comfort with the full set."],
+    ['Can gable boxes hold drinks alongside food?', "Yes, with fitted compartments and loaded checks for balance, leakage and carrying comfort."],
     ['Will a large window weaken a gable carrier?', "Keep the cutout clear of handle load paths and validate the loaded carrier before approving the window size."],
     ['How should a gable top lock for takeaway use?', "Trial the interlocking tabs with staff and check that the handle remains engaged during normal carrying."],
     ['Can gable packaging arrive flat for event packing?', "Confirm the flat bundle size and practise base assembly, filling and handle closure before scheduling labour."],
     ['Where should event branding sit on a gable carton?', "Keep key messaging on the body panels and verify visibility when the handle is held."],
-    ['What should Canadian event buyers include in a gable-box enquiry?', "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code."]
+    ['What should Canadian event buyers include in a gable-box enquiry?', "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code."]
   ],
   'services/industrial-bulk-packaging': [
     ['What information is needed to specify a bulk Gaylord container?', "Provide bulk density, fill weight, pallet dimensions, stacking height and loading or discharge method."],
-    ['How should I size a liner for a bulk container?', "Measure the container interior and required fold-over or sealing allowance against the planned filling process."],
+    ['How should I size a liner for a bulk container?', "Measure the container interior and include the required fold-over or sealing allowance."],
     ['Can stretch film be selected from gauge alone?', "Trial film performance with your wrapper settings, pallet profile and required load containment."],
-    ['What should I confirm before ordering shrink film for equipment?', "Specify the product geometry and sealing or heating equipment so film format and compatibility can be reviewed."],
+    ['What should I confirm before ordering shrink film for equipment?', "Provide equipment type, item dimensions and heat limits before selecting shrink film."],
     ['How can edge protectors work with pallet strapping?', "Match corner-board length and bearing area to strap positions and test the loaded pallet for pressure damage."],
     ['Can a blanket order include scheduled bulk-packaging releases?', "Yes, if storage, release quantities, notice periods and charges are agreed in writing."],
-    ['What should an industrial packaging pilot measure?', "Record load stability, packing time, material consumption and damage observations under the handling conditions."],
+    ['What should an industrial packaging pilot measure?', "Measure load stability, packing time, material use and damage under representative handling."],
     ['How do Canadian plants compare cross-border bulk packaging bids?', "Compare matching specifications in one currency, including setup, freight, duties, taxes and delivery charges."]
   ],
   'services/mailer-boxes': [
@@ -430,43 +430,43 @@ const questions: Record<string, QuestionPair[]> = {
     ['How do I allow for tissue and inserts in a mailer?', 'Measure the complete wrapped arrangement and test closure without compressing the contents or bowing the lid.'],
     ['Should my subscription mailer include an adhesive strip?', 'Compare strip placement, sealing reliability and opening access with the intended packing workflow.'],
     ['Can a tear strip leave a mailer reusable?', 'Specify a second closure method and test the box after the first strip has been removed.'],
-    ['How can inside and outside mailer colours be approved?', 'Review both printed surfaces on the selected liners rather than assuming identical colour from different stocks.'],
+    ['How can inside and outside mailer colours be approved?', "Approve printed samples on both selected liners because inside and outside stocks can differ."],
     ['What should I check during a mailer assembly trial?', 'Time erection, insert placement and closing while checking that locks engage without excessive force.'],
-    ['How do Canadian subscription brands compare mailer quotes?', 'Compare the full packout, print surfaces, closure features and finished parcel size at the same monthly quantity.']
+    ['How do Canadian subscription brands compare mailer quotes?', "Compare matching packouts, print surfaces, closures and parcel size at the same monthly quantity."]
   ],
   'services/polybags': [
     ['What measurements are needed for a gusseted polybag?', "Specify face width, gusset depth and usable length with enough allowance for the chosen closure."],
     ['How do I choose film thickness for a heavy product bag?', "Trial the gauge against the load, sharp points and sealing method before ordering."],
     ['What should I provide for wicket-bag compatibility?', "Supply wicket spacing, lip dimensions, hole positions and the bagging machine’s feeding requirements."],
     ['Can pre-opened bags run on my automatic bagger?', "Match roll direction, bag pitch, perforations and opening format to the equipment specification."],
-    ['How should I specify a large furniture protection bag?', "Measure the widest product profile and projections while identifying any corners needing reinforcement or guards."],
+    ['How should I specify a large furniture protection bag?', "Measure the widest profile and projections, and identify corners needing guards or reinforcement."],
     ['Does a pink bag establish static-shielding performance?', "Request the required electrical performance documentation for the exact bag rather than relying on its colour."],
     ['Can printed polybags use recycled material?', "Recyclability depends on the finished materials and local collection rules, including any required separation."],
     ['What should Canadian buyers compare when ordering polybags by the roll?', "Compare usable bag count, film specification, core size and roll packing rather than roll price alone."]
   ],
   'services/protective-packaging': [
-    ['How do I choose between cushioning and simple void fill?', "Identify whether the product needs impact absorption, movement restraint or both before choosing the internal material."],
+    ['How do I choose between cushioning and simple void fill?', "Use cushioning for impact absorption and void fill to restrict movement; some packs need both."],
     ['What information is needed to design a custom foam cavity?', "Provide product geometry, mass, fragile areas and allowed contact surfaces with the planned outer carton."],
     ['Can protective foam leave marks on a finished surface?', "Run a contact and abrasion trial using the finish and proposed foam grade."],
     ['How should I compare paper cushioning with air-column film?', "Test both complete packouts against the same damage risks, assembly workflow and shipping conditions."],
     ['Can desiccant replace a sealed moisture barrier?', "Review barrier, seal integrity and desiccant needs together for the expected exposure period."],
     ['What should a protective-packaging test report identify?', "Require the tested product, packing configuration, protocol and observed results to match the production pack."],
     ['How do I avoid overpacking a fragile item?', "Compare validated packouts for protection, space and packing effort before removing material."],
-    ['What should Canadian exporters specify for corrosion protection?', "Describe metal compatibility, route duration and expected moisture exposure before selecting the protective system."]
+    ['What should Canadian exporters specify for corrosion protection?', "Specify metal compatibility, route duration, moisture exposure and sealing conditions."]
   ],
   'services/cbd-boxes': [
     ["What types of CBD packaging can Apex quote for my product range?", "Apex can review cartons, sleeves, inserts, gift boxes and displays for the approved product specification."],
-    ["How do I size a CBD box for an oil bottle, dropper, jar or tube?", "Measure the final filled container at its widest points, including cap, dropper, shoulder, pump and any tamper seal."],
+    ["How do I size a CBD box for an oil bottle, dropper, jar or tube?", "Measure the filled container, including the cap, dropper, pump and any tamper seal."],
     ["Which board and inserts should I choose to protect glass CBD containers?", "Select the structure around filled weight, fragile contact points and handling conditions."],
-    ["Does a CBD box need to be child-resistant or tamper-evident?", "Child resistance requires appropriate evidence for the complete packaging system, not just its closure."],
-    ["Can I use the same CBD packaging and label in Canada and the USA?", "Do not assume one design works in both markets."],
-    ["What information and space should I plan for on a CBD carton?", "Provide destination-approved copy before layout approval."],
+    ["Does a CBD box need to be child-resistant or tamper-evident?", "Confirm market-specific child-resistance and tamper-evidence requirements for the complete pack."],
+    ["Can I use the same CBD packaging and label in Canada and the USA?", "Use separate market-approved artwork unless a qualified reviewer confirms one design meets both."],
+    ["What information and space should I plan for on a CBD carton?", "Reserve space for destination-approved product copy, warnings, identifiers and any required tracking marks."],
     ["Can CBD boxes have custom printing, foil, embossing or windows?", "Send your artwork and desired features for technical review against the selected stock and structure."],
-    ["How much do custom CBD boxes cost, and what is the minimum order?", "Size, materials, printing, tooling, finishes, quantity and delivery affect the quoted price."],
-    ["Can I approve a prototype or printed sample before bulk production?", "Confirm the sample type, cost, timing and limitations before production approval."],
+    ["How much do custom CBD boxes cost, and what is the minimum order?", "Price and minimum quantity depend on size, materials, printing, finishes, tooling and quantity per design."],
+    ["Can I approve a prototype or printed sample before bulk production?", "Request a proof or physical sample; confirm its cost, timing and scope before production approval."],
     ["How should I manage different CBD strengths, product formats and artwork revisions?", "List each SKU with its container dimensions, quantity, approved copy and artwork version."],
-    ["How long does production take, and can Apex deliver empty CBD packaging to Canada and the USA?", "Confirm production and transit separately; timing depends on specifications, approvals, quantity and destination."],
-    ["Can CBD cartons use recycled-content board, and are the finished boxes recyclable?", "Recyclability depends on the finished materials and local collection rules, including any required separation."]
+    ["How long does production take, and can Apex deliver empty CBD packaging to Canada and the USA?", "Apex serves Canada and the USA; confirm production and transit dates for your specification and destination."],
+    ["Can CBD cartons use recycled-content board, and are the finished boxes recyclable?", "Request documented recycled content; recyclability depends on finished materials and local collection."]
   ],
 };
 

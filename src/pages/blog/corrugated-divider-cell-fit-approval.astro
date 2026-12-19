@@ -1,12 +1,28 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { buildArticleSchema } from '../../lib/schema';
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { buildArticleSchema, buildFAQSchema } from '../../lib/schema';
 const title = "Corrugated Dividers: Specify the Cell, Then Test the Packed Box";
 const description = "Define divider cell clearance, slot fit and assembly checks before ordering partitioned cartons for fragile products in Canada and the US.";
 const image = '/images/blog/2026-12-14/corrugated-six-cell-divider.webp';
 const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/corrugated-divider-cell-fit-approval', datePublished: '2026-12-14', author: 'Apex Packaging Solutions' }), image: `https://apexpackagingsolutions.com${image}` };
+const buyerFaqs = [
+  {
+    "q": "How should I measure corrugated divider cells?",
+    "a": "Specify usable cell dimensions around the largest product, allowing for wraps and manufacturing tolerances."
+  },
+  {
+    "q": "Can one divider protect products with different sizes?",
+    "a": "Only if every allowed product size passes fit and movement checks in the approved divider."
+  },
+  {
+    "q": "What should a divider quotation include?",
+    "a": "Include product sizes, packed weights, cell layout, outer carton, material grade, quantity and destination."
+  }
+];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema, buildFAQSchema(buyerFaqs)]}>
 <header class="border-b border-neutral-200 bg-[#f7f2e8] py-10 md:py-16"><div class="container max-w-wide grid items-center gap-8 lg:grid-cols-2"><div><p class="eyebrow">Partition buying guide · <time datetime="2026-12-14">December 14, 2026</time></p><h1 class="mt-4 font-display text-4xl font-extrabold leading-tight md:text-5xl">{title}</h1><p class="mt-5 text-lg leading-relaxed text-neutral-600">A six-cell drawing is only the start of a usable divider specification.</p></div><img src={image} alt="Kraft carton with six corrugated cells holding ceramic jars in fictional Tervan Clay sleeves, with loose divider strips beside it" width="1536" height="1024" loading="eager" fetchpriority="high" class="w-full rounded-xl"/></div></header>
 <article class="container max-w-default prose-apex py-12 md:py-20">
 <p>A purchasing team asks for a six-cell divider and receives a sample that looks right from above. At packing, the largest jar catches on the cell wall, one crosspiece lifts as the operator loads the next jar, and the carton lid needs pressure to close. The number of cells was agreed; the usable space and assembled behaviour were not.</p>
@@ -38,4 +54,6 @@ const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/
 <ul><li>Record the maximum packed-product envelope and the variants represented in the trial.</li><li>Approve finished clear cell dimensions, partition height, board construction and tolerances.</li><li>Identify each strip, slot arrangement and required quantity, or specify the delivered assembled grid.</li><li>Confirm assembly, loading and lid closure using production-representative components.</li><li>Retain the distribution evaluation and agreed product damage limits for the complete pack.</li><li>Link carton, divider and pad revisions on the purchase order, with a change-notification requirement.</li></ul>
 <p>Compare divider options with the broader <a href="/blog/protective-packaging-inserts-foam-molded-pulp-corrugated">protective insert material guide</a>, and put the approved drawing details into your <a href="/blog/custom-packaging-rfq-template-12-specs-buyers-include">packaging RFQ</a>. Quote the total supply arrangement, including assembly labour and component quantities, so a cheaper loose-strip set is compared fairly with a ready-assembled grid.</p>
 <p>Apex Packaging Solutions is a Canada-based packaging supplier and project coordinator working with qualified overseas production for businesses in Canada and the US. <a href="/contact">Send Apex your product dimensions, carton drawing and packing quantity</a> to discuss divider sampling and the specification needed for your order.</p>
-</article><style>.table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:620px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}figcaption{font-size:.9rem;color:#525252;margin-top:.5rem}</style></BaseLayout>
+</article><style>.table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:620px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}figcaption{font-size:.9rem;color:#525252;margin-top:.5rem}</style>
+<FAQAccordion faqs={buyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+</BaseLayout>

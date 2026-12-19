@@ -7,7 +7,7 @@ const productQuestions: Record<string, FAQ[]> = {
   'rigid-boxes': [
     { q: 'Which rigid-box style should I order?', a: "Choose a magnetic, lift-off-lid or drawer box around your product arrangement, opening experience and budget." },
     { q: 'Do my rigid boxes need custom inserts?', a: "Specify inserts when products need separation, secure positioning or a controlled presentation." },
-    { q: 'Can I ship a rigid box without an outer carton?', a: "Request a protective outer shipper unless the complete rigid-box packout has been validated for your delivery route." }
+    { q: 'Can I ship a rigid box without an outer carton?', a: "Use an outer shipper unless the complete rigid-box packout is validated for its delivery route." }
   ],
   'custom-tuck-boxes': [
   {
@@ -16,7 +16,7 @@ const productQuestions: Record<string, FAQ[]> = {
   },
   {
     "q": "How do I choose the correct custom tuck-box dimensions?",
-    "a": "Measure the finished product at its widest points, including caps, wrappers, labels and any inner tray or insert."
+    "a": "Measure the final product, including caps, labels, wraps and inserts, then allow fitting clearance."
   },
   {
     "q": "Which paperboard and thickness should I use for tuck cartons?",
@@ -28,7 +28,7 @@ const productQuestions: Record<string, FAQ[]> = {
   },
   {
     "q": "What is the minimum order, and can different sizes or designs share a tuck-box run?",
-    "a": "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."
+    "a": "Minimums are quoted per design and depend on size, materials, print method and tooling."
   },
   {
     "q": "How much do printed tuck boxes cost in Canada or the USA, and what should my quote include?",
@@ -40,11 +40,11 @@ const productQuestions: Record<string, FAQ[]> = {
   },
   {
     "q": "What artwork, barcode and Canadian or US label information should I provide?",
-    "a": "Use the current dieline and supply vector logos where available, final copy, colour references and barcode files."
+    "a": "Send the current dieline, vector logo, approved market copy, colour references and barcode files."
   },
   {
     "q": "Can I approve a structural sample or printed proof before a bulk tuck-box order?",
-    "a": "Confirm the sample type, cost, timing and limitations before production approval."
+    "a": "Request a proof or physical sample; confirm its cost, timing and scope before production approval."
   },
   {
     "q": "Will tuck cartons arrive flat, and can they work with my packing equipment?",
@@ -52,7 +52,7 @@ const productQuestions: Record<string, FAQ[]> = {
   },
   {
     "q": "How long do custom tuck boxes take, and can Apex deliver to Canada and the USA?",
-    "a": "Confirm production and transit separately; timing depends on specifications, approvals, quantity and destination."
+    "a": "Apex serves Canada and the USA; confirm production and transit dates for your specification and destination."
   },
   {
     "q": "Are tuck boxes food-safe or recyclable, and what documentation should I request?",
@@ -67,27 +67,27 @@ const productQuestions: Record<string, FAQ[]> = {
   'candle-boxes': [
     { q: 'What measurements do you need for candle packaging?', a: "Send the jar or tin’s maximum dimensions, lid size and filled weight, including any accessories in the set." },
     { q: 'How can I reduce glass-candle damage during shipping?', a: "Use fitted protection and validate the filled candle inside its outer shipping carton." },
-    { q: 'Can different candle scents share the same box design?', a: "Use a shared structure where jar sizes match and confirm separate artwork, labels and quantities for each scent." }
+    { q: 'Can different candle scents share the same box design?', a: "Yes, if jars share dimensions; specify each scent's artwork, labels and quantity." }
   ],
   'cigarette-boxes': [
     { q: 'What cigarette-pack specifications should I provide?', a: "Provide count, dimensions, inner-pack arrangement, closure and destination-approved artwork." },
-    { q: 'Can I use the same cigarette-box artwork in Canada and the USA?', a: "Have a qualified compliance reviewer approve separate destination artwork before using one design across both markets." },
-    { q: 'Can you reserve space for required warnings and markings?', a: "Provide approved copy and placement specifications so the dieline can allocate the required panels before printing." }
+    { q: 'Can I use the same cigarette-box artwork in Canada and the USA?', a: "Get destination-specific compliance approval before sharing cigarette-box artwork across markets." },
+    { q: 'Can you reserve space for required warnings and markings?', a: "Yes; provide approved warning text and panel-placement requirements before artwork layout." }
   ],
   'gift-boxes': [
     { q: 'Which gift-box structure is best for my set?', a: "Choose rigid boxes for presentation or validated corrugated mailers for parcel delivery." },
-    { q: 'Can I include several products in one gift box?', a: "Send all product dimensions and the preferred arrangement so inserts and removal clearance can be planned together." },
+    { q: 'Can I include several products in one gift box?', a: "Yes; send every item size and the preferred arrangement so inserts and removal space can be planned." },
     { q: 'Can gift boxes include ribbons, sleeves or printed interiors?', a: "List each accessory and printed surface in your brief so compatibility, assembly and costs can be quoted." }
   ],
   'jewelry-boxes': [
-    { q: 'Can inserts be fitted for rings, necklaces and earrings?', a: "Provide product measurements and display orientation so slots, hooks or cavities can be specified for each piece." },
+    { q: 'Can inserts be fitted for rings, necklaces and earrings?', a: "Yes; provide each piece's dimensions and display orientation for slots, hooks or cavities." },
     { q: 'How do I protect jewelry from scratches inside the box?', a: "Request a suitable lining and secure insert, then check contact surfaces with your actual jewelry sample." },
-    { q: 'Are jewelry boxes automatically tarnish-resistant?', a: "No, specify any anti-tarnish requirement and request supporting material documentation before approving the packaging." }
+    { q: 'Are jewelry boxes automatically tarnish-resistant?', a: "No; specify anti-tarnish needs and request evidence for the chosen contacting materials." }
   ],
   'product-boxes': [
     { q: 'Should I order folding cartons, corrugated mailers or rigid boxes?', a: "Choose the format around product weight, fragility, retail presentation and shipping requirements." },
-    { q: 'What product dimensions should I send for a quotation?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." },
-    { q: 'Can one box size work for several product versions?', a: "Compare every version’s dimensions and protection needs before approving a shared box or interchangeable inserts." }
+    { q: 'What product dimensions should I send for a quotation?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." },
+    { q: 'Can one box size work for several product versions?', a: "Yes, if every version passes fit and protection checks with the shared box or alternate inserts." }
   ],
   'sports-boxes': [
     { q: 'Which packaging works for sports equipment and accessories?', a: "Select the board and structure around equipment dimensions, packed weight, sharp edges and the delivery route." },
@@ -124,7 +124,7 @@ const additionalProductQuestions: Record<string, FAQ[]> = {
     },
     {
       "q": "What determines the minimum quantity for wrapped rigid boxes?",
-      "a": "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."
+      "a": "Minimums are quoted per design and depend on size, materials, print method and tooling."
     }
   ],
   "cbd-gift-boxes": [
@@ -146,11 +146,11 @@ const additionalProductQuestions: Record<string, FAQ[]> = {
     },
     {
       "q": "What should I inspect on a CBD gift-box prototype?",
-      "a": "Check each filled container’s fit, closure access, insert removal and the visibility of required product information."
+      "a": "Check filled-container fit, closure access, insert removal and required information visibility."
     },
     {
       "q": "Can I price small CBD launch sets separately from repeat orders?",
-      "a": "Request separate quotations for the pilot quantity and forecast repeat volume using the same approved set specification."
+      "a": "Yes; quote pilot and repeat quantities separately against the same approved specification."
     },
     {
       "q": "What should I confirm before ordering CBD gift boxes for Canada or the USA?",
@@ -168,7 +168,7 @@ const additionalProductQuestions: Record<string, FAQ[]> = {
     },
     {
       "q": "Can a window be added to a candle box?",
-      "a": "Request a window sample to assess visibility, carton stiffness and whether the exposed jar needs additional protection."
+      "a": "Yes; check product visibility, carton stiffness and jar protection on a windowed sample."
     },
     {
       "q": "How do I keep candle lids secure inside the carton?",
@@ -180,7 +180,7 @@ const additionalProductQuestions: Record<string, FAQ[]> = {
     },
     {
       "q": "Should candle warning copy be supplied before the proof?",
-      "a": "Provide all approved safety and product copy before proof approval so panel space and text placement can be checked."
+      "a": "Yes; supply approved safety and product copy before proof approval."
     },
     {
       "q": "How should candle brands plan Canadian and US seasonal deliveries?",
@@ -202,11 +202,11 @@ const additionalProductQuestions: Record<string, FAQ[]> = {
     },
     {
       "q": "How do I keep cigarette-pack print versions separated?",
-      "a": "Assign distinct artwork references and packing labels to every market, product size and approved design revision."
+      "a": "Use distinct artwork references and case labels for each market, size and approved revision."
     },
     {
       "q": "Can a printed cigarette carton replace an inner barrier wrap?",
-      "a": "Specify inner wrapping independently because a printed outer carton does not establish the required barrier performance."
+      "a": "No; specify the inner barrier separately from the printed outer carton."
     },
     {
       "q": "What production tolerances matter for cigarette packing lines?",
@@ -214,17 +214,17 @@ const additionalProductQuestions: Record<string, FAQ[]> = {
     },
     {
       "q": "What should a cigarette-box quotation state about regulated artwork changes?",
-      "a": "Ask the supplier to state revision cutoffs and reprint costs before approving market-specific printed quantities."
+      "a": "Confirm artwork revision deadlines, replacement tooling and reprint costs before ordering."
     }
   ],
   "gift-boxes": [
     {
       "q": "Can gift packaging be personalized for corporate recipients?",
-      "a": "Specify the names, message variations and quantities so variable print or separate cards can be priced accurately."
+      "a": "Yes; list recipient names, message variants and quantities for the personalization quote."
     },
     {
       "q": "How do I plan gift boxes for a fixed event date?",
-      "a": "Confirm proof, sampling, production and delivery milestones with contingency time before accepting the event schedule."
+      "a": "Agree proof, sampling, production and freight milestones with a buffer before the event."
     },
     {
       "q": "Should my supplier pack the gift contents or only supply boxes?",
@@ -310,7 +310,7 @@ const additionalProductQuestions: Record<string, FAQ[]> = {
   "sports-boxes": [
     {
       "q": "How should I package sports equipment with sharp or projecting parts?",
-      "a": "Identify protrusions and contact points so protective guards and internal restraints can be included in the pack design."
+      "a": "Specify guards and restraints for every sharp edge, projection and vulnerable contact point."
     },
     {
       "q": "Can shoe boxes be sized for a full footwear range?",
@@ -318,11 +318,11 @@ const additionalProductQuestions: Record<string, FAQ[]> = {
     },
     {
       "q": "How do I package sports apparel with equipment in one kit?",
-      "a": "Separate soft goods from hard components and sample the complete arrangement to check compression and movement."
+      "a": "Separate soft goods from hard parts and test the complete kit for movement and compression."
     },
     {
       "q": "What should I specify for heavy fitness accessories?",
-      "a": "Share the weight distribution and handling route so board strength, base support and lifting needs can be assessed."
+      "a": "Provide weight distribution and handling conditions to select board, base support and lifting needs."
     },
     {
       "q": "Can sports packaging include a hanging retail display?",
@@ -330,11 +330,11 @@ const additionalProductQuestions: Record<string, FAQ[]> = {
     },
     {
       "q": "How can bulky sports packaging affect Canada–USA freight costs?",
-      "a": "Request packed carton dimensions and weights because freight pricing can be affected by volume as well as actual weight."
+      "a": "Carriers may charge by dimensional weight, so compare packed size as well as actual weight."
     },
     {
       "q": "What should I approve before a tournament merchandise packaging run?",
-      "a": "Approve team artwork, size allocations, kit contents and the delivery schedule against the event’s distribution plan."
+      "a": "Approve team artwork, sizes, kit contents and arrival dates against the event plan."
     }
   ]
 };

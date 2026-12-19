@@ -155,15 +155,15 @@ const article = buildArticleSchema({ title, description, url, datePublished, aut
 const faq = buildFAQSchema([
   {
     q: 'What should buyers include in a ${escapeJs(post.keyword)} quote request?',
-    a: 'Send dimensions, product weight, material preference, print requirements, quantity, delivery location, sample needs, and any compliance or sustainability requirements.'
+    a: 'Send sizes, weight, materials, print needs, quantity, samples and delivery postal or ZIP code.'
   },
   {
     q: 'How does Apex Packaging Solutions help with ${escapeJs(post.keyword)}?',
-    a: 'Apex reviews the product, route, artwork, material choices, and reorder plan so buyers can compare cost, protection, presentation, and lead time before production.'
+    a: 'Apex confirms specifications, samples, pricing and delivery requirements before production approval.'
   },
   {
     q: 'When should samples be requested?',
-    a: 'Samples should be requested when the product is fragile, the fit is tight, artwork is new, the order is a launch, or the packaging will be used for retail display.'
+    a: 'Request samples before approving new structures, tight fits, fragile products or unfamiliar print finishes.'
   }
 ]);
 ---

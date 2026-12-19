@@ -1,12 +1,28 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { buildArticleSchema } from '../../lib/schema';
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { buildArticleSchema, buildFAQSchema } from '../../lib/schema';
 const title = "When a Paperboard Sleeve Slides Too Easily\u2014or Not at All";
 const description = "Approve paperboard sleeve fit with carton size limits, assembly trials and retention checks before buying printed bands for Canadian and US retail programs.";
 const image = '/images/blog/2026-12-15/paperboard-sleeve-gift-box-fit.webp';
 const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/paperboard-sleeve-fit-assembly-retention', datePublished: '2026-12-15', author: 'Apex Packaging Solutions' }), image: `https://apexpackagingsolutions.com${image}` };
+const buyerFaqs = [
+  {
+    "q": "How do I size a paperboard sleeve?",
+    "a": "Measure the filled product or inner pack, then allow for board thickness and assembly clearance."
+  },
+  {
+    "q": "How can I stop a packaging sleeve slipping off?",
+    "a": "Test the sleeve fit and retention with the actual pack through expected storage and handling."
+  },
+  {
+    "q": "Can a sleeve sample be approved using an empty tray?",
+    "a": "Use a representative filled tray because loading can change its dimensions and sleeve fit."
+  }
+];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema, buildFAQSchema(buyerFaqs)]}>
 <header class="border-b border-neutral-200 bg-[#f7f2e8] py-10 md:py-16"><div class="container max-w-wide grid items-center gap-8 lg:grid-cols-2"><div><p class="eyebrow">Sleeve fit review · <time datetime="2026-12-15">December 15, 2026</time></p><h1 class="mt-4 font-display text-4xl font-extrabold leading-tight md:text-5xl">{title}</h1><p class="mt-5 text-lg leading-relaxed text-neutral-600">The right fit must work at the packing bench and stay presentable through handling.</p></div><img src={image} alt="Fictional Olven Studio green paperboard bands wrapped around oatmeal-coloured stationery gift boxes" width="1536" height="1024" loading="eager" fetchpriority="high" class="w-full rounded-xl"/></div></header>
 <article class="container max-w-default prose-apex py-12 md:py-20">
 <p>A printed sleeve can pass an artwork review and still fail at the first packing shift. An operator has to squeeze the carton to get one band on; another band moves far enough to hide part of the front design. Both may have been made to the nominal drawing. The purchasing problem is the relationship between two components, including the variation in each.</p>
@@ -36,4 +52,6 @@ const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/
 <ul><li>Identify the carton or product variants covered, with measured outside limits at the sleeve location.</li><li>Approve the sleeve drawing, finished opening tolerances, band width, stock, caliper, finish and seam position.</li><li>Record the extreme pairings tested and the agreed assembly, appearance and movement limits.</li><li>Confirm barcode visibility, front-panel position and customer removal on filled samples.</li><li>Retain signed sleeve-and-carton samples together, with the trial record and revision identifiers.</li><li>Require review when either component, coating, product fill or assembly process changes.</li></ul>
 <p>Use the <a href="/blog/packaging-paper-gsm-thickness-guide">paper weight and thickness guide</a> to keep stock descriptions precise, and include the paired component revisions in your <a href="/blog/custom-packaging-rfq-template-12-specs-buyers-include">packaging quotation request</a>. Ask for the same fit evidence when comparing suppliers so the quotes describe an equivalent usable pack.</p>
 <p>Apex Packaging Solutions coordinates packaging supply from Canada with qualified overseas production partners, serving business buyers in Canada and the US. <a href="/contact">Share your filled-carton dimensions and sleeve application with Apex</a> to discuss sampling, fit review and the information needed for a production quotation.</p>
-</article><style>.table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:620px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}figcaption{font-size:.9rem;color:#525252;margin-top:.5rem}</style></BaseLayout>
+</article><style>.table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:620px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}figcaption{font-size:.9rem;color:#525252;margin-top:.5rem}</style>
+<FAQAccordion faqs={buyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+</BaseLayout>

@@ -1,12 +1,28 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { buildArticleSchema } from '../../lib/schema';
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { buildArticleSchema, buildFAQSchema } from '../../lib/schema';
 const title = "Will Your Retail Carton Stay on the Peg?";
 const description = "Choose integral or applied hang tabs with checks for hook fit, packed weight, display time and handling before ordering cartons for Canadian and US retail.";
 const image = '/images/blog/2026-12-09/retail-cartons-on-peg-hooks.webp';
 const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/hanging-retail-cartons-peg-hook-approval', datePublished: '2026-12-09', author: 'Apex Packaging Solutions' }), image: `https://apexpackagingsolutions.com${image}` };
+const buyerFaqs = [
+  {
+    "q": "Will one hanging carton fit every retailer peg?",
+    "a": "No; confirm the retailer hook dimensions, shelf clearance and hanging requirements."
+  },
+  {
+    "q": "How do I check the strength of a hanging carton?",
+    "a": "Test a filled carton on the intended hook for the agreed hanging time and handling conditions."
+  },
+  {
+    "q": "What should I send for a hanging-carton quotation?",
+    "a": "Provide filled weight, product size, hook format, hang-hole position, artwork, quantity and destination."
+  }
+];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema, buildFAQSchema(buyerFaqs)]}>
 <header class="border-b border-neutral-200 bg-[#f7f2e8] py-10 md:py-16"><div class="container max-w-wide grid items-center gap-8 lg:grid-cols-2"><div><p class="eyebrow">Retail fixture approval · <time datetime="2026-12-09">December 9, 2026</time></p><h1 class="mt-4 font-display text-4xl font-extrabold leading-tight md:text-5xl">{title}</h1><p class="mt-5 text-lg leading-relaxed text-neutral-600">A hang slot is a structural feature. Approve it with the filled carton, the store fixture and the intended display period.</p></div><img src={image} alt="Fictional Nalven cable-organizer cartons suspended by integral paperboard tabs on metal retail hooks" width="1536" height="1024" loading="eager" fetchpriority="high" class="w-full rounded-xl"/></div></header>
 <article class="container max-w-default prose-apex py-12 md:py-20">
 <p>A carton can fit its product perfectly and still be unsuitable for a peg display. The hanging panel may lean forward, catch on the hook tip or tear during removal. A buyer approving only an empty sample misses the part of the design that carries the complete pack in store.</p>
@@ -47,4 +63,6 @@ const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/
 <p>Apex Packaging Solutions coordinates packaging projects as a Canada-based supplier in London, Ontario, with qualified overseas production and service for Canadian and US businesses. <a href="/contact">Send Apex your filled-pack details, retailer fixture and display requirements</a> to discuss the construction and sample review needed before ordering hanging cartons.</p>
 </article><style>
 .table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:640px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}figcaption{font-size:.9rem;color:#525252;margin-top:.5rem}
-</style></BaseLayout>
+</style>
+<FAQAccordion faqs={buyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+</BaseLayout>

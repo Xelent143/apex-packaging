@@ -90,7 +90,7 @@ export const commercialLocations: CommercialLocation[] = [
     },
     {
       "q": "Does Apex manufacture these boxes in Tulsa?",
-      "a": "Apex is based in London, Ontario and coordinates overseas production; delivery coverage does not imply local factories."
+      "a": "No; Apex is based in London, Ontario and coordinates production through overseas partners."
     },
     {
       "q": "Can dealer instructions be included in the packaging design?",
@@ -98,7 +98,7 @@ export const commercialLocations: CommercialLocation[] = [
     },
     {
       "q": "What determines pricing and delivery timing to Tulsa?",
-      "a": "Box dimensions, materials, print coverage, quantities, tooling, sample requirements and freight all affect the proposal."
+      "a": "Dimensions, materials, print, quantity, tooling, samples and freight determine the Tulsa quotation."
     }
   ],
   "relatedArticle": {
@@ -141,7 +141,7 @@ export const commercialLocations: CommercialLocation[] = [
     ],
     faqs: [
       { q: 'What types of custom packaging can Toronto businesses order?', a: "Apex quotes shipping boxes, mailers, cartons, displays, bags and protective inserts." },
-      { q: 'What information is needed for a Toronto custom packaging quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." },
+      { q: 'What information is needed for a Toronto custom packaging quote?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." },
       { q: 'Can Apex help prepare a dieline and packaging artwork?', a: "Yes; dieline and artwork support are confirmed for the project." },
       { q: 'Can an order be split between Toronto-area locations?', a: "Multi-location delivery can be reviewed during quoting." }
     ],
@@ -180,9 +180,9 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Lock the approved specification', description: 'Approve the dieline or sample and document artwork, labels, packing, pallet, and reorder details before production.' }
     ],
     faqs: [
-      { q: 'Does Apex supply custom packaging for Chicago businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Does Apex supply custom packaging for Chicago businesses?', a: "Yes; send your packaging specification, quantity and delivery location for a project-specific quote." },
       { q: 'Which packaging formats are available for Chicago orders?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
-      { q: 'What should a Chicago buyer include in an RFQ?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." },
+      { q: 'What should a Chicago buyer include in an RFQ?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." },
       { q: 'Can Apex support packaging used in both the USA and Canada?', a: "Yes; buyers can request a coordinated specification for cross-border programs." }
     ],
     relatedArticle: { title: 'Custom shipping boxes for heavy products', href: '/blog/custom-shipping-boxes-heavy-products-ect-flute-pallet-stacking', description: 'How ECT, flute, packed weight, and pallet stacking influence a shipping-box specification.' },
@@ -220,10 +220,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve the production specification', description: 'Confirm the dieline or sample, artwork, quantity, pack-out, receiving details, and reorder plan before production begins.' }
     ],
     faqs: [
-      { q: 'Does Apex supply custom packaging to Vancouver businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Does Apex supply custom packaging to Vancouver businesses?', a: "Yes; send your packaging specification, quantity and delivery location for a project-specific quote." },
       { q: 'What custom packaging can Vancouver brands order?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
-      { q: 'What details speed up a Vancouver packaging quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." },
-      { q: 'Can Apex help with dielines and samples before production?', a: "Confirm the sample type, cost, timing and limitations before production approval." }
+      { q: 'What details speed up a Vancouver packaging quote?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." },
+      { q: 'Can Apex help with dielines and samples before production?', a: "Yes; confirm the dieline, proof and physical sample scope, cost and timing in your quotation." }
     ],
     relatedArticle: { title: 'Custom packaging in Canada for multi-location buyers', href: '/blog/custom-packaging-in-canada-for-multi-location-buyers-2026-09-11', description: 'Plan specifications, inventory, freight, and reorders when packaging serves more than one Canadian location.' },
     ctaHeading: 'Request a Vancouver custom packaging quote with delivery details included.',
@@ -260,7 +260,7 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Confirm production controls', description: 'Approve the sample or dieline, artwork revision, case pack, pallet requirements, quantity, and delivery plan before scheduling.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Dallas–Fort Worth businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Does Apex quote custom packaging for Dallas–Fort Worth businesses?', a: "Yes; send your packaging specification, quantity and delivery location for a project-specific quote." },
       { q: 'Which box styles are available for Dallas shipping programs?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
       { q: 'How should a Dallas buyer request a custom box quote?', a: "Send internal dimensions, weight, quantity, materials, artwork, delivery ZIP code and required date." },
       { q: 'Can packaging be designed for both parcel and pallet distribution?', a: "Yes, provided materials and the complete packout meet both distribution requirements." }
@@ -300,9 +300,9 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve production and receiving', description: 'Confirm the dieline or sample, final artwork, quantity, pallet details, delivery split, and receiving requirements before scheduling.' }
     ],
     faqs: [
-      { q: 'Does Apex supply custom packaging for Montreal businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Does Apex supply custom packaging for Montreal businesses?', a: "Yes; send your packaging specification, quantity and delivery location for a project-specific quote." },
       { q: 'Can packaging artwork include French and English content?', a: "Yes; supply approved bilingual copy before panel layout and print approval." },
-      { q: 'What details are needed for a Montreal custom packaging quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." },
+      { q: 'What details are needed for a Montreal custom packaging quote?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." },
       { q: 'Which packaging formats can Montreal buyers order?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." }
     ],
     relatedArticle: { title: 'Canada packaging supplier checklist', href: '/blog/canada-packaging-supplier-checklist-lead-time-moq-certs-samples', description: 'Review the specifications, samples, lead times, certifications, and reorder questions to include in a supplier RFQ.' },
@@ -340,9 +340,9 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Confirm the production standard', description: 'Approve the dieline or sample, artwork revision, case pack, pallet plan, receiving instructions, and reorder details.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Atlanta businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Does Apex quote custom packaging for Atlanta businesses?', a: "Yes; send your packaging specification, quantity and delivery location for a project-specific quote." },
       { q: 'What packaging works for Atlanta distribution operations?', a: "Choose cartons, mailers, displays, inserts or bulk packaging around the product and distribution route." },
-      { q: 'What should an Atlanta packaging RFQ include?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." },
+      { q: 'What should an Atlanta packaging RFQ include?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." },
       { q: 'Can Apex design one pack for parcel and pallet shipments?', a: "Yes, provided the complete packout is assessed for both handling routes." }
     ],
     relatedArticle: { title: 'Shipping boxes for ecommerce, parcel, and LTL', href: '/blog/shipping-boxes-ecommerce-parcel-ltl-packaging', description: 'Compare box strength, sizing, inserts, labels, and testing requirements across common distribution routes.' },
@@ -380,9 +380,9 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve production and delivery', description: 'Confirm the sample or dieline, artwork revision, pack-out, quantity, receiving instructions, and reorder specifications.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Calgary businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Does Apex quote custom packaging for Calgary businesses?', a: "Yes; send your packaging specification, quantity and delivery location for a project-specific quote." },
       { q: 'Which packaging formats are available for Calgary orders?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
-      { q: 'What should a Calgary custom packaging RFQ include?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." },
+      { q: 'What should a Calgary custom packaging RFQ include?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." },
       { q: 'Can packaging be specified for industrial parts and equipment?', a: "Yes; specify part dimensions, weight, sensitive surfaces, corrosion risks and handling conditions." }
     ],
     relatedArticle: { title: 'Automotive parts packaging with VCI, foam, and pallet loads', href: '/blog/automotive-parts-packaging-boxes-vci-foam-pallet-loads', description: 'Plan corrosion control, cushioning, corrugated strength, labels, and unit-load stability for heavy parts.' },
@@ -420,10 +420,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Lock production and receiving details', description: 'Approve the sample or dieline, artwork, quantity, pack-out, delivery appointment, location split, and reorder plan.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for New York businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Does Apex quote custom packaging for New York businesses?', a: "Yes; send your packaging specification, quantity and delivery location for a project-specific quote." },
       { q: 'What packaging can New York brands order?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
       { q: 'How can New York buyers manage packaging with limited storage?', a: "Share available storage, monthly usage, SKU count, and reorder timing." },
-      { q: 'What details speed up a New York custom box quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
+      { q: 'What details speed up a New York custom box quote?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Custom product boxes for launches and reorders', href: '/blog/custom-product-boxes-packaging-for-launches-reorders', description: 'Plan dielines, samples, print, inserts, MOQ, and reorder controls before a product launch.' },
     ctaHeading: 'Get a New York custom packaging quote that accounts for storage and receiving.',
@@ -460,10 +460,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve production and receiving', description: 'Confirm the dieline or sample, artwork revision, final quantity, delivery split, appointment needs, and reorder record.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Ottawa businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Does Apex quote custom packaging for Ottawa businesses?', a: "Yes; send your packaging specification, quantity and delivery location for a project-specific quote." },
       { q: 'Can Ottawa packaging include English and French artwork?', a: "Yes; supply approved bilingual copy before panel layout and print approval." },
       { q: 'What packaging formats can Ottawa buyers order?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
-      { q: 'What information speeds up an Ottawa custom box quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
+      { q: 'What information speeds up an Ottawa custom box quote?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Custom packaging in Canada for multi-location buyers', href: '/blog/custom-packaging-in-canada-for-multi-location-buyers-2026-09-11', description: 'Plan specifications, inventory, freight, and reorders when one packaging program serves several Canadian locations.' },
     ctaHeading: 'Request an Ottawa custom packaging quote with artwork and delivery details included.',
@@ -500,10 +500,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Lock the production standard', description: 'Approve the dieline or sample, artwork revisions, pack-out instructions, quantity, receiving plan, and reorder details.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Boston businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Does Apex quote custom packaging for Boston businesses?', a: "Yes; send your packaging specification, quantity and delivery location for a project-specific quote." },
       { q: 'Can Apex package fragile technology or laboratory products?', a: "Apex can review fitted protection, static-control materials and moisture protection for the product." },
       { q: 'Which box types are available for Boston product launches?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
-      { q: 'What details speed up a Boston custom packaging quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
+      { q: 'What details speed up a Boston custom packaging quote?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Custom foam inserts when corrugated alone is not enough', href: '/blog/custom-foam-inserts-corrugated-alone-not-enough', description: 'Compare product risk, insert materials, testing needs, packing labour, and the total cost of damage prevention.' },
     ctaHeading: 'Get a Boston custom packaging quote built around product risk and receiving.',
@@ -540,10 +540,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve production controls', description: 'Confirm the sample or dieline, artwork revision, pack-out, quantity, receiving instructions, and reorder specification.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Edmonton businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Does Apex quote custom packaging for Edmonton businesses?', a: "Yes; send your packaging specification, quantity and delivery location for a project-specific quote." },
       { q: 'Which packaging formats are available for Edmonton orders?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
       { q: 'Can packaging be specified for industrial parts and equipment?', a: "Yes; specify part dimensions, weight, sensitive surfaces, corrosion risks and handling conditions." },
-      { q: 'What should an Edmonton custom packaging RFQ include?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
+      { q: 'What should an Edmonton custom packaging RFQ include?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Industrial packaging for bulk and pallet shipments', href: '/blog/industrial-packaging-for-bulk-and-pallet-shipments-2026-08-31', description: 'Plan bulk containers, corrugated strength, wrapping, labels, pallet stability, and receiving requirements.' },
     ctaHeading: 'Request an Edmonton packaging quote built for the product and freight route.',
@@ -580,10 +580,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Lock production and receiving', description: 'Approve the sample or dieline, artwork revision, case pack, pallet configuration, quantity, delivery plan, and reorder record.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Houston businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Does Apex quote custom packaging for Houston businesses?', a: "Yes; send your packaging specification, quantity and delivery location for a project-specific quote." },
       { q: 'What packaging works for Houston industrial shipments?', a: "Compare reinforced cartons, fitted inserts, corrosion protection and pallet supplies for the actual load." },
       { q: 'Can packaging account for heat and humidity?', a: "Yes; specify expected temperatures, humidity, duration and product sensitivities before selecting materials." },
-      { q: 'What details speed up a Houston custom box quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
+      { q: 'What details speed up a Houston custom box quote?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'VCI packaging for metal parts and hardware', href: '/blog/vci-packaging-metal-parts-rust-prevention-transit', description: 'Review metal type, corrosion risk, barrier materials, closure, storage, and transit details before specifying VCI packaging.' },
     ctaHeading: 'Get a Houston packaging quote built around climate, handling, and receiving.',
@@ -620,10 +620,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve production controls', description: 'Confirm the dieline or sample, artwork revision, quantity, pack-out, receiving requirements, and reorder specification.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Winnipeg businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Does Apex quote custom packaging for Winnipeg businesses?', a: "Yes; send your packaging specification, quantity and delivery location for a project-specific quote." },
       { q: 'Which packaging formats are available for Winnipeg orders?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
       { q: 'Can packaging be planned for Prairie weather and long freight routes?', a: "Yes; specify temperature, moisture, storage and handling conditions before selecting the packaging." },
-      { q: 'What should a Winnipeg custom box RFQ include?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
+      { q: 'What should a Winnipeg custom box RFQ include?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Food packaging boxes for dry, chilled, and bulk programs', href: '/blog/food-packaging-boxes-corrugated-specs-dry-chilled-bulk-food', description: 'Review board, barriers, case packs, labels, cold-chain exposure, and receiving details before requesting a food-box quote.' },
     ctaHeading: 'Request a Winnipeg packaging quote built for the product and Prairie route.',
@@ -660,10 +660,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Confirm production and delivery', description: 'Approve the sample or dieline, artwork revision, case pack, quantity, receiving plan, and documented reorder standard.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Phoenix businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Does Apex quote custom packaging for Phoenix businesses?', a: "Yes; send your packaging specification, quantity and delivery location for a project-specific quote." },
       { q: 'Can custom packaging account for Phoenix heat?', a: "Yes; specify expected heat exposure, storage duration and product sensitivities for material review." },
       { q: 'Which packaging formats can Phoenix buyers order?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
-      { q: 'What details speed up a Phoenix custom box quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
+      { q: 'What details speed up a Phoenix custom box quote?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Packaging cost drivers for a complete box quote', href: '/blog/packaging-cost-drivers-box-quote-canada', description: 'See how dimensions, material, print, quantity, freight, storage, and reorders shape the real packaging cost.' },
     ctaHeading: 'Get a Phoenix custom packaging quote built around heat, handling, and fulfilment.',
@@ -700,10 +700,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve production and delivery', description: 'Confirm the dieline, artwork revision, pack-out, quantity, receiving requirements, and reorder record before scheduling.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Los Angeles businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Does Apex quote custom packaging for Los Angeles businesses?', a: "Yes; send your packaging specification, quantity and delivery location for a project-specific quote." },
       { q: 'What packaging can Los Angeles brands customize?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
       { q: 'Can Apex help with packaging for a product launch?', a: "Yes; send product details, quantity, artwork status, sample requirements and the launch date." },
-      { q: 'What details speed up a Los Angeles custom box quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
+      { q: 'What details speed up a Los Angeles custom box quote?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Product launch packaging for small runs and reorders', href: '/blog/product-launch-packaging-small-runs-samples-reorders', description: 'Plan prototypes, print, quantities, approval gates, and replenishment before a launch packaging run.' },
     ctaHeading: 'Request a Los Angeles packaging quote built around your launch and fulfilment plan.',
@@ -740,10 +740,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Lock the production standard', description: 'Confirm the sample or dieline, artwork revision, pack-out, pallet details, quantity split, delivery plan, and reorder record.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Mississauga businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Does Apex quote custom packaging for Mississauga businesses?', a: "Yes; send your packaging specification, quantity and delivery location for a project-specific quote." },
       { q: 'Which custom boxes are available for Mississauga warehouses?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
       { q: 'Can packaging orders be split between GTA facilities?', a: "Split delivery can be reviewed during quoting." },
-      { q: 'What should a Mississauga packaging RFQ include?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
+      { q: 'What should a Mississauga packaging RFQ include?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Custom packaging in Canada for multi-location buyers', href: '/blog/custom-packaging-in-canada-for-multi-location-buyers-2026-09-11', description: 'Plan common specifications, inventory, freight, and reorders across Canadian plants, warehouses, and stores.' },
     ctaHeading: 'Get a Mississauga packaging quote built around warehouse and delivery requirements.',
@@ -780,10 +780,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve production and receiving', description: 'Confirm the sample or dieline, artwork revision, pack-out, quantity, pallet details, delivery plan, and reorder record.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Seattle businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Does Apex quote custom packaging for Seattle businesses?', a: "Yes; send your packaging specification, quantity and delivery location for a project-specific quote." },
       { q: 'What packaging can Seattle ecommerce brands customize?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
       { q: 'Can a box be designed to reduce dimensional shipping weight?', a: "Yes; right-size the validated packout and check the carrier’s current billing rules." },
-      { q: 'What details speed up a Seattle packaging quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
+      { q: 'What details speed up a Seattle packaging quote?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Ecommerce packaging for lower damage and better unboxing', href: '/blog/ecommerce-packaging-for-lower-damage-and-better-unboxing-2026-08-30', description: 'Balance right-sizing, product protection, packing labour, returns, and branded presentation.' },
     ctaHeading: 'Get a Seattle custom packaging quote built around fulfilment and delivery.',
@@ -820,10 +820,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Lock production and delivery', description: 'Approve the sample or dieline, artwork revision, pack-out, quantity split, receiving instructions, and reorder specification.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Brampton businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Does Apex quote custom packaging for Brampton businesses?', a: "Yes; send your packaging specification, quantity and delivery location for a project-specific quote." },
       { q: 'Which boxes are available for Brampton manufacturers and warehouses?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
       { q: 'Can orders be split between Brampton and other GTA facilities?', a: "Split delivery can be reviewed during quoting." },
-      { q: 'What should a Brampton custom packaging RFQ include?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
+      { q: 'What should a Brampton custom packaging RFQ include?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Pallet packaging for LTL and warehouse loads', href: '/blog/pallet-packaging-for-ltl-and-warehouse-loads-2026-09-10', description: 'Plan cases, pallet patterns, stretch wrap, edge protection, labels, and receiving requirements as one load.' },
     ctaHeading: 'Request a Brampton packaging quote built for warehouse and freight requirements.',
@@ -860,10 +860,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve production controls', description: 'Confirm the sample or dieline, artwork revision, case pack, quantity, receiving instructions, and reorder specification.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Miami businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Does Apex quote custom packaging for Miami businesses?', a: "Yes; send your packaging specification, quantity and delivery location for a project-specific quote." },
       { q: 'Can custom packaging account for Miami humidity?', a: "Yes; specify moisture exposure, storage conditions and product sensitivities for material review." },
       { q: 'Can boxes be specified for export shipments from South Florida?', a: "Packaging can be planned around the stated export route and handling profile." },
-      { q: 'What details speed up a Miami custom box quote?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
+      { q: 'What details speed up a Miami custom box quote?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Custom shipping boxes for heavy products', href: '/blog/custom-shipping-boxes-heavy-products-ect-flute-pallet-stacking', description: 'Review ECT, flute, packed weight, pallet stacking, inserts, and route conditions before requesting a shipping-box quote.' },
     ctaHeading: 'Get a Miami packaging quote built around presentation, climate, and transit.',
@@ -900,10 +900,10 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Confirm production and delivery', description: 'Approve the dieline or sample, final artwork revision, pack-out, quantity, receiving instructions, and reorder record.' }
     ],
     faqs: [
-      { q: 'Does Apex quote custom packaging for Québec City businesses?', a: "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms." },
+      { q: 'Does Apex quote custom packaging for Québec City businesses?', a: "Yes; send your packaging specification, quantity and delivery location for a project-specific quote." },
       { q: 'Can packaging artwork include French and English copy?', a: "Yes; supply the final approved bilingual copy, hierarchy, barcode files, legal panels, and brand standards." },
       { q: 'Which custom boxes are available for Québec City orders?', a: "Options include cartons, mailers, displays, bags and protective inserts, subject to project review." },
-      { q: 'What should a Québec City packaging RFQ include?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." }
+      { q: 'What should a Québec City packaging RFQ include?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." }
     ],
     relatedArticle: { title: 'Custom packaging in Canada for multi-location buyers', href: '/blog/custom-packaging-in-canada-for-multi-location-buyers-2026-09-11', description: 'Plan common specifications, bilingual artwork, inventory, freight, and reorders across Canadian facilities and stores.' },
     ctaHeading: 'Request a Québec City packaging quote built around artwork and delivery.',
@@ -980,7 +980,7 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Approve the specification for repeat orders', description: 'Record the approved board, dimensions, insert, artwork revision, pack count, and receiving instructions. Confirm the delivery scope and reorder quantity before placing the production order.' }
     ],
     faqs: [
-      { q: 'Can I request custom boxes for delivery to Halifax or Dartmouth?', a: "Yes; Apex quotes custom corrugated boxes, printed mailers, and protective packaging for these delivery locations." },
+      { q: 'Can I request custom boxes for delivery to Halifax or Dartmouth?', a: "Yes; send your packaging specification, quantity and Halifax or Dartmouth delivery postal code." },
       { q: 'Is delivery included in the price of Halifax custom packaging?', a: "Ask for the delivery scope to be itemized in your quote." },
       { q: 'Can packaging be reviewed for shipments elsewhere in Atlantic Canada?', a: "Yes; describe the outbound route, product weight, stacking, transfers, and expected exposure." },
       { q: 'What are the minimum order and lead time for Halifax printed boxes?', a: "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design." }
@@ -1022,7 +1022,7 @@ export const commercialLocations: CommercialLocation[] = [
     faqs: [
       { q: 'Can Denver businesses order custom printed boxes from Apex?', a: "Yes; Apex quotes printed mailers, corrugated boxes, and protective packaging for Denver delivery." },
       { q: 'Can one box fit several outdoor-accessory kits?', a: "It may be possible when the products share similar dimensions and can be held securely." },
-      { q: 'Can a quote include Denver and Aurora receiving locations?', a: "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code." },
+      { q: 'Can a quote include Denver and Aurora receiving locations?', a: "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code." },
       { q: 'What are the minimum quantity and lead time for Denver custom packaging?', a: "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design." }
     ],
     relatedArticle: { title: 'Custom mailer boxes: print, inserts, and order quantities', href: '/blog/custom-mailer-boxes-ecommerce-print-inserts-moq', description: 'Compare mailer construction, print options, protective inserts, and quoting details before approving a kit format.' },
@@ -1060,8 +1060,8 @@ export const commercialLocations: CommercialLocation[] = [
       { title: 'Confirm the order and repeat-run specification', description: 'Record the approved drawing, board, print revision, inserts, and quantities. Confirm production timing and delivery charges in the quote, and retain the specification when ordering replacement stock.' }
     ],
     faqs: [
-      { q: 'Can Portland businesses request custom printed packaging from Apex?', a: "Yes; request a quote with the box style, internal dimensions, quantity, artwork, and Portland delivery ZIP code." },
-      { q: 'Can one mailer hold several seasonal gift assortments?', a: "A shared mailer may work when the contents have compatible dimensions and can be secured with suitable inserts." },
+      { q: 'Can Portland businesses request custom printed packaging from Apex?', a: "Yes; send dimensions, quantity, artwork and your Portland delivery ZIP code for a quotation." },
+      { q: 'Can one mailer hold several seasonal gift assortments?', a: "Yes, if every assortment fits securely with the approved inserts and outer dimensions." },
       { q: 'Can I split packaging delivery between Portland and Beaverton?', a: "Include both addresses, quantities, receiving hours, and unloading access in the request." },
       { q: 'What minimum order and lead time apply to Portland custom boxes?', a: "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design." }
     ],
@@ -1102,7 +1102,7 @@ export const commercialLocations: CommercialLocation[] = [
     faqs: [
       { q: 'Can I quote launch kits and regular ecommerce boxes together for Austin?', a: "Yes; send a separate quantity and contents list for each version." },
       { q: 'Can packaging be delivered to an Austin office without a loading dock?', a: "Include that requirement with the delivery address and order quantity." },
-      { q: 'What is the minimum order for custom boxes in Austin?', a: "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design." },
+      { q: 'What is the minimum order for custom boxes in Austin?', a: "Minimums are quoted per design and depend on size, materials, print method and tooling." },
       { q: 'How do I plan delivery before an Austin product launch?', a: "Provide the required in-hand date, artwork readiness, sample needs, and final receiving address." }
     ],
     relatedArticle: { title: 'Plan packaging for a small product launch', href: '/blog/product-launch-packaging-small-runs-samples-reorders', description: 'Review small-run specifications, sample decisions, and reorder planning before approving launch packaging.' },
@@ -1212,7 +1212,7 @@ export const commercialLocations: CommercialLocation[] = [
     "faqs": [
         {
             "q": "Can Apex quote custom boxes for a Cleveland sample-kit program?",
-            "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+            "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
         },
         {
             "q": "Can the same insert hold several component sizes?",
@@ -1298,7 +1298,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom gift boxes for Baltimore retailers?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can one gift box cover multiple seasonal assortments?",
@@ -1384,7 +1384,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom mailer boxes for Charlotte apparel brands?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Should every apparel order use the same box size?",
@@ -1470,7 +1470,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom boxes for Milwaukee equipment accessories?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can one accessory box work for both parcel and distributor orders?",
@@ -1556,7 +1556,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging for a business in London, Ontario?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can different gift sets use the same mailer box?",
@@ -1642,7 +1642,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging for Kitchener and Waterloo businesses?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can one box hold different equipment kit configurations?",
@@ -1728,7 +1728,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom boxes for Hamilton metal parts?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can the same carton serve bulk orders and small service orders?",
@@ -1814,7 +1814,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging for Sacramento home-goods brands?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Should different home-goods products share one box size?",
@@ -1901,7 +1901,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom gift-kit boxes for Tampa businesses?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can one box fit several hospitality gift assortments?",
@@ -1913,7 +1913,7 @@ export const commercialLocations: CommercialLocation[] = [
     },
     {
       "q": "What should I include for an event-date packaging quote?",
-      "a": "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code."
+      "a": "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code."
     }
   ],
   "relatedArticle": {
@@ -1988,7 +1988,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom boxes for a Moncton business?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Should retail replenishment and online orders use the same box?",
@@ -1996,7 +1996,7 @@ export const commercialLocations: CommercialLocation[] = [
     },
     {
       "q": "Can I request packaging delivery to Dieppe or Riverview?",
-      "a": "Include the exact address, allocated quantity, receiving hours, and unloading restrictions with the quote request."
+      "a": "Provide each address, quantity allocation, receiving hours and unloading requirements."
     },
     {
       "q": "How are minimum quantities and bilingual artwork versions quoted?",
@@ -2074,7 +2074,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging for Richmond, Virginia?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can one sample box hold several product combinations?",
@@ -2161,7 +2161,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom boxes for Victoria, BC?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can the same box work for shop pickup and parcel shipping?",
@@ -2169,7 +2169,7 @@ export const commercialLocations: CommercialLocation[] = [
     },
     {
       "q": "What should I include for a Vancouver Island delivery quote?",
-      "a": "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code."
+      "a": "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code."
     },
     {
       "q": "Can I compare small runs with a larger repeat order?",
@@ -2247,7 +2247,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging for Cincinnati businesses?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can I order retail cases and ecommerce mailers together?",
@@ -2333,7 +2333,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging for Pittsburgh parts suppliers?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can one box hold both a complete kit and a replacement part?",
@@ -2345,7 +2345,7 @@ export const commercialLocations: CommercialLocation[] = [
     },
     {
       "q": "What is needed to quote delivery outside Pittsburgh city limits?",
-      "a": "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code."
+      "a": "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code."
     }
   ],
   "relatedArticle": {
@@ -2419,7 +2419,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom gift packaging for Kelowna businesses?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can a gift box be used to ship bottles by parcel?",
@@ -2505,7 +2505,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging for Indianapolis parts and distribution orders?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can a parts kit and replacement component use the same outer box?",
@@ -2591,7 +2591,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom boxes delivered to Burnaby?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can one branded box work for retail pickup and online orders?",
@@ -2677,11 +2677,11 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging delivered to Surrey, BC?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can the same box hold a single item and a homeware gift set?",
-      "a": "Sometimes, with different inserts, but a shared box can add empty space and packing material to smaller orders."
+      "a": "Yes, with suitable inserts, but check extra void space and material use for the smaller packout."
     },
     {
       "q": "Do ceramic products need a shipping carton outside the printed box?",
@@ -2763,7 +2763,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom boxes delivered to Salt Lake City?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can one printed box accommodate different outdoor accessory bundles?",
@@ -2849,7 +2849,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom sample boxes delivered to Omaha?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can one box hold different dealer sample assortments?",
@@ -2935,7 +2935,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom gift boxes delivered to Tucson?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can one insert hold different ceramic mug shapes?",
@@ -3021,7 +3021,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging delivered to Reno or Sparks?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can customers reuse the original box for a return?",
@@ -3107,7 +3107,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging for Spokane and Spokane Valley?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can one box hold several service-kit versions?",
@@ -3119,7 +3119,7 @@ export const commercialLocations: CommercialLocation[] = [
     },
     {
       "q": "What affects the minimum quantity and price for Spokane custom boxes?",
-      "a": "Size, materials, printing, tooling, finishes, quantity and delivery affect the quoted price."
+      "a": "Price and minimum quantity depend on size, materials, printing, finishes, tooling and quantity per design."
     }
   ],
   "relatedArticle": {
@@ -3193,7 +3193,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom packaging for Laval businesses?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can related products share a carton size?",
@@ -3201,11 +3201,11 @@ export const commercialLocations: CommercialLocation[] = [
     },
     {
       "q": "Can I request French and English packaging artwork?",
-      "a": "Include the approved French and English text and specify whether both appear on one carton or on separate versions."
+      "a": "Yes; send approved bilingual copy and identify shared or separate artwork versions."
     },
     {
       "q": "How should I quote delivery to Laval and Montréal?",
-      "a": "Provide each receiving address, postal code, quantity allocation, unloading arrangement, and requested arrival date."
+      "a": "List each address, postal code, quantity allocation, unloading needs and required arrival date."
     }
   ],
   "relatedArticle": {
@@ -3280,7 +3280,7 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex quote custom sample-kit packaging for Wichita?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can I order spare inserts without changing the printed box?",
@@ -3366,15 +3366,15 @@ export const commercialLocations: CommercialLocation[] = [
   "faqs": [
     {
       "q": "Can Apex supply custom boxes to Albuquerque?",
-      "a": "Yes; Apex reviews your specification, quantity and destination before confirming availability and delivery terms."
+      "a": "Yes; send your packaging specification, quantity and delivery location for a project-specific quote."
     },
     {
       "q": "Can one box hold several gift assortments?",
-      "a": "Potentially; share every assortment and product dimension so a common box with alternate inserts can be assessed."
+      "a": "Yes, if all assortments fit securely in the common box with suitable inserts."
     },
     {
       "q": "What is the minimum order quantity?",
-      "a": "Minimums and pricing depend on the size, materials, printing, tooling and quantity per design."
+      "a": "Minimums are quoted per design and depend on size, materials, print method and tooling."
     },
     {
       "q": "Are presentation boxes suitable for parcel shipping?",

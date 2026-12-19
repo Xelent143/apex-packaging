@@ -1,12 +1,28 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { buildArticleSchema } from '../../lib/schema';
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { buildArticleSchema, buildFAQSchema } from '../../lib/schema';
 const title = "Nested Molded-Fiber Inserts: Will They Separate at Packing?";
 const description = "Evaluate insert separation, stack height and packing interruptions before buying nested molded-fiber packaging for Canadian and US operations.";
 const image = '/images/blog/2026-12-12/nested-fiber-insert-stack.webp';
 const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/nested-molded-fiber-inserts-packing-trial', datePublished: '2026-12-12', author: 'Apex Packaging Solutions' }), image: `https://apexpackagingsolutions.com${image}` };
+const buyerFaqs = [
+  {
+    "q": "What should I test before ordering molded-fiber inserts?",
+    "a": "Check product fit, separation, protection, nesting, denesting and packing speed with production-like samples."
+  },
+  {
+    "q": "Can tightly nested inserts slow down my packing line?",
+    "a": "Yes; test separation and handling with the intended stack size, operators and packing equipment."
+  },
+  {
+    "q": "What should a molded-fiber insert quotation specify?",
+    "a": "Provide product geometry, weight, contact limits, outer carton, nesting needs, quantity and destination."
+  }
+];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema, buildFAQSchema(buyerFaqs)]}>
 <header class="border-b border-neutral-200 bg-[#f7f2e8] py-10 md:py-16"><div class="container max-w-wide grid items-center gap-8 lg:grid-cols-2"><div><p class="eyebrow">Insert handling qualification · <time datetime="2026-12-12">December 12, 2026</time></p><h1 class="mt-4 font-display text-4xl font-extrabold leading-tight md:text-5xl">{title}</h1><p class="mt-5 text-lg leading-relaxed text-neutral-600">Buy the insert and its delivery stack as one packing decision.</p></div><img src={image} alt="Nested grey molded-fiber inserts and a separate two-cavity tray beside a fictional Ordel Home retail carton" width="1536" height="1024" loading="eager" fetchpriority="high" class="w-full rounded-xl"/></div></header>
 <article class="container max-w-default prose-apex py-12 md:py-20">
 <p>The sample insert fits the product beautifully. Then the first delivery reaches the packing bench and operators have to peel two or three inserts apart before they can load anything. Product fit was approved, but the way the empty packaging reaches the operator was never tested. For nested molded-fiber inserts, separation deserves its own purchasing requirement.</p>
@@ -37,4 +53,6 @@ const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/
 <p>Document the accepted insert revision together with the stack count, orientation, packing method and agreed stack-height measurement. Retain an accepted bundle as well as a loose insert. Ask the supplier to flag changes to tooling, material, production process or bundling that could affect the approved behaviour, and agree when a repeat trial is needed.</p>
 <p>Use the following release checklist with purchasing, operations and the supplier:</p>
 <ul><li>The product-fit and protective-packaging approvals identify the same insert revision used in the handling trial.</li><li>Production-representative bundles have been evaluated from unpacking through replenishment.</li><li>Single picks, double picks, recovery time and damaged pieces are recorded separately.</li><li>The intended manual station or feeder setup is documented, including the tested stack range.</li><li>Acceptance limits and any unresolved deviations have written owners and dispositions.</li><li>The purchase specification includes incoming bundle configuration and receiving checks.</li></ul>
-<p>For material selection, see the <a href="/blog/protective-packaging-inserts-foam-molded-pulp-corrugated">protective insert comparison</a>. Include the handling evidence alongside the commercial fields in the <a href="/blog/custom-packaging-rfq-template-12-specs-buyers-include">packaging RFQ checklist</a>. Apex Packaging Solutions is a Canada-based packaging supplier and project coordinator working with qualified overseas production and serving businesses in Canada and the US. <a href="/contact">Send Apex your insert drawing, product details and packing sequence</a> to scope the samples and coordination needed for your project.</p></article><style>.table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:620px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}figcaption{font-size:.9rem;color:#525252;margin-top:.5rem}</style></BaseLayout>
+<p>For material selection, see the <a href="/blog/protective-packaging-inserts-foam-molded-pulp-corrugated">protective insert comparison</a>. Include the handling evidence alongside the commercial fields in the <a href="/blog/custom-packaging-rfq-template-12-specs-buyers-include">packaging RFQ checklist</a>. Apex Packaging Solutions is a Canada-based packaging supplier and project coordinator working with qualified overseas production and serving businesses in Canada and the US. <a href="/contact">Send Apex your insert drawing, product details and packing sequence</a> to scope the samples and coordination needed for your project.</p></article><style>.table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:620px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}figcaption{font-size:.9rem;color:#525252;margin-top:.5rem}</style>
+<FAQAccordion faqs={buyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+</BaseLayout>

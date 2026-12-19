@@ -1,12 +1,28 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { buildArticleSchema } from '../../lib/schema';
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { buildArticleSchema, buildFAQSchema } from '../../lib/schema';
 const title = 'What Does Your Packaging Tooling Charge Actually Buy?';
 const description = 'Separate physical tools from setup fees, document reuse and storage, and compare repeat-order scenarios before approving custom packaging tooling charges.';
 const image = '/images/blog/2026-12-03/carton-tooling-and-blank.webp';
 const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/packaging-tooling-charges-reuse-record', datePublished: '2026-12-03', author: 'Apex Packaging Solutions' }), image: `https://apexpackagingsolutions.com${image}` };
+const buyerFaqs = [
+  {
+    "q": "Why does a custom packaging quote include tooling charges?",
+    "a": "New structures or print processes may require cutting dies, printing plates or other dedicated tooling."
+  },
+  {
+    "q": "Will repeat orders always avoid tooling charges?",
+    "a": "Reuse depends on tooling condition, storage, ownership, specification changes and the agreed terms."
+  },
+  {
+    "q": "What should I confirm before paying for packaging tooling?",
+    "a": "Confirm tooling type, ownership, storage, reuse rights, expected life and replacement charges in writing."
+  }
+];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema, buildFAQSchema(buyerFaqs)]}>
 <header class="border-b border-neutral-200 bg-[#f7f2e8] py-10 md:py-16"><div class="container max-w-wide grid items-center gap-8 lg:grid-cols-2"><div><p class="eyebrow">Purchasing records · <time datetime="2026-12-03">December 3, 2026</time></p><h1 class="mt-4 font-display text-4xl font-extrabold leading-tight md:text-5xl">{title}</h1><p class="mt-5 text-lg leading-relaxed text-neutral-600">Turn a one-line tooling allowance into a usable record for the next order.</p></div><img src={image} alt="Steel-rule cutting die beside a flat carton blank, a printing plate and fictional Velro Fold packaging" width="1536" height="1024" loading="eager" fetchpriority="high" class="w-full rounded-xl"/></div></header>
 <article class="container max-w-default prose-apex py-12 md:py-20">
 <p>A packaging quote includes a tooling charge. Purchasing approves it, the cartons arrive, and the invoice is filed. Six months later, a reorder includes another setup charge. Is that a duplicate bill, a new tool, a repair or preparation for another production run? The original one-line description cannot answer the question.</p>
@@ -48,4 +64,6 @@ const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/
 <style>
 .table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:680px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}figcaption{font-size:.9rem;color:#525252;margin-top:.5rem}
 </style>
+
+<FAQAccordion faqs={buyerFaqs} heading="Buyer FAQs for Canada and the USA" />
 </BaseLayout>

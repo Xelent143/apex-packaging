@@ -20,8 +20,8 @@ const breadcrumb = buildBreadcrumbSchema([
 const article = buildArticleSchema({ title, description, url, datePublished, author: 'Apex Packaging Solutions' });
 const faq = buildFAQSchema([
   { q: 'How can buyers speed up custom packaging production?', a: "Provide complete specifications and artwork, then approve proofs and samples promptly." },
-  { q: 'What slows packaging orders down most often?', a: "Missing specifications, artwork changes, late approvals, material availability and freight delays can extend schedules." },
-  { q: 'Can fast turnaround packaging still be custom printed?', a: "Confirm production and transit separately; timing depends on specifications, approvals, quantity and destination." }
+  { q: 'What slows packaging orders down most often?', a: "Incomplete specifications, artwork changes, late approvals, material shortages and freight delays add time." },
+  { q: 'Can fast turnaround packaging still be custom printed?', a: "Yes, if the print specification and available capacity meet your confirmed production deadline." }
 ]);
 ---
 <BaseLayout title="Fast Turnaround Packaging Canada" description={description} image={image} schemaBlocks={[breadcrumb, article, faq]}>

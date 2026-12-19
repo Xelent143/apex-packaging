@@ -1,12 +1,28 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { buildArticleSchema } from '../../lib/schema';
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { buildArticleSchema, buildFAQSchema } from '../../lib/schema';
 const title = "A Clear Carton Window Needs More Than a Cutout";
 const description = "Specify the view, film, patch placement and packing trial before buying windowed cartons for Canadian and US retail products.";
 const image = '/images/blog/2026-12-10/transparent-window-ribbon-cartons.webp';
 const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/transparent-carton-window-buying-specification', datePublished: '2026-12-10', author: 'Apex Packaging Solutions' }), image: `https://apexpackagingsolutions.com${image}` };
+const buyerFaqs = [
+  {
+    "q": "What should I specify for a transparent carton window?",
+    "a": "Define opening size, position, film type, clarity, adhesion and any food-contact requirements."
+  },
+  {
+    "q": "Does a larger window affect carton strength?",
+    "a": "Yes; check loaded stiffness and protection on a structural sample before approving the opening."
+  },
+  {
+    "q": "Can a windowed carton go in paper recycling?",
+    "a": "Check local collection rules and whether the window film must be separated from the paperboard."
+  }
+];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema, buildFAQSchema(buyerFaqs)]}>
 <header class="border-b border-neutral-200 bg-[#f7f2e8] py-10 md:py-16"><div class="container max-w-wide grid items-center gap-8 lg:grid-cols-2"><div><p class="eyebrow">Windowed carton specification · <time datetime="2026-12-10">December 10, 2026</time></p><h1 class="mt-4 font-display text-4xl font-extrabold leading-tight md:text-5xl">{title}</h1><p class="mt-5 text-lg leading-relaxed text-neutral-600">Decide what shoppers need to see, then approve the material and construction that make that view reliable.</p></div><img src={image} alt="Fictional Velora Thread ribbon cartons with oval transparent windows, including an open carton showing the inside patch" width="1536" height="1024" loading="eager" fetchpriority="high" class="w-full rounded-xl"/></div></header>
 <article class="container max-w-default prose-apex py-12 md:py-20">
 <p>A retail buyer asks to see the colour of a ribbon without opening its carton. The first drawing comes back with a large clear panel. It looks attractive, but nobody has decided how the ribbon stays behind that panel, which film will be used or what counts as an acceptable wrinkle. Those decisions belong in the purchase specification before the artwork is released.</p>
@@ -37,4 +53,6 @@ const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/
 <p>Set the sample quantity, conditioning, trial method and acceptance limits with the supplier before testing. An informal bench demonstration is useful for finding problems, but it does not establish performance across every shipment. Retain the accepted samples and photographs alongside the drawing revision.</p>
 <h2>Release the window as part of the complete pack</h2>
 <ul><li>Required product view and allowed product movement are documented with photographs.</li><li>Aperture, patch, attachment area and placement tolerances have separate drawing controls.</li><li>Film grade, thickness, finish and substitution rules are agreed in writing.</li><li>Converted samples match the quoted process and final printed or coated board.</li><li>Packing and handling results meet the agreed appearance and attachment criteria.</li><li>Any contact-use documentation and consumer-facing claims have their own approval.</li><li>The retained reference pack includes the product, insert, carton and revision record.</li></ul>
-<p>Approve changes to the window, film or restraint together: each can alter what the shopper sees and what the packing team handles. Apex Packaging Solutions is a Canada-based supplier and project coordinator in London, Ontario, working with qualified overseas production and serving businesses in Canada and the US. <a href="/contact">Send Apex the product, desired viewing area and packing requirements</a> to scope a windowed-carton quotation and the samples needed for approval.</p></article><style>.table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:620px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}figcaption{font-size:.9rem;color:#525252;margin-top:.5rem}</style></BaseLayout>
+<p>Approve changes to the window, film or restraint together: each can alter what the shopper sees and what the packing team handles. Apex Packaging Solutions is a Canada-based supplier and project coordinator in London, Ontario, working with qualified overseas production and serving businesses in Canada and the US. <a href="/contact">Send Apex the product, desired viewing area and packing requirements</a> to scope a windowed-carton quotation and the samples needed for approval.</p></article><style>.table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:620px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}figcaption{font-size:.9rem;color:#525252;margin-top:.5rem}</style>
+<FAQAccordion faqs={buyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+</BaseLayout>

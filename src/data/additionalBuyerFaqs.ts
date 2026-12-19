@@ -7,7 +7,7 @@ export const additionalBuyerFaqs: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "Can foil or a window sit next to the barcode?",
-      "a": "Reserve the required quiet zones and avoid folds, seams, windows or reflective effects interfering with the symbol."
+      "a": "Keep barcode quiet zones clear of foil, windows, folds and seams."
     },
     {
       "q": "Can the same barcode artwork be used for Canada and the USA?",
@@ -31,15 +31,15 @@ export const additionalBuyerFaqs: Record<string, { q: string; a: string }[]> = {
   "/blog/box-sealing-tape-cost-per-carton": [
     {
       "q": "Why is the cheapest tape roll not always the cheapest carton seal?",
-      "a": "Compare usable roll length, tape width, strips per carton, overlaps, waste and the number of acceptable seals produced."
+      "a": "Compare cost per acceptable carton seal, including tape length, overlaps and waste."
     },
     {
       "q": "How should I test tape for cold or recycled-board cartons?",
-      "a": "Recyclability depends on the finished materials and local collection rules, including any required separation."
+      "a": "Test adhesion on the actual carton at its packing, storage and shipping temperatures."
     },
     {
       "q": "What should a repeat tape order specify?",
-      "a": "Record tape construction, width, usable length, thickness basis, adhesive reference and approved application settings."
+      "a": "Specify tape width, usable length, thickness, adhesive and application settings."
     }
   ],
   "/blog/corrugated-box-fit-dimensional-tolerances": [
@@ -67,7 +67,7 @@ export const additionalBuyerFaqs: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "What should a multi-location carton quote include?",
-      "a": "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code."
+      "a": "List each delivery address, allocated quantity, unloading needs and required arrival date."
     }
   ],
   "/blog/corrugated-box-sample-approval-checklist": [
@@ -95,7 +95,7 @@ export const additionalBuyerFaqs: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "What information is needed to quote heavy shipping boxes for Canada or the USA?",
-      "a": "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code."
+      "a": "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code."
     }
   ],
   "/blog/custom-mailer-boxes-for-subscription-brands-2026-09-12": [
@@ -143,7 +143,7 @@ export const additionalBuyerFaqs: Record<string, { q: string; a: string }[]> = {
   "/blog/folding-carton-crease-cracking-approval": [
     {
       "q": "Will heavier paperboard always stop cracking at a carton fold?",
-      "a": "No; board construction, grain direction, scoring, ink coverage, coating and folding conditions can all contribute."
+      "a": "No; grain direction, scoring, coatings and folding conditions also affect cracking."
     },
     {
       "q": "What should a carton crease trial show before approval?",
@@ -161,11 +161,11 @@ export const additionalBuyerFaqs: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "What should I test on a filled stand-up pouch?",
-      "a": "Check standing stability, usable fill area, seal clearance, zipper operation, tear opening and any window or valve."
+      "a": "Check stability, fill space, seals, zipper, tear opening and any valve or window."
     },
     {
       "q": "What food-contact evidence should Canadian and US pouch buyers request?",
-      "a": "Confirm the complete material specification and supporting documentation for the intended food-contact use."
+      "a": "Confirm the full material specification and evidence of suitability for the intended food contact."
     }
   ],
   "/blog/low-moq-custom-packaging-for-test-launches-artwork-and-print-guide-2026-11-25": [
@@ -203,11 +203,11 @@ export const additionalBuyerFaqs: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "What should a component-based packaging purchase order specify?",
-      "a": "List components per kit, quantities, approved revisions, assembly responsibilities and usable delivery requirements."
+      "a": "List kit components, quantities, revisions, assembly duties and delivery requirements."
     },
     {
       "q": "How should multi-location buyers plan complete-kit deliveries?",
-      "a": "Allocate matched usable quantities to each Canadian or US receiving location, including reserve and trial stock."
+      "a": "Allocate matching kit quantities, trial stock and reserves to each receiving location."
     }
   ],
   "/blog/one-shipping-box-size-or-several": [
@@ -221,13 +221,13 @@ export const additionalBuyerFaqs: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "How do Canadian and US delivery locations affect a carton-size decision?",
-      "a": "Destination, carrier, service, rounding rules and billing terms affect freight, so use the postal or ZIP-code mix."
+      "a": "Compare packed dimensions and weight using each destination's postal or ZIP code."
     }
   ],
   "/blog/packaging-artwork-changeover-stock-plan": [
     {
       "q": "Can I simply use up old cartons before changing artwork?",
-      "a": "Only if the responsible brand, retailer or regulatory reviewer approves that switching rule for the product and market."
+      "a": "Use old cartons only after the responsible brand and compliance reviewers approve the changeover."
     },
     {
       "q": "What should an artwork changeover stock ledger include?",
@@ -235,7 +235,7 @@ export const additionalBuyerFaqs: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "What should a replacement-artwork quotation confirm?",
-      "a": "List the new approved files, changeover quantities, tooling or plate changes, sample scope and destination dates."
+      "a": "Confirm artwork versions, changeover quantity, tooling changes, samples and delivery dates."
     }
   ],
   "/blog/parcel-box-size-dimensional-weight-check": [
@@ -263,7 +263,7 @@ export const additionalBuyerFaqs: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "What should I test before ordering polybags in bulk?",
-      "a": "Use the product and intended packing equipment to check loading, puncture resistance, seam integrity and closure."
+      "a": "Test product loading, puncture resistance, seams and closure on the intended packing equipment."
     }
   ],
   "/blog/printed-carton-scuff-resistance-approval": [
@@ -287,7 +287,7 @@ export const additionalBuyerFaqs: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "When should I consider a telescoping or wraparound box?",
-      "a": "Consider it where product geometry, loading access or height variation makes a standard slotted carton awkward."
+      "a": "Use telescoping or wraparound boxes when height variation or loading access rules out a standard carton."
     },
     {
       "q": "What should Canadian and US buyers compare between box styles?",
@@ -297,7 +297,7 @@ export const additionalBuyerFaqs: Record<string, { q: string; a: string }[]> = {
   "/blog/spare-cartons-order-quantity": [
     {
       "q": "Is there one standard spare-carton percentage I should order?",
-      "a": "No; separate saleable demand from setup trials, expected handling loss, approved reserve and replacement needs."
+      "a": "No; calculate reserves from setup trials, expected losses, replacement needs and demand."
     },
     {
       "q": "Should spare cartons replace a clear defect and shortage agreement?",
@@ -305,17 +305,17 @@ export const additionalBuyerFaqs: Record<string, { q: string; a: string }[]> = {
     },
     {
       "q": "What should a spare-stock quotation include for multiple destinations?",
-      "a": "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code."
+      "a": "List spare quantities by size and destination, with required dates and delivery terms."
     }
   ],
   "/about": [
     {
       "q": "Where is Apex based, and does a delivery city mean there is a local factory?",
-      "a": "Apex is based in London, Ontario and coordinates overseas production; delivery coverage does not imply local factories."
+      "a": "Apex is based in London, Ontario and coordinates overseas production, rather than local factories."
     },
     {
       "q": "What should I confirm before selecting Apex for a packaging project?",
-      "a": "Confirm the written specification, pricing, samples, production schedule and destination delivery responsibilities."
+      "a": "Confirm specifications, price, samples, production dates and delivery responsibilities in writing."
     },
     {
       "q": "Can Canadian and US buyers follow the same approval process?",
@@ -325,7 +325,7 @@ export const additionalBuyerFaqs: Record<string, { q: string; a: string }[]> = {
   "/contact": [
     {
       "q": "What information should I send to receive a useful packaging quote?",
-      "a": "Send dimensions, packed weight, quantity, materials, artwork, required date and delivery postal or ZIP code."
+      "a": "Send sizes, packed weight, material and print needs, quantity, required date and delivery postal or ZIP code."
     },
     {
       "q": "Does submitting an enquiry confirm the price or delivery date?",

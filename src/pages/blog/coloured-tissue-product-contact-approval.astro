@@ -1,12 +1,28 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { buildArticleSchema } from '../../lib/schema';
+import FAQAccordion from '../../components/sections/FAQAccordion.astro';
+import { buildArticleSchema, buildFAQSchema } from '../../lib/schema';
 const title = "Coloured Tissue Against Pale Products: Approve the Contact";
 const description = "Compare coloured tissue, white inner wraps and printed alternatives with product-contact trials before ordering retail packaging for Canada and the US.";
 const image = '/images/blog/2026-12-17/coloured-tissue-pale-apparel.webp';
 const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/coloured-tissue-product-contact-approval', datePublished: '2026-12-17', author: 'Apex Packaging Solutions' }), image: `https://apexpackagingsolutions.com${image}` };
+const buyerFaqs = [
+  {
+    "q": "Can coloured tissue mark pale products?",
+    "a": "Yes; test the exact tissue against the product finish before approving direct contact."
+  },
+  {
+    "q": "Should I add a white inner wrap beneath coloured tissue?",
+    "a": "Trial both arrangements and approve the one that prevents marks without shifting during handling."
+  },
+  {
+    "q": "What should I include in a custom tissue quotation request?",
+    "a": "Send sheet size, paper grade, colour, print, contacting product, quantity and destination."
+  }
+];
+
 ---
-<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema]}>
+<BaseLayout title={title} description={description} image={image} schemaBlocks={[articleSchema, buildFAQSchema(buyerFaqs)]}>
 <header class="border-b border-neutral-200 bg-[#f7f2e8] py-10 md:py-16"><div class="container max-w-wide grid items-center gap-8 lg:grid-cols-2"><div><p class="eyebrow">Retail wrapping decisions · <time datetime="2026-12-17">December 17, 2026</time></p><h1 class="mt-4 font-display text-4xl font-extrabold leading-tight md:text-5xl">{title}</h1><p class="mt-5 text-lg leading-relaxed text-neutral-600">Choose the layer that touches the product before committing to the colour that frames it.</p></div><img src={image} alt="Fictional Nerovi gift box with burgundy tissue folded around a cream cotton shirt" width="1536" height="1024" loading="eager" fetchpriority="high" class="w-full rounded-xl"/></div></header>
 <article class="container max-w-default prose-apex py-12 md:py-20">
 <p>A deep-coloured tissue can make a pale shirt look excellent in a sample box. That photograph does not establish what the shirt will look like after storage, parcel handling and unpacking. Before ordering the wrap, decide whether the coloured sheet may touch the merchandise directly, needs a separate inner layer, or should be replaced by another construction.</p>
@@ -39,4 +55,6 @@ const articleSchema = { ...buildArticleSchema({ title, description, url: '/blog/
 <ul><li>Name the approved paper grade, shade, print revision and sheet dimensions.</li><li>Identify the product materials, colours and finishes covered by the trial.</li><li>Attach the wrap sequence, contact-face photographs and any inner-layer requirement.</li><li>Record exposure conditions, sample quantities, acceptance criteria and results.</li><li>Retain approved references and define how receiving will identify the delivered lot.</li><li>Require a fresh review when the paper, colour, ink, product finish or packing arrangement changes.</li></ul>
 <p>Receiving should compare the delivered identification with the approved specification before the tissue reaches the packing bench. Quarantine an unexplained substitution for review; a visually similar shade does not establish the same construction. Keep the release narrow enough that the next seasonal colour cannot inherit approval by accident.</p>
 <p>Apex Packaging Solutions coordinates packaging projects as a Canada-based supplier serving Canadian and US businesses, with production through qualified overseas partners. <a href="/contact">Share your product surfaces, tissue concept and packing conditions with Apex</a> to define the sampling and quotation scope for a wrap that has a documented basis for approval.</p>
-</article><style>.table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:620px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}figcaption{font-size:.9rem;color:#525252;margin-top:.5rem}</style></BaseLayout>
+</article><style>.table-scroll{overflow-x:auto;max-width:100%;margin:2rem 0;border:1px solid #dfd5bf;border-radius:.75rem}table{width:100%;min-width:620px;border-collapse:collapse}caption{text-align:left;padding:1rem;background:#f7f2e8;font-weight:600}th,td{text-align:left;padding:1rem;border-bottom:1px solid #e7dfd0;vertical-align:top}thead{background:#061a2e}thead th{color:#f6ce62}figure img{max-width:100%;height:auto;border-radius:.75rem}figcaption{font-size:.9rem;color:#525252;margin-top:.5rem}</style>
+<FAQAccordion faqs={buyerFaqs} heading="Buyer FAQs for Canada and the USA" />
+</BaseLayout>
